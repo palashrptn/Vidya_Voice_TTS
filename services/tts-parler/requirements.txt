@@ -1,0 +1,10 @@
+# NOTE: do not install this file in one resolver pass — parler-tts pins an
+# older protobuf while the tokenizer needs >=5.27. The Dockerfile installs
+# parler-tts + web deps first, then force-upgrades protobuf (safe at runtime).
+fastapi
+uvicorn[standard]
+soundfile
+git+https://github.com/huggingface/parler-tts.git
+# second pass:
+protobuf>=5.27
+sentencepiece

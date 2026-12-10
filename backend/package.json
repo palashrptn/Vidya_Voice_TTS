@@ -1,0 +1,17 @@
+{
+  "name": "vidya-tts-backend-module",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Vidya TTS orchestration module (Maya2 / Charvi) for the VidyaNX backend",
+  "main": "tts-pipeline.js",
+  "scripts": {
+    "test": "node test-pipeline.js",
+    "test:stores": "node test-stores.js",
+    "prerender": "node prerender.js",
+    "benchmark": "node benchmark.js"
+  },
+  "dependencies": {
+    "@azure/storage-blob": "^12.26.0",
+    "ioredis": "^5.4.2"
+  }
+}

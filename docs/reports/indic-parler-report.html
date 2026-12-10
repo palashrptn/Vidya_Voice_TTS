@@ -1,0 +1,156 @@
+<title>Indic Parler-TTS on a T4</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: single reading column, data tables, quiet engineering-report look */
+:root {
+  --bg: #fafaf8; --surface: #ffffff; --fg: #1d2129; --muted: #5b6472;
+  --accent: #0f6b5c; --accent-soft: #e3efec; --line: #e2e4e0;
+  --bad: #b3402e; --good: #0f6b5c; --warn: #9a6b00;
+  --mono: "SF Mono", ui-monospace, Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #15181c; --surface: #1d2127; --fg: #e8eaed; --muted: #9aa3ad;
+  --accent: #5fbfae; --accent-soft: #1e2f2b; --line: #2b3038;
+  --bad: #e07a63; --good: #5fbfae; --warn: #d9a93f; color-scheme: dark;
+} }
+:root[data-theme="dark"] {
+  --bg: #15181c; --surface: #1d2127; --fg: #e8eaed; --muted: #9aa3ad;
+  --accent: #5fbfae; --accent-soft: #1e2f2b; --line: #2b3038;
+  --bad: #e07a63; --good: #5fbfae; --warn: #d9a93f; color-scheme: dark;
+}
+body { background: var(--bg); color: var(--fg);
+  font: 16px/1.65 Inter, system-ui, sans-serif; margin: 0; }
+.wrap { max-width: 760px; margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 48px 80px; }
+h1, h2, h3 { font-family: "Space Grotesk", Inter, system-ui, sans-serif; line-height: 1.25; text-wrap: balance; }
+h1 { font-size: 2rem; margin: 0 0 4px; }
+h2 { font-size: 1.3rem; margin: 48px 0 12px; padding-top: 24px; border-top: 1px solid var(--line); }
+h3 { font-size: 1.05rem; margin: 28px 0 8px; }
+.sub { color: var(--muted); margin: 0 0 8px; }
+.tagrow { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 0; }
+.tag { font-size: .78rem; letter-spacing: .04em; padding: 3px 10px; border-radius: 999px;
+  background: var(--accent-soft); color: var(--accent); }
+p { margin: 12px 0; }
+table { border-collapse: collapse; width: 100%; font-size: .92rem; font-variant-numeric: tabular-nums; }
+.tablewrap { overflow-x: auto; margin: 16px 0; }
+th, td { text-align: left; padding: 8px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-size: .78rem; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); }
+td.num, th.num { text-align: right; }
+.fail { color: var(--bad); font-weight: 600; }
+.pass { color: var(--good); font-weight: 600; }
+.verdict { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--accent);
+  border-radius: 8px; padding: 16px 20px; margin: 24px 0; }
+.verdict p { margin: 6px 0; }
+code { font-family: var(--mono); font-size: .86em; background: var(--accent-soft); color: var(--fg);
+  padding: 1px 5px; border-radius: 4px; }
+.flow { display: flex; flex-direction: column; gap: 0; margin: 20px 0; }
+.stage { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 12px 16px; }
+.stage b { display: block; }
+.stage small { color: var(--muted); }
+.arrow { text-align: center; color: var(--muted); font-size: 1.1rem; line-height: 1.6; }
+.note { color: var(--muted); font-size: .88rem; }
+.src { font-size: .82rem; color: var(--muted); }
+ul { padding-left: 22px; } li { margin: 6px 0; }
+.kv { display: grid; grid-template-columns: minmax(130px, auto) 1fr; gap: 4px 18px; font-size: .95rem; margin: 14px 0; }
+.kv dt { color: var(--muted); } .kv dd { margin: 0; }
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+
+<div class="wrap">
+<h1>Indic Parler-TTS on a T4</h1>
+<p class="sub">Vidya's voice engine: what it is, how it works, what we measured, and where its limits are · 3 Dec 2026</p>
+<div class="tagrow">
+  <span class="tag">ai4bharat/indic-parler-tts</span>
+  <span class="tag">Azure Container Apps · T4 16 GB</span>
+  <span class="tag">Hindi · Marathi · English</span>
+</div>
+
+<div class="verdict">
+  <p><b>Verdict.</b> The model produces the voice we want, reliably (148+ production-path requests, zero errors), at a measured <b>0.76× real-time on the T4</b> — it generates speech slower than students play it. That floor is architectural, not a configuration problem. The service is pilot-ready because the engineering around it (openers, priority dispatch, caching, pre-rendering) removes the floor from almost every moment a student actually experiences.</p>
+</div>
+
+<h2>What the model is</h2>
+<dl class="kv">
+  <dt>Lineage</dt><dd>Multilingual Indic extension of <b>Parler-TTS Mini</b>, fine-tuned by the Hugging Face audio team with AI4Bharat</dd>
+  <dt>Size</dt><dd>~0.9B parameters total (we run it in fp16, ~3.5 GB of weights)</dd>
+  <dt>Training data</dt><dd>~1,800 h multilingual Indic + English speech; per the card: English 802.8 h, Marathi 122.5 h, Hindi 107.0 h</dd>
+  <dt>Voices</dt><dd>69 named speakers; Marathi's recommended voices include <b>Sunita</b> — the basis of Vidya's frozen voice description</dd>
+  <dt>Quality (card's own metric)</dt><dd>Native Speaker Score: Hindi 84.8 ± 2.1, Marathi 77.0 ± 1.5 (no English row)</dd>
+  <dt>License</dt><dd>Apache 2.0 — commercial use allowed; credit AI4Bharat in the app</dd>
+</dl>
+<p class="note">The card also notes AI4Bharat now recommends their newer "Indic-Speak" model — worth a look alongside the Maya2 evaluation.</p>
+
+<h2>Architecture — how one sentence becomes audio</h2>
+<p>Three components, confirmed from the model's own <code>config.json</code> in our image:</p>
+
+<div class="flow">
+  <div class="stage"><b>1 · Description encoder — flan-t5-large (frozen)</b>
+    <small>Encodes the voice description ("Sunita, a young Indian woman…") into conditioning vectors. 24 layers, d=1024. This is why the voice IS a text string — and why that string sits inside every cache key. Only flan-t5-large's <i>tokenizer</i> ships separately; the encoder weights live inside the model (the discovery that cut our image from 19.6 GB to 7.8 GB).</small></div>
+  <div class="arrow">↓ conditioning</div>
+  <div class="stage"><b>2 · Autoregressive decoder — 24-layer transformer (~0.4B)</b>
+    <small>Generates the audio as a sequence of discrete codec tokens, <b>one step at a time</b>, each step attending to everything before it. 9 parallel codebooks per frame, ~86 frames per second of audio. This loop is the entire speed story.</small></div>
+  <div class="arrow">↓ codec tokens</div>
+  <div class="stage"><b>3 · DAC neural codec — 44.1 kHz</b>
+    <small>Decodes the token stream into the final waveform. Fast; irrelevant to latency.</small></div>
+</div>
+
+<h3>Why the T4 can't go faster</h3>
+<ul>
+  <li><b>Autoregression is serial.</b> One second of audio ≈ 86 sequential decoder steps that cannot be parallelized. Latency is decided by single-stream step speed — a metric where the 2018-era T4 is weak. Batching raises throughput, never per-sentence latency.</li>
+  <li><b>No streaming in our serving path.</b> The full clip must finish before the first byte returns, so the student pays for the whole loop up front.</li>
+  <li><b>~30 s practical cap per request</b> (observed: long paragraphs cut off mid-answer). The decoder's position limit is 4,096 frames; in practice generation stops around 30 s — one more reason sentence-splitting is mandatory.</li>
+  <li><b>Optimization dead ends, verified:</b> fp16 + SDPA attention are already in (SDPA partially falls back — the T5 encoder doesn't support it). <code>torch.compile</code> requires padded fixed shapes, and padding makes this model <b>speak past the end of short sentences</b> (0.7 s word → 2.6–6.9 s of babble; reproduced on CPU and MPS, isolated with controlled runs). Flash-Attention doesn't support the T4's architecture. Running &gt;1 generation per GPU <i>lowers</i> both speed and throughput (measured below).</li>
+</ul>
+
+<h2>Measured performance (our benchmarks, not estimates)</h2>
+<p>36 realistic teacher sentences per run, 12 each in Hindi/Marathi/English, fired at the warm T4 replica; repeated across three runs with consistent results.</p>
+<div class="tablewrap"><table>
+  <tr><th>Metric</th><th class="num">Measured</th><th class="num">Spec target</th><th>Result</th></tr>
+  <tr><td>Real-time factor (audio ÷ generation)</td><td class="num">0.76 (0.64–0.81)</td><td class="num">≥ 5</td><td class="fail">FAIL</td></tr>
+  <tr><td>Generation per sentence, p50 / p95</td><td class="num">4.7 s / 6.7 s</td><td class="num">—</td><td>—</td></tr>
+  <tr><td>Short line (greeting, ~1 s audio)</td><td class="num">1.1–1.9 s</td><td class="num">≤ 2.5 s</td><td class="pass">PASS</td></tr>
+  <tr><td>First-sentence class, p95</td><td class="num">5.9–6.4 s</td><td class="num">≤ 2.5 s</td><td class="fail">FAIL</td></tr>
+  <tr><td>Reliability</td><td class="num">148+ requests, 0 errors</td><td class="num">—</td><td class="pass">PASS</td></tr>
+  <tr><td>Network + MP3 encode overhead</td><td class="num">~0.25 s (≈5%)</td><td class="num">—</td><td>negligible</td></tr>
+</table></div>
+
+<h3>Concurrency finding</h3>
+<div class="tablewrap"><table>
+  <tr><th>Per-replica setting</th><th class="num">Per-request generation</th><th class="num">Throughput (audio-s per wall-s)</th></tr>
+  <tr><td>3 generations at once</td><td class="num">11.7–15.6 s</td><td class="num">0.58</td></tr>
+  <tr><td><b>1 at a time (shipped in v2.1)</b></td><td class="num"><b>3.3–4.6 s</b></td><td class="num"><b>0.73</b></td></tr>
+</table></div>
+<p>One generation fully saturates the GPU; overlapping requests slow each other more than they add. Scaling is therefore horizontal: one request per replica (Azure scale rule = 1), more replicas under load.</p>
+
+<h2>What the floor costs students — after the engineering</h2>
+<div class="tablewrap"><table>
+  <tr><th>Moment</th><th class="num">Before</th><th class="num">Now</th><th>How</th></tr>
+  <tr><td>Silence before Vidya speaks</td><td class="num">5–6 s</td><td class="num"><b>~0.02 s</b></td><td>pre-rendered opener + bridge (~4 s of speech, cached)</td></tr>
+  <tr><td>Brand-new answer, mid-answer gaps</td><td class="num">16–21 s</td><td class="num">~5 s, one pause</td><td>priority dispatch (first sentence runs alone), ordered tails, short-sentence prompting shrinks it further</td></tr>
+  <tr><td>Any repeated / pre-rendered sentence</td><td class="num">5+ s</td><td class="num"><b>~1 ms–200 ms</b></td><td>write-through cache (Redis/Blob adapters built; wiring pending)</td></tr>
+  <tr><td>Cold start reaching a student</td><td class="num">minutes</td><td class="num">never*</td><td>/readyz gating + min-replica school-hours schedule (*schedule still to be set)</td></tr>
+</table></div>
+<p>So the architectural floor survives in exactly one place: a sentence nobody has ever asked, mid-answer, long. That slice shrinks every week as the cache fills.</p>
+
+<h2>Standing risks and limits</h2>
+<ul>
+  <li><b>One T4 ≈ one student talking continuously.</b> Fleet capacity comes from cache hit-rate plus replicas (max 10), not from the GPU itself.</li>
+  <li><b>The voice string is a brand asset and a cache key.</b> Changing one word of the Sunita description silently invalidates every cached clip (by design — old audio is never served with a new voice).</li>
+  <li><b>Scale-out lag:</b> a new replica takes ~2–4 min (7.8 GB image pull + model load). Bursts are absorbed by cache and admission control (429 + retry + text fallback), never by fast scaling.</li>
+  <li><b>No streaming, ~30 s cap:</b> both inherent to this serving path; both already designed around.</li>
+</ul>
+
+<h2>If the floor ever has to move</h2>
+<div class="tablewrap"><table>
+  <tr><th>Option</th><th>Speed</th><th>Cost</th><th>Catch</th></tr>
+  <tr><td>Maya2-native (benchmark container ready)</td><td>H100 claims: RTF 0.13, 14 ms first audio, streaming; <b>unproven on T4</b> (bf16 backbone vs the T4's missing native bf16)</td><td>same T4 if it runs</td><td>Sunita's described voice doesn't transfer — presets or cloning; all audio regenerates</td></tr>
+  <tr><td>AI4Bharat VITS-class / Indic-Speak</td><td>non-autoregressive, typically 10–20× real-time</td><td>cheaper (CPU-capable)</td><td>different voice; less expressive control</td></tr>
+  <tr><td>A100 GPU</td><td>~4× faster, same model and voice</td><td>~3–4× per second</td><td>ruled out on cost</td></tr>
+  <tr><td>Commercial API (Sarvam)</td><td>vendor's problem</td><td>~₹4 lakh/month</td><td>the spec's named fallback; same backend contract</td></tr>
+</table></div>
+
+<h2>Sources</h2>
+<p class="src">Architecture: the model's own <code>config.json</code> (flan-t5-large encoder, 24-layer decoder, 9 codebooks, DAC @ 44.1 kHz) and the Hugging Face model card (lineage, 0.9B, training hours, NSS, license). Speed, concurrency, caps, and the padding/compile failures: measured directly on the deployed Azure T4 service and local hardware, 2–3 Dec 2026 (benchmark harness: <code>backend/benchmark.js</code>, rerunnable). The card itself publishes no speed numbers; all performance figures here are ours. Spec targets: "Vidya TTS — Low-Latency Voice Service" technical spec.</p>
+</div>

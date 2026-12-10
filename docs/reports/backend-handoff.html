@@ -1,0 +1,165 @@
+<title>Vidya Voice Backend Handoff</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: one reading column, numbered task list, code blocks scroll on their own */
+:root {
+  --bg: #f8f9fb; --surface: #ffffff; --fg: #1b1f27; --muted: #5a6372;
+  --accent: #2f5bd3; --accent-soft: #e6ecfb; --line: #e1e5ec; --code-bg: #f1f3f7;
+  --warn: #9a5b00; --warn-soft: #fbf1e1;
+  --mono: "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #13161c; --surface: #1b1f27; --fg: #e7eaf0; --muted: #9aa3b2;
+  --accent: #8aa8f5; --accent-soft: #1f2840; --line: #2a303b; --code-bg: #20252f;
+  --warn: #e0a84f; --warn-soft: #2e2416; color-scheme: dark;
+} }
+:root[data-theme="dark"] {
+  --bg: #13161c; --surface: #1b1f27; --fg: #e7eaf0; --muted: #9aa3b2;
+  --accent: #8aa8f5; --accent-soft: #1f2840; --line: #2a303b; --code-bg: #20252f;
+  --warn: #e0a84f; --warn-soft: #2e2416; color-scheme: dark;
+}
+body { background: var(--bg); color: var(--fg); margin: 0; font: 16px/1.6 Inter, system-ui, sans-serif; }
+.wrap { max-width: 780px; margin: 0 auto; padding-block: 44px 80px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+h1, h2, h3 { font-family: "Space Grotesk", Inter, system-ui, sans-serif; line-height: 1.25; text-wrap: balance; }
+h1 { font-size: 1.9rem; margin: 0 0 6px; }
+h2 { font-size: 1.25rem; margin: 40px 0 10px; padding-top: 22px; border-top: 1px solid var(--line); }
+h3 { font-size: 1.02rem; margin: 24px 0 6px; }
+.sub { color: var(--muted); margin: 0; }
+p { margin: 10px 0; } ul, ol { padding-left: 22px; } li { margin: 5px 0; }
+code { font-family: var(--mono); font-size: .85em; background: var(--code-bg); padding: 1px 5px; border-radius: 4px; }
+pre { font-family: var(--mono); font-size: .82rem; line-height: 1.5; background: var(--code-bg); border: 1px solid var(--line);
+  border-radius: 8px; padding: 14px 16px; overflow-x: auto; margin: 12px 0; }
+pre code { background: none; padding: 0; font-size: inherit; }
+table { border-collapse: collapse; width: 100%; font-size: .9rem; font-variant-numeric: tabular-nums; }
+.tw { overflow-x: auto; margin: 12px 0; }
+th, td { text-align: left; padding: 7px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-size: .74rem; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); }
+.status { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 14px 18px; margin: 20px 0; }
+.note { background: var(--warn-soft); border-radius: 8px; padding: 12px 16px; margin: 14px 0; }
+.note b { color: var(--warn); }
+.tag { display: inline-block; font-size: .72rem; letter-spacing: .05em; text-transform: uppercase;
+  color: var(--accent); background: var(--accent-soft); padding: 2px 8px; border-radius: 999px; margin-right: 6px; }
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono&display=swap">
+
+<div class="wrap">
+<h1>Vidya Voice Backend Handoff</h1>
+<p class="sub">Integrating the TTS service into the VidyaNX backend: Redis + Blob caching, streaming, limits · 3 Dec 2026</p>
+
+<div class="status">
+<p><b>Where things stand.</b> The voice service is live on Azure (<code>vidya-tts</code> container app, T4 GPU). Engine: Maya2-native, voice <b>Charvi</b>, Hindi / Marathi / English. Measured on production: first audio of a new sentence ~150–200 ms (server side), a full sentence in 1.7 s median, generation 2× faster than playback, 0 errors in 53+ requests.</p>
+<p>The container is deliberately stateless: text in, audio out. <b>Everything below is backend work</b>: caching, ordering, limits, identity. The orchestration module is written and tested; this page is how to wire it in.</p>
+</div>
+
+<h2>The code you get</h2>
+<p>The <code>backend/</code> folder (shared separately). Requires Node 18+ (uses built-in <code>fetch</code>); tested on Node 24.</p>
+<div class="tw"><table>
+<tr><th>File</th><th>What it does</th></tr>
+<tr><td><code>tts-pipeline.js</code></td><td>Sentence splitting, cache keys, streaming, ordering, retries, voice/model identity checks</td></tr>
+<tr><td><code>stores.js</code></td><td>Cache adapters: Redis (hot), Blob (permanent), layered with write-through and backfill</td></tr>
+<tr><td><code>prerender.js</code></td><td>Batch job that fills the cache with fixed content (lessons, greetings)</td></tr>
+<tr><td><code>test-pipeline.js</code></td><td>18 offline unit tests: <code>npm test</code></td></tr>
+<tr><td><code>test-stores.js</code></td><td>Integration tests against real Redis + Blob, optionally live TTS: <code>npm run test:stores</code></td></tr>
+<tr><td><code>README.md</code>, <code>package.json</code></td><td>Usage and dependencies (<code>ioredis</code>, <code>@azure/storage-blob</code>)</td></tr>
+</table></div>
+<p>Tested: unit suite 18/18; adapters 11/11 against real Redis 7 and Azure's Blob emulator, including binary integrity, write-through, Blob→Redis backfill, and Redis outages; streaming end to end against the production service (first audio 307–460 ms from a laptop in India, cached replay 0 ms and byte-identical).</p>
+
+<h2>Tasks</h2>
+
+<h3>1 · Provision Azure resources <span class="tag">DevOps</span></h3>
+<ul>
+<li><b>Azure Cache for Redis</b>, region <code>southeastasia</code>, Standard C1 or C2 to start (spec target 5–10 GB as usage grows). Set <code>maxmemory-policy allkeys-lru</code>. Use the TLS port 6380.</li>
+<li><b>Storage account</b> + a <b>private</b> container <code>tts-audio</code> (the adapter creates it if missing). No lifecycle deletion rule: storage is cheap, regeneration is not.</li>
+<li>CDN in front of the Blob container is optional and can come later.</li>
+</ul>
+
+<h3>2 · Configure environment</h3>
+<pre><code>TTS_BASE_URL=https://vidya-tts.&lt;internal-env-domain&gt;   # internal address once ingress is locked
+TTS_VOICE=Charvi
+TTS_MODEL_VERSION=maya2-native-1.0
+TTS_TAIL_CONCURRENCY=3
+REDIS_URL=rediss://:&lt;access-key&gt;@&lt;name&gt;.redis.cache.windows.net:6380
+AZURE_STORAGE_CS=&lt;storage account connection string&gt;</code></pre>
+<p>Keep these in Key Vault / app settings, never in source or the client app.</p>
+
+<h3>3 · Wire the cache and the speak endpoint</h3>
+<pre><code>const { streamAnswer } = require("./tts/tts-pipeline");
+const { layered, redisStore, blobStore } = require("./tts/stores");
+
+// once, at startup
+const ttsCache = layered(
+  redisStore({ url: process.env.REDIS_URL }),
+  blobStore({ connectionString: process.env.AZURE_STORAGE_CS }),
+);
+
+// authenticated route
+app.post("/vidya/speak", requireStudent, async (req, res) =&gt; {
+  const { answer, language } = req.body;          // hindi | marathi | english
+  // (4) check limits here; if over, return text-only (no audio), not an error
+  res.setHeader("Content-Type", "audio/mpeg");
+  const failed = [];
+  for await (const part of streamAnswer(answer, { language, cache: ttsCache })) {
+    if (part.error) failed.push(part.sequence);   // app shows these sentences as text
+    else res.write(part.chunk);                    // one continuous MP3 stream
+  }
+  res.end();
+});</code></pre>
+<ul>
+<li><code>streamAnswer</code> splits the answer into sentences, serves cached ones instantly, streams new ones from the GPU as they generate, and writes every completed clip to Redis + Blob. A clip that fails mid-stream is never cached.</li>
+<li>One failed sentence never stops the answer: it's reported and skipped, so the lesson continues with that sentence shown as text.</li>
+<li>If you need per-sentence URLs instead of a stream (e.g. a CDN-only client), use <code>synthesizeAnswerManifest()</code> — see the README.</li>
+</ul>
+
+<h3>4 · Per-student limits (spec)</h3>
+<div class="tw"><table>
+<tr><th>Limit</th><th>Value</th><th>Suggested implementation</th></tr>
+<tr><td>Per student per minute</td><td>30 lines</td><td><code>INCR vlim:min:&lt;student&gt;:&lt;yyyymmddhhmm&gt;</code> + <code>EXPIRE 120</code></td></tr>
+<tr><td>Per student per day</td><td>1,500 chars</td><td><code>INCRBY vlim:day:&lt;student&gt;:&lt;yyyymmdd&gt; &lt;chars&gt;</code> + <code>EXPIRE 172800</code></td></tr>
+<tr><td>Per student per month</td><td>25,000 chars</td><td><code>INCRBY vlim:mon:&lt;student&gt;:&lt;yyyymm&gt;</code> + <code>EXPIRE 40 days</code></td></tr>
+<tr><td>Fleet per month</td><td>100 crore chars</td><td><code>INCRBY vlim:fleet:&lt;yyyymm&gt;</code>; alert at 80%, throttle at 100%; plus an Azure budget alert</td></tr>
+</table></div>
+<p>Use the same Redis (<code>redisStore(...).client</code> exposes the connection). Day and month boundaries in IST. When a limit is hit, send the answer as <b>text only</b>; never block the lesson.</p>
+<div class="note"><b>Decision needed:</b> count characters of every voiced answer (simple, matches the spec literally), or only characters that missed the cache (cached audio costs nothing). Recommend starting with every voiced answer; refine later if limits feel tight.</div>
+
+<h3>5 · Pre-render fixed content</h3>
+<pre><code>AZURE_STORAGE_CS="..." node prerender.js --file lesson-lines.txt --language hindi</code></pre>
+<p>One sentence or paragraph per line; it uses the same splitter and cache keys as live traffic, skips anything already stored, and retries through restarts. Run it for all lab narration and common lines (greetings, praise, corrections), off-peak. Re-run whenever lessons change.</p>
+
+<h3>6 · Security</h3>
+<ul>
+<li>The TTS service must accept traffic <b>only from the backend</b> (internal ingress or IP allowlist). The TTS URL never ships in the student app.</li>
+<li>Never pass a client-supplied <code>voice</code> to the TTS service. The module sends <code>TTS_VOICE</code> itself.</li>
+</ul>
+
+<h3>7 · Client app (app team)</h3>
+<ul>
+<li>Play the <code>audio/mpeg</code> response progressively as it arrives; show failed sentences as text.</li>
+<li>Keep a small on-device cache (~50 MB LRU) of played answers.</li>
+<li>Disclose that Vidya's voice is AI-generated; credit AI voice components in About (Maya Research; Kyutai Mimi codec, CC-BY-4.0, requires attribution).</li>
+</ul>
+
+<h2>Rules that prevent subtle bugs</h2>
+<ul>
+<li><b>Don't change <code>TTS_VOICE</code> or <code>TTS_MODEL_VERSION</code> casually.</b> They're part of every cache key: changing them re-voices everything and regenerates all audio. They must also match the container; if they don't, the module refuses the audio with an "identity mismatch" error instead of caching the wrong voice. Seeing that error means a configuration mismatch.</li>
+<li><b>Don't change the cache key formula</b> or write audio into the cache from anywhere else: <code>sha256(text | voice | language | model version | format)</code>, Blob path <code>tts/&lt;first 2 chars&gt;/&lt;hash&gt;.mp3</code>.</li>
+<li><b>Don't send whole answers as one TTS request;</b> the module splits them (max 800 chars per sentence).</li>
+<li><b>Redis is allowed to fail.</b> Each Redis command is capped at 500 ms, then the cache falls through to Blob and then the GPU. Audio keeps working; it just costs more.</li>
+</ul>
+
+<h2>Testing and acceptance</h2>
+<pre><code>npm install
+npm test                                           # 18 unit tests, offline
+REDIS_URL=... AZURE_STORAGE_CS=... LIVE=1 npm run test:stores   # real Azure Redis + Blob + live TTS</code></pre>
+<div class="tw"><table>
+<tr><th>Check</th><th>Target</th></tr>
+<tr><td>Cached sentence, first audio (from backend)</td><td>&lt; 200 ms</td></tr>
+<tr><td>New sentence, first audio (from backend)</td><td>&lt; 500 ms</td></tr>
+<tr><td>Gaps inside an answer</td><td>none</td></tr>
+<tr><td>Failed sentence</td><td>shown as text, answer continues</td></tr>
+<tr><td>Same answer asked twice</td><td>second time makes zero TTS calls</td></tr>
+<tr><td>Over a student limit</td><td>text-only answer, no error</td></tr>
+</table></div>
+
+<p class="sub" style="margin-top:32px">Questions: Palash. Service-side reference: <code>services/tts-maya/README.md</code>; module reference: <code>backend/README.md</code>.</p>
+</div>

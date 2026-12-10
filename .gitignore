@@ -1,0 +1,40 @@
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Secrets — never commit (connection strings, keys)
+.env
+.env.*
+*.pem
+*.key
+
+# Dependencies and environments (recreate with npm install / pip install)
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+tts-test/
+
+# Model weights — huge; the Dockerfiles download / copy them
+services/tts-parler/models/
+
+# Third-party engine source (Apache-2.0), restore with:
+#   git clone https://github.com/MayaResearch/maya2-native tools/maya2-native-src
+#   git -C tools/maya2-native-src checkout c6b376868e268551d065c4206193e96257bef4a1
+tools/maya2-native-src/
+
+# Generated / build output (re-created by the scripts)
+tools/lab-lines/dist/
+tools/lab-lines/lines.all.json
+tools/lab-lines/unique_sentences.json
+tools/lab-lines/*.err
+lab-audio-output/
+backend/tts-store/
+backend/lab's_voice/tts/
+
+# Audio — lives in Azure Blob, not in git
+samples/
+*.mp3
+*.wav
+*.m4a

@@ -1,0 +1,6 @@
+*.mp3
+*.wav
+.DS_Store
+node_modules
+README.md
+*.md
