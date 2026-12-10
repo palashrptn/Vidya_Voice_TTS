@@ -41,4 +41,7 @@ node test-stores.js                        # needs local Redis + Azurite
 node benchmark.js https://vidya-tts.icyrock-9c3d5f26.southeastasia.azurecontainerapps.io
 ```
 
+Pre-recording the lab voice (Chemistry, Physics, Maths, Biology) on a Mac:
+see [tools/lab-audio/README.md](tools/lab-audio/README.md).
+
 See each folder's README for details.

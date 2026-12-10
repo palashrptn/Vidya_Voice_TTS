@@ -1,0 +1,164 @@
+{
+ "clips": {
+  "e50c42fb0e86c9bbf3962fa9b5828caf8ccce3b502bf7f6cab905475ab7261af": {
+   "file": "tts/e5/e50c42fb0e86c9bbf3962fa9b5828caf8ccce3b502bf7f6cab905475ab7261af.mp3",
+   "text": "There!",
+   "language": "english",
+   "lab": "chemistry",
+   "used_in": [
+    "chemistry/neutralisation/6"
+   ],
+   "duration_s": 0.56,
+   "stops": [
+    "aeos_argmax"
+   ],
+   "voice": "Charvi",
+   "model_version": "maya2-native-1.0",
+   "created": "2026-12-10T10:14:48"
+  },
+  "7563b93c5a95ef8d7424755984e08efbce1268b635005128aa833514cc26b070": {
+   "file": "tts/75/7563b93c5a95ef8d7424755984e08efbce1268b635005128aa833514cc26b070.mp3",
+   "text": "Cap it again.",
+   "language": "english",
+   "lab": "chemistry",
+   "used_in": [
+    "chemistry/neutralisation/2"
+   ],
+   "duration_s": 0.56,
+   "stops": [
+    "aeos_argmax"
+   ],
+   "voice": "Charvi",
+   "model_version": "maya2-native-1.0",
+   "created": "2026-12-10T10:14:49"
+  },
+  "adfbc95dad5587149a98f3a539da4c62b47727866eb07db5098c69d84b1a74e7": {
+   "file": "tts/ad/adfbc95dad5587149a98f3a539da4c62b47727866eb07db5098c69d84b1a74e7.mp3",
+   "text": "Done!",
+   "language": "english",
+   "lab": "chemistry",
+   "used_in": [
+    "chemistry/flame-test/8"
+   ],
+   "duration_s": 0.72,
+   "stops": [
+    "aeos_argmax"
+   ],
+   "voice": "Charvi",
+   "model_version": "maya2-native-1.0",
+   "created": "2026-12-10T10:14:54"
+  },
+  "69c5b38041b2ba8ed14b85fc61fa6cb13ce2779f89b7d3639bc5e68269c1b002": {
+   "file": "tts/69/69c5b38041b2ba8ed14b85fc61fa6cb13ce2779f89b7d3639bc5e68269c1b002.mp3",
+   "text": "A colloid.",
+   "language": "english",
+   "lab": "chemistry",
+   "used_in": [
+    "chemistry/act-solution-suspension-colloid/4"
+   ],
+   "duration_s": 0.96,
+   "stops": [
+    "aeos_argmax"
+   ],
+   "voice": "Charvi",
+   "model_version": "maya2-native-1.0",
+   "created": "2026-12-10T10:14:58"
+  },
+  "9820a133d48a055d1f299860e53a9f2ddcdb64e95295f1c3fa8176b498dd9af9": {
+   "file": "tts/98/9820a133d48a055d1f299860e53a9f2ddcdb64e95295f1c3fa8176b498dd9af9.mp3",
+   "text": "That's copper.",
+   "language": "english",
+   "lab": "chemistry",
+   "used_in": [
+    "chemistry/flame-test/6"
+   ],
+   "duration_s": 0.96,
+   "stops": [
+    "aeos_argmax"
+   ],
+   "voice": "Charvi",
+   "model_version": "maya2-native-1.0",
+   "created": "2026-12-10T10:14:58"
+  },
+  "30934d53b28df4fec59d1be971406f37016186f0a6e4e698f10e1a24b812c6cc": {
+   "file": "tts/30/30934d53b28df4fec59d1be971406f37016186f0a6e4e698f10e1a24b812c6cc.mp3",
+   "text": "Hear that fizz?",
+   "language": "english",
+   "lab": "chemistry",
+   "used_in": [
+    "chemistry/co2-limewater/4"
+   ],
+   "duration_s": 1.12,
+   "stops": [
+    "aeos_argmax"
+   ],
+   "voice": "Charvi",
+   "model_version": "maya2-native-1.0",
+   "created": "2026-12-10T10:15:02"
+  },
+  "3229e66d092e2a798f3a6a19d870dec1ce85639f0b69e343538a163073f1bb90": {
+   "file": "tts/32/3229e66d092e2a798f3a6a19d870dec1ce85639f0b69e343538a163073f1bb90.mp3",
+   "text": "Heat gently.",
+   "language": "english",
+   "lab": "chemistry",
+   "used_in": [
+    "chemistry/benedicts-glucose/6"
+   ],
+   "duration_s": 1.2,
+   "stops": [
+    "aeos_argmax"
+   ],
+   "voice": "Charvi",
+   "model_version": "maya2-native-1.0",
+   "created": "2026-12-10T10:15:04"
+  },
+  "2afbc9edbcc285a4d88cd7c06fb6f4a6f55ac1df7b46df49b1649a9daf2bb5f1": {
+   "file": "tts/2a/2afbc9edbcc285a4d88cd7c06fb6f4a6f55ac1df7b46df49b1649a9daf2bb5f1.mp3",
+   "text": "Note it as t₁.",
+   "language": "english",
+   "lab": "chemistry",
+   "used_in": [
+    "chemistry/neutralisation-enthalpy/3"
+   ],
+   "duration_s": 1.44,
+   "stops": [
+    "aeos_argmax"
+   ],
+   "voice": "Charvi",
+   "model_version": "maya2-native-1.0",
+   "created": "2026-12-10T10:15:09"
+  },
+  "1baa509e4f91f6ec7add9f336ffa89b0e82c93d673a909bc56c6c30dae07d298": {
+   "file": "tts/1b/1baa509e4f91f6ec7add9f336ffa89b0e82c93d673a909bc56c6c30dae07d298.mp3",
+   "text": "A true solution.",
+   "language": "english",
+   "lab": "chemistry",
+   "used_in": [
+    "chemistry/act-solution-suspension-colloid/3"
+   ],
+   "duration_s": 1.28,
+   "stops": [
+    "aeos_argmax"
+   ],
+   "voice": "Charvi",
+   "model_version": "maya2-native-1.0",
+   "created": "2026-12-10T10:15:16"
+  },
+  "aabf0dfd2c19fad9365293abea2a849596b0a43d60609829f54e6109a0481c4a": {
+   "file": "tts/aa/aabf0dfd2c19fad9365293abea2a849596b0a43d60609829f54e6109a0481c4a.mp3",
+   "text": "Turn off the gas.",
+   "language": "english",
+   "lab": "chemistry",
+   "used_in": [
+    "chemistry/burning-magnesium/6"
+   ],
+   "duration_s": 1.28,
+   "stops": [
+    "aeos_argmax"
+   ],
+   "voice": "Charvi",
+   "model_version": "maya2-native-1.0",
+   "created": "2026-12-10T10:15:16"
+  }
+ }
+}
