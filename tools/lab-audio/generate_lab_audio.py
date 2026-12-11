@@ -10,6 +10,10 @@ Examples:
     .venv/bin/python generate_lab_audio.py --input lessons.csv                # generate (resumable)
     .venv/bin/python generate_lab_audio.py --input lessons.csv --only phy-01-magnets --languages hindi
 
+Lab sentences for the live app's cache (backend/lab's_voice/sentences-to-record.csv):
+    .venv/bin/python generate_lab_audio.py --input "../../backend/lab's_voice/sentences-to-record.csv" --lab maths
+    -> <out>/tts/<2>/<key>.mp3 (the Blob layout of container tts-audio) + <out>/tts-manifest.json
+
 Input: CSV or JSON, see README.md and lessons.sample.csv.
   CSV long : experiment_id, step, language, text
   CSV wide : experiment_id, step, hindi, marathi, english
@@ -98,6 +102,40 @@ def read_lines(path):
     return out
 
 
+def is_sentence_csv(path):
+    """True for backend/lab's_voice/sentences-to-record.csv (columns file, lab, language, text)."""
+    if Path(path).suffix.lower() != ".csv":
+        return False
+    with open(path, newline="", encoding="utf-8-sig") as f:
+        head = next(csv.reader(f), [])
+    return "file" in [c.strip().lower() for c in head]
+
+
+def read_sentences(path, voice, labs=None):
+    """sentences-to-record.csv -> one line per sentence, saved at its backend cache path
+    tts/<2>/<sha256(text|voice|language|model|mp3)>.mp3, so the live app finds it as a cache hit.
+    The key is recomputed from the text and must equal the file name (else the clip would never be used)."""
+    out = []
+    with open(path, newline="", encoding="utf-8-sig") as f:
+        for i, r in enumerate(csv.DictReader(f), 2):
+            r = {k.strip().lower(): (v or "") for k, v in r.items() if k}
+            if labs and r["lab"].strip().lower() not in labs:
+                continue
+            lang = LANG_NAMES.get(r["language"].strip().lower())
+            if not lang:
+                raise ValueError(f"row {i}: unknown language {r['language']!r}")
+            text = " ".join(r["text"].split())           # = backend normalizeText
+            rel = r["file"].strip()
+            key = hashlib.sha256(f"{text}|{voice}|{lang}|{MODEL_VERSION}|mp3".encode()).hexdigest()
+            if rel != f"tts/{key[:2]}/{key}.mp3":
+                raise ValueError(f"row {i}: {rel} is not the cache key of its text for voice {voice}, "
+                                 f"model {MODEL_VERSION} (re-run tools/lab-lines, or check --voice)")
+            out.append({"experiment_id": r["lab"].strip().lower(), "step": key[:12], "language": lang,
+                        "text": text, "path": rel,
+                        "text_sha1": hashlib.sha1(f"{lang}|{text}".encode()).hexdigest()})
+    return out
+
+
 # ------------------------------------------------------------------ output
 def to_mp3(wav, dest):
     tmp = dest.with_suffix(".tmp.mp3")
@@ -128,6 +166,45 @@ def save_manifest(path, entries, voice):
     os.replace(tmp, path)
 
 
+RESTART_CODE = 75          # worker exit code: "over the memory cap, restart me"
+WORKER_ENV = "LAB_AUDIO_WORKER"
+
+
+def footprint_gb():
+    """This process's memory as Activity Monitor's Memory column shows it (macOS phys_footprint)."""
+    import ctypes
+    class RU(ctypes.Structure):   # rusage_info_v2, up to ri_phys_footprint
+        _fields_ = [("uuid", ctypes.c_uint8 * 16)] + [(n, ctypes.c_uint64) for n in (
+            "user", "system", "pkg_idle_wkups", "interrupt_wkups", "pageins", "wired_size",
+            "resident_size", "phys_footprint", "start", "exit", "child_user", "child_system",
+            "child_pkg_idle_wkups", "child_interrupt_wkups", "child_pageins", "child_elapsed",
+            "diskio_read", "diskio_written")]
+    ru = RU()
+    if ctypes.CDLL("/usr/lib/libSystem.B.dylib").proc_pid_rusage(os.getpid(), 2, ctypes.byref(ru)) != 0:
+        return 0.0
+    return ru.phys_footprint / 2**30
+
+
+def supervise():
+    """Run the real work in a child process; when the child goes over --max-gb it saves,
+    exits with RESTART_CODE and is started again (resumes from the manifest, ~30 s model load)."""
+    env = dict(os.environ, **{WORKER_ENV: "1"})
+    restarts = 0
+    while True:
+        p = subprocess.Popen([sys.executable, str(Path(__file__).resolve()), *sys.argv[1:]], env=env)
+        try:
+            rc = p.wait()
+        except KeyboardInterrupt:
+            rc = p.wait()          # the child got Ctrl+C too and saves its state
+            return rc
+        if rc != RESTART_CODE:
+            if restarts:
+                print(f"(worker restarted {restarts}x to stay under the memory cap)")
+            return rc
+        restarts += 1
+        print(f"\n--- memory cap reached: restarting the worker (restart {restarts}) ---\n", flush=True)
+
+
 def hms(s):
     s = int(s)
     return f"{s // 3600}h {s % 3600 // 60:02d}m" if s >= 3600 else f"{s // 60}m {s % 60:02d}s"
@@ -141,12 +218,23 @@ def main():
     ap.add_argument("--voice", default="Charvi")
     ap.add_argument("--languages", help="comma list, e.g. hindi,marathi")
     ap.add_argument("--only", help="comma list of experiment ids")
+    ap.add_argument("--lab", help="sentence CSV only: comma list of labs, e.g. maths")
     ap.add_argument("--batch", type=int, default=8, help="lines decoded together (8 is fastest on M1 Pro)")
     ap.add_argument("--force", action="store_true", help="re-record even unchanged lines")
     ap.add_argument("--estimate", action="store_true", help="only count lines and estimate the time")
+    ap.add_argument("--max-gb", type=float, default=12.0,
+                    help="memory cap (Activity Monitor's Memory column); over it the worker saves and "
+                         "restarts itself. 0 = no cap. Default 12")
     a = ap.parse_args()
+    if a.max_gb and not a.estimate and os.environ.get(WORKER_ENV) != "1":
+        sys.exit(supervise())
 
-    lines = read_lines(a.input)
+    sentence_mode = is_sentence_csv(a.input)
+    if sentence_mode:
+        labs = {x.strip().lower() for x in a.lab.split(",")} if a.lab else None
+        lines = read_sentences(a.input, a.voice, labs)
+    else:
+        lines = read_lines(a.input)
     if a.languages:
         keep = {LANG_NAMES[x.strip().lower()] for x in a.languages.split(",")}
         lines = [l for l in lines if l["language"] in keep]
@@ -155,7 +243,7 @@ def main():
         lines = [l for l in lines if l["experiment_id"] in keep]
 
     out = Path(a.out)
-    man_path = out / "labs" / "manifest.json"
+    man_path = out / ("tts-manifest.json" if sentence_mode else "labs/manifest.json")
     manifest = load_manifest(man_path)
     todo = [l for l in lines if a.force or not (out / l["path"]).exists()
             or manifest.get(l["path"], {}).get("text_sha1") != l["text_sha1"]
@@ -168,7 +256,7 @@ def main():
     print(f"Input: {len(lines)} lines, {n_exp} experiments  {by_lang}")
     print(f"To record: {len(todo)}  (already done and unchanged: {len(lines) - len(todo)})")
     if not todo:
-        print(f"Nothing to do. Files in {out / 'labs'}")
+        print(f"Nothing to do. Files in {out}")
         return
 
     from maya_mac import MacMaya                      # loads torch only when needed
@@ -209,14 +297,19 @@ def main():
             rate = done_audio / el if el else MAC_RTF
             left = max(0.0, exp_audio - done_audio) / max(rate, 1e-6)
             warn = "  <-- check: hit the length cap" if "cap" in info["stops"] else ""
+            gb = footprint_gb()
             print(f"[{n}/{len(todo)}] {key}  {info['audio_s']:.1f}s audio | "
-                  f"speed {rate:.2f}x | left ~{hms(left)}{warn}", flush=True)
+                  f"speed {rate:.2f}x | left ~{hms(left)} | mem {gb:.1f} GB{warn}", flush=True)
+            # n >= 5: never restart-loop when the cap is set below what the model needs to load
+            if a.max_gb and os.environ.get(WORKER_ENV) == "1" and gb > a.max_gb and n >= 5:
+                print(f"Memory {gb:.1f} GB > cap {a.max_gb:g} GB: {n} files saved, restarting.", flush=True)
+                sys.exit(RESTART_CODE)
     except KeyboardInterrupt:
         print(f"\nStopped. {n} files saved; re-run the same command to continue.")
         return
     el = time.time() - t0
     print(f"\nDone: {n} files, {hms(done_audio)} of audio in {hms(el)} "
-          f"(speed {done_audio / el:.2f}x). Output: {out / 'labs'}")
+          f"(speed {done_audio / el:.2f}x). Output: {out}")
 
 
 if __name__ == "__main__":

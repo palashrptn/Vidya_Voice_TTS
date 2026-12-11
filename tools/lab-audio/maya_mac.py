@@ -20,6 +20,7 @@ Mac-specific choices (measured on an M1 Pro, 16 GB):
 from __future__ import annotations
 
 import collections
+import gc
 import os
 import sys
 import time
@@ -215,4 +216,10 @@ class MacMaya:
                         "stops": [job["reasons"][k] for k in range(len(job["pieces"]))],
                         "wall_s": round(time.time() - job["t0"], 1)}
                     job["codes"] = None
+                    # Without this the MPS allocator keeps a buffer for every KV-cache size it
+                    # has seen (measured: 7.6 -> 9+ GB in 32 lines, ~23 GB over a long run).
+                    # Costs no measurable speed.
+                    gc.collect()
+                    if dev == "mps":
+                        torch.mps.empty_cache()
             rows = keep
