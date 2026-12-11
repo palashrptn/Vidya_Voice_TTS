@@ -14,12 +14,14 @@ Same weights + same rules => same voice as the Azure service; only the GPU diffe
 
 Mac-specific choices (measured on an M1 Pro, 16 GB):
   - backbone fp16: bf16 has no native support on M1 (700 ms/step vs 71 ms in fp16)
+  - depth decoder fp16, as in the production engine (1.1 GB less memory)
   - many lines decoded together: the depth decoder is launch-bound, 8 rows cost
     ~1.1x one row, so lines are batched (continuous batching, BATCH rows).
 """
 from __future__ import annotations
 
 import collections
+import gc
 import gc
 import os
 import sys
@@ -72,7 +74,7 @@ class MacMaya:
         self.model, _ = load_model_for_eval(r["ckpt"], device=self.dev, dtype=DT, cfg=mcfg,
                                             config=str(MAYA_SRC / "configs/s3_fresh_v1.yaml"),
                                             amortize_frac=1.0, require_anchor=True, verbose=False)
-        self.model.depth.float()
+        self.model.depth.float()          # speaker memory is computed in fp32, then the depth stack goes fp16
         self.model.eval()
         self.packer = PackerV2(self.model.backbone.tokenizer, self.model.backbone.token_ids, max_tokens=8192)
         self.prior = S.load_prior(str(MAYA_SRC / "configs/text_frames_prior.json"))
@@ -91,6 +93,10 @@ class MacMaya:
         with torch.inference_mode():
             refs = torch.as_tensor(v.spk_refs, device=self.dev)[None]
             v.mem = self.model.depth.spk_memory(refs, "ecapa", null_mask=torch.tensor([not use_mem], device=self.dev))
+        # depth decoder in fp16 like the production engine (EngineConfig.depth_dtype="fp16"): same speed
+        # on MPS as fp32 and 1.1 GB less memory (matters on a 16 GB Mac)
+        self.model.depth.half()
+        v.mem = v.mem.half()
         v.rmask = torch.ones(1, 1, dtype=torch.bool, device=self.dev)
         self.load_s = time.time() - t0
         log(f"[maya] loaded on {self.dev} in {self.load_s:.0f}s, voice={v.id}")
@@ -183,7 +189,7 @@ class MacMaya:
                 live.append((i, r, cb0))
             # ---- depth decoder: all live rows in one batch
             if live:
-                hb = torch.cat([r.h for _, r, _ in live], 0).float()
+                hb = torch.cat([r.h for _, r, _ in live], 0).half()
                 cb = torch.tensor([c for _, _, c in live], device=dev)
                 n = len(live)
                 frames = S.depth_generate(m.depth, hb, cb, v.mem.expand(n, -1, -1).contiguous(), Q, DEPTH_TEMP,

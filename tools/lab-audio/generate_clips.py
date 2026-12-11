@@ -68,9 +68,6 @@ def main():
     if a.limit:
         todo = todo[: a.limit]
     print(f"Clips: {len(clips)} total, {len(clips) - len(todo) if not a.limit else len(clips) - len([c for c in clips.values() if not path_of(c['key']).exists()])} done, {len(todo)} to record")
-    if not todo:
-        return
-
     from maya_mac import MacMaya
     if a.estimate:
         import s2_serve_controls as S
@@ -80,8 +77,26 @@ def main():
         print(f"Estimated audio {hms(audio)}, time on this Mac ~{hms(audio / MAC_RTF)}")
         return
 
+    if not todo and a.estimate:
+        return
     man_path = out / "manifest.json"
     manifest = json.loads(man_path.read_text(encoding="utf-8")) if man_path.exists() else {"clips": {}}
+    # clips on disk but missing from the manifest (a run killed between manifest saves): add them back
+    import subprocess
+    missing = [c for c in clips.values() if path_of(c["key"]).exists() and c["key"] not in manifest["clips"]]
+    for c in missing:
+        k = c["key"]
+        dur = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
+                              str(path_of(k))], capture_output=True, text=True).stdout.strip()
+        manifest["clips"][k] = {"file": f"tts/{k[:2]}/{k}.mp3", "text": c["text"], "language": TTS_LANG[c["lang"]],
+                                "lab": c["lab"], "used_in": c["used_in"], "duration_s": round(float(dur or 0), 2),
+                                "stops": None, "voice": VOICE, "model_version": MODEL, "created": None}
+    if missing:
+        man_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=1), encoding="utf-8")
+        print(f"Manifest: added {len(missing)} clips that were on disk but not listed")
+    if not todo:
+        print("Nothing left to record.")
+        return
     m = MacMaya(voice=VOICE)
     todo.sort(key=lambda c: (c["lang"], len(c["text"])))
     by_key = {c["key"]: c for c in todo}
@@ -116,6 +131,8 @@ def main():
         os.replace(tmp, man_path)
     el = time.time() - t0
     print(f"\nDone: {n} clips, {hms(done)} audio in {hms(el)}. Hit length cap: {caps}. Output: {out / 'tts'}")
+    import build_audio_map
+    build_audio_map.main()
 
 
 if __name__ == "__main__":

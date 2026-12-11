@@ -140,11 +140,19 @@ def read_sentences(path, voice, labs=None):
 def to_mp3(wav, dest):
     tmp = dest.with_suffix(".tmp.mp3")
     dest.parent.mkdir(parents=True, exist_ok=True)
-    subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
-                    "-f", "f32le", "-ar", "24000", "-ac", "1", "-i", "-",
-                    "-codec:a", "libmp3lame", "-b:a", MP3_BITRATE, "-ac", "1",
-                    "-id3v2_version", "0", "-write_xing", "0", "-f", "mp3", str(tmp)],
-                   input=wav.astype("float32").tobytes(), check=True)
+    cmd = ["ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
+           "-f", "f32le", "-ar", "24000", "-ac", "1", "-i", "-",
+           "-codec:a", "libmp3lame", "-b:a", MP3_BITRATE, "-ac", "1",
+           "-id3v2_version", "0", "-write_xing", "0", "-f", "mp3", str(tmp)]
+    # ffmpeg can be killed when the Mac sleeps mid-clip (seen: SIGTRAP): retry rather than lose the run
+    for attempt in range(5):
+        try:
+            subprocess.run(cmd, input=wav.astype("float32").tobytes(), check=True)
+            break
+        except subprocess.CalledProcessError:
+            if attempt == 4:
+                raise
+            time.sleep(10 * (attempt + 1))
     os.replace(tmp, dest)
 
 

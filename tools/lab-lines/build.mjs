@@ -1,14 +1,15 @@
 // Bundle extract.ts with the VidyaNX repo's own source (read-only) into dist/extract.cjs.
-// Usage: node build.mjs [/path/to/VidyaNX]
+// Usage: node build.mjs [/path/to/VidyaNX] [entry name, default "extract" -> extract.ts; "extract-english"]
 import { build } from "esbuild";
 import path from "node:path";
 
 const REPO = path.resolve(process.argv[2] || "/Users/macbook/Documents/demo/VidyaNX");
+const ENTRY = process.argv[3] || "extract";
 const stub = /\.(css|scss|svg|png|jpe?g|gif|webp|mp3|m4a|wav|glb|gltf|woff2?)(\?.*)?$/;
 
 await build({
-  entryPoints: [path.join(import.meta.dirname, "extract.ts")],
-  outfile: path.join(import.meta.dirname, "dist/extract.cjs"),
+  entryPoints: [path.join(import.meta.dirname, `${ENTRY}.ts`)],
+  outfile: path.join(import.meta.dirname, `dist/${ENTRY}.cjs`),
   bundle: true,
   platform: "node",
   format: "cjs",
@@ -39,4 +40,4 @@ await build({
     },
   ],
 });
-console.error("built dist/extract.cjs");
+console.error(`built dist/${ENTRY}.cjs`);

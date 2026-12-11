@@ -38,3 +38,6 @@ samples/
 *.mp3
 *.wav
 *.m4a
+Vidya_Voice_TTS_physics.zip
+tts_daily.tsv
+cost_by_meter.tsv

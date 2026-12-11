@@ -153,6 +153,34 @@ Clips are uploaded to the same `tts/<xx>/<hash>.mp3` paths, which is where the b
 
 **Required backend fix (VidyaNX repo).** `backend/src/modules/labs/vidya-speech/vidya-speech.service.ts` currently answers "voice unavailable" (503) when the TTS service isn't configured, **before** checking the cache. It must check the Redis/Blob cache first; otherwise pre-recorded clips won't play while the GPU is off.
 
+## English lab (different from the science labs)
+
+The English lab (`frontend/src/modules/english-studio`) does not use hash names or Blob. It plays a
+line from `english-studio/audio/<line id>.mp3` whenever that file is in the folder (`audio/lineAudio.ts`
+picks up every `*.mp3` there when the app is built). No backend change is needed.
+
+Classes: the English lab is for classes 5–12, and none of its lines is limited to classes 5–8, so
+all 1,285 lines are heard by classes 9–12 (1,048 studio lines + 237 English Town lines).
+
+```bash
+# 1. extract (the app's own content; world-lines.csv in the repo is out of date, so it is not used)
+cd tools/lab-lines
+node build.mjs /Users/macbook/Documents/demo/VidyaNX extract-english
+node dist/extract-english.cjs > "../../backend/lab's_voice/english/lines.json"
+
+# 2. check how numbers and codes will be said ("6E 5321" -> "six E, five three two one")
+cd ../lab-audio
+.venv/bin/python generate_english.py --show-spoken
+.venv/bin/python generate_english.py --estimate        # ~2h 35m for all 1,285 lines
+
+# 3. generate (never while another generator is running)
+caffeinate -i .venv/bin/python generate_english.py     # --only town,cafe,... / --limit N to test
+```
+
+Output: `backend/lab's_voice/english/audio/<line id>.mp3` and `manifest.json` (text, spoken form,
+duration). To ship: copy `audio/*.mp3` into `frontend/src/modules/english-studio/audio/` in the
+VidyaNX repo and build. Every line is in Charvi's voice, including the characters Vidya plays.
+
 ## When lab text changes
 
 1. Re-run step 1 and step 2.
