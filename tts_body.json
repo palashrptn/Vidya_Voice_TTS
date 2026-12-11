@@ -1,0 +1,4 @@
+{"type":"ActualCost","timeframe":"Custom","timePeriod":{"from":"2026-12-01","to":"2026-12-11"},
+ "dataset":{"granularity":"Daily","aggregation":{"totalCost":{"name":"Cost","function":"Sum"},"qty":{"name":"UsageQuantity","function":"Sum"}},
+ "grouping":[{"type":"Dimension","name":"Meter"}],
+ "filter":{"dimensions":{"name":"ResourceId","operator":"In","values":["/subscriptions/d1f947a7-3ec7-4987-a2bf-2999c03d7801/resourcegroups/vidyanx-production/providers/microsoft.app/containerapps/vidya-tts"]}}}}

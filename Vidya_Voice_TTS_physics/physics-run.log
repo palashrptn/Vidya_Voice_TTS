@@ -1,0 +1,1393 @@
+Clips: 1367 total, 0 done, 1367 to record
+Loading weights:   0%|          | 0/350 [00:00<?, ?it/s]Loading weights: 100%|██████████| 350/350 [00:00<00:00, 5714.29it/s]
+[maya] loaded on mps in 48s, voice=Charvi
+Recording 1367 clips (~1h 04m audio, est. 2h 40m)
+[1/1367] en 0.6s | speed 0.01x | left ~106h 07m | Stop.
+[2/1367] en 0.6s | speed 0.02x | left ~53h 22m | Trial 1.
+[3/1367] en 0.8s | speed 0.02x | left ~47h 43m | Reset.
+[4/1367] en 1.0s | speed 0.02x | left ~48h 25m | Ohm's Law.
+[5/1367] en 1.0s | speed 0.03x | left ~40h 11m | Trial 3.
+[6/1367] en 1.1s | speed 0.03x | left ~34h 05m | Trial 2.
+[7/1367] en 1.2s | speed 0.04x | left ~28h 25m | Reading 1.
+[8/1367] en 1.3s | speed 0.04x | left ~24h 06m | Loudest!
+[9/1367] en 1.0s | speed 0.05x | left ~22h 28m | Reading 2.
+[10/1367] en 1.1s | speed 0.05x | left ~20h 46m | Reading 3.
+[11/1367] en 1.2s | speed 0.05x | left ~19h 23m | Reading 4.
+[12/1367] en 1.2s | speed 0.06x | left ~18h 07m | Reading 5.
+[13/1367] en 1.0s | speed 0.06x | left ~16h 49m | Record it.
+[14/1367] en 1.0s | speed 0.07x | left ~16h 07m | Screw Gauge.
+[15/1367] en 1.4s | speed 0.07x | left ~15h 24m | Record l₁.
+[16/1367] en 1.4s | speed 0.07x | left ~15h 42m | Record l₂.
+[17/1367] en 1.0s | speed 0.02x | left ~47h 04m | Boyle's Law.
+[18/1367] en 0.9s | speed 0.02x | left ~44h 54m | Close the key.
+/opt/homebrew/Cellar/python@3.11/3.11.18/Frameworks/Python.framework/Versions/3.11/lib/python3.11/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '
+Clips: 1367 total, 18 done, 1349 to record
+Loading weights:   0%|          | 0/350 [00:00<?, ?it/s]Loading weights: 100%|██████████| 350/350 [00:00<00:00, 9422.86it/s]
+[maya] loaded on mps in 28s, voice=Charvi
+Recording 1349 clips (~1h 03m audio, est. 2h 39m)
+[1/1349] en 1.0s | speed 0.06x | left ~18h 38m | And the second.
+[2/1349] en 1.2s | speed 0.10x | left ~10h 16m | Loss of weight.
+[3/1349] en 1.4s | speed 0.15x | left ~7h 07m | Reading at 0 s.
+[4/1349] en 1.8s | speed 0.18x | left ~5h 56m | Loud again: l₂.
+[5/1349] en 1.8s | speed 0.23x | left ~4h 42m | Record 220 Hz.
+[6/1349] en 2.1s | speed 0.25x | left ~4h 15m | Record 440 Hz.
+[7/1349] en 2.1s | speed 0.30x | left ~3h 29m | Record 60 rpm.
+[8/1349] en 1.0s | speed 0.29x | left ~3h 37m | Watch the bulb.
+[9/1349] en 2.6s | speed 0.31x | left ~3h 23m | Record 880 Hz.
+[10/1349] en 1.7s | speed 0.32x | left ~3h 18m | Use a 6 Ω bulb.
+[11/1349] en 1.4s | speed 0.31x | left ~3h 28m | Simple Pendulum.
+[12/1349] en 1.4s | speed 0.30x | left ~3h 30m | Reading at 10 s.
+[13/1349] en 1.4s | speed 0.30x | left ~3h 34m | Reading at 30 s.
+[14/1349] en 1.8s | speed 0.31x | left ~3h 22m | Reading at 20 s.
+[15/1349] en 2.7s | speed 0.34x | left ~3h 04m | Record 120 rpm.
+[16/1349] en 2.8s | speed 0.35x | left ~3h 01m | Record 180 rpm.
+[17/1349] en 1.8s | speed 0.37x | left ~2h 52m | Reading at 40 s.
+[18/1349] en 1.7s | speed 0.37x | left ~2h 52m | Reading at 50 s.
+[19/1349] en 1.2s | speed 0.36x | left ~2h 56m | Record the time.
+[20/1349] en 1.8s | speed 0.37x | left ~2h 49m | Reading at 60 s.
+[21/1349] en 1.8s | speed 0.38x | left ~2h 48m | Reading at 70 s.
+[22/1349] en 1.8s | speed 0.39x | left ~2h 42m | Reading at 80 s.
+[23/1349] en 1.9s | speed 0.37x | left ~2h 50m | Record at 40 cm.
+[24/1349] en 4.6s | speed 0.41x | left ~2h 34m | v = 2f(l₂ − l₁).
+[25/1349] en 1.9s | speed 0.43x | left ~2h 28m | Record at 50 cm.
+[26/1349] en 2.2s | speed 0.42x | left ~2h 31m | Record at 60 cm.
+[27/1349] en 1.7s | speed 0.43x | left ~2h 26m | Read the ammeter.
+[28/1349] en 1.5s | speed 0.44x | left ~2h 25m | Vernier Calipers.
+[29/1349] en 2.2s | speed 0.44x | left ~2h 22m | Record at 80 cm.
+[30/1349] en 1.2s | speed 0.44x | left ~2h 24m | Watch the ammeter.
+[31/1349] en 1.4s | speed 0.44x | left ~2h 23m | Record the start.
+[32/1349] en 1.3s | speed 0.43x | left ~2h 28m | Keep the key open.
+[33/1349] en 2.1s | speed 0.43x | left ~2h 26m | Record 0 % light.
+[34/1349] en 3.0s | speed 0.44x | left ~2h 22m | Use a 0.5 A fuse.
+[35/1349] en 1.0s | speed 0.44x | left ~2h 22m | Count for a while.
+[36/1349] en 1.4s | speed 0.42x | left ~2h 28m | Read the voltmeter.
+[37/1349] en 2.4s | speed 0.42x | left ~2h 30m | Record 50 % light.
+[38/1349] en 2.6s | speed 0.43x | left ~2h 27m | Record 25 % light.
+[39/1349] en 2.4s | speed 0.43x | left ~2h 25m | Record 75 % light.
+[40/1349] en 1.3s | speed 0.44x | left ~2h 22m | Put the burner out.
+[41/1349] en 1.4s | speed 0.43x | left ~2h 25m | The sound is faint.
+[42/1349] en 1.7s | speed 0.42x | left ~2h 29m | Stop the stopwatch.
+[43/1349] en 1.4s | speed 0.41x | left ~2h 31m | Record the balance.
+[44/1349] en 1.5s | speed 0.41x | left ~2h 33m | Record the red LED.
+[45/1349] en 1.4s | speed 0.41x | left ~2h 33m | Close the key again.
+[46/1349] en 3.1s | speed 0.41x | left ~2h 32m | Work out R = V / I.
+[47/1349] en 2.1s | speed 0.40x | left ~2h 34m | Record 100 % light.
+[48/1349] en 1.9s | speed 0.41x | left ~2h 34m | Note this length l₁.
+[49/1349] en 1.4s | speed 0.41x | left ~2h 33m | Record it once more.
+[50/1349] en 2.5s | speed 0.41x | left ~2h 31m | Use the 512 Hz fork.
+[51/1349] en 1.7s | speed 0.41x | left ~2h 33m | Record the blue LED.
+[52/1349] en 2.4s | speed 0.42x | left ~2h 30m | Use the 480 Hz fork.
+[53/1349] en 1.2s | speed 0.42x | left ~2h 29m | Listen to the pitch.
+[54/1349] en 1.8s | speed 0.42x | left ~2h 26m | Record reverse bias.
+[55/1349] en 1.7s | speed 0.43x | left ~2h 25m | Speed of a DC Motor.
+[56/1349] en 1.2s | speed 0.43x | left ~2h 25m | Switch the pump off.
+[57/1349] en 1.6s | speed 0.43x | left ~2h 25m | Start the stopwatch.
+[58/1349] en 1.5s | speed 0.43x | left ~2h 24m | Close the jaws fully.
+[59/1349] en 1.3s | speed 0.42x | left ~2h 26m | Let the needle settle.
+[60/1349] en 1.5s | speed 0.43x | left ~2h 25m | Record the green LED.
+[61/1349] en 1.5s | speed 0.43x | left ~2h 24m | Let the meters settle.
+[62/1349] en 1.4s | speed 0.43x | left ~2h 23m | Record the background.
+[63/1349] en 1.4s | speed 0.44x | left ~2h 21m | Switch the speaker on.
+[64/1349] en 1.4s | speed 0.44x | left ~2h 21m | Switch the output off.
+[65/1349] en 1.5s | speed 0.44x | left ~2h 21m | Archimedes' Principle.
+[66/1349] en 1.5s | speed 0.44x | left ~2h 21m | The beam settles level.
+[67/1349] en 1.5s | speed 0.43x | left ~2h 23m | Let the pointer settle.
+[68/1349] en 1.7s | speed 0.43x | left ~2h 23m | Read its weight in air.
+[69/1349] en 1.8s | speed 0.43x | left ~2h 22m | Close the key: click it.
+[70/1349] en 2.7s | speed 0.43x | left ~2h 23m | Use a 100 g brass mass.
+[71/1349] en 1.7s | speed 0.44x | left ~2h 22m | Subtract the zero error.
+[72/1349] en 2.6s | speed 0.44x | left ~2h 19m | Use a 200 g brass mass.
+[73/1349] en 2.5s | speed 0.45x | left ~2h 18m | Set the rheostat to 5 Ω.
+[74/1349] en 2.7s | speed 0.45x | left ~2h 18m | Set the rheostat to 2 Ω.
+[75/1349] en 1.8s | speed 0.45x | left ~2h 17m | Note the second compass.
+[76/1349] en 2.2s | speed 0.45x | left ~2h 15m | Set the battery to 12 V.
+[77/1349] en 2.6s | speed 0.45x | left ~2h 17m | Set the rheostat to 0 Ω.
+[78/1349] en 2.2s | speed 0.44x | left ~2h 18m | Set the rheostat to 10 Ω.
+[79/1349] en 2.5s | speed 0.45x | left ~2h 17m | Set the rheostat to 15 Ω.
+[80/1349] en 2.6s | speed 0.45x | left ~2h 15m | Set the rheostat to 20 Ω.
+[81/1349] en 2.2s | speed 0.46x | left ~2h 14m | Hang 100 g on the spring.
+[82/1349] en 3.4s | speed 0.46x | left ~2h 13m | Use the 5000 cpm source.
+[83/1349] en 2.7s | speed 0.46x | left ~2h 13m | Hang 200 g on the spring.
+[84/1349] en 2.8s | speed 0.47x | left ~2h 11m | Hang 300 g on the spring.
+[85/1349] en 1.6s | speed 0.46x | left ~2h 12m | Record the boiling point.
+[86/1349] en 1.9s | speed 0.47x | left ~2h 11m | Convex Lens Focal Length.
+[87/1349] en 1.7s | speed 0.47x | left ~2h 10m | Light-Dependent Resistor.
+[88/1349] en 2.6s | speed 0.48x | left ~2h 08m | Hang 400 g on the spring.
+[89/1349] en 1.8s | speed 0.47x | left ~2h 09m | Note the fork’s frequency.
+[90/1349] en 2.2s | speed 0.47x | left ~2h 08m | Turn the crank at 60 rpm.
+[91/1349] en 2.2s | speed 0.47x | left ~2h 10m | Turn the crank at 120 rpm.
+[92/1349] en 1.8s | speed 0.47x | left ~2h 09m | Switch the vacuum pump on.
+[93/1349] en 1.8s | speed 0.47x | left ~2h 08m | Read the gauge and listen.
+[94/1349] en 2.6s | speed 0.48x | left ~2h 07m | Turn the crank at 180 rpm.
+[95/1349] en 1.8s | speed 0.48x | left ~2h 06m | Record the series readings.
+[96/1349] en 2.2s | speed 0.48x | left ~2h 06m | Series & Parallel Circuits.
+[97/1349] en 1.6s | speed 0.48x | left ~2h 06m | The image is sharpest here.
+[98/1349] en 1.8s | speed 0.48x | left ~2h 07m | Cooling Curve of Hot Water.
+[99/1349] en 2.1s | speed 0.47x | left ~2h 08m | Lower the rheostat to 20 Ω.
+[100/1349] en 2.2s | speed 0.48x | left ~2h 07m | Record the reading at 20 Ω.
+[101/1349] en 2.0s | speed 0.48x | left ~2h 07m | Lower the rheostat to 10 Ω.
+[102/1349] en 1.8s | speed 0.48x | left ~2h 06m | Record the reading at 10 Ω.
+[103/1349] en 2.4s | speed 0.48x | left ~2h 05m | Lower the rheostat to 15 Ω.
+[104/1349] en 2.6s | speed 0.49x | left ~2h 04m | Record the reading at 15 Ω.
+[105/1349] en 4.2s | speed 0.49x | left ~2h 03m | Work out μ = sin i / sin r.
+[106/1349] en 1.7s | speed 0.49x | left ~2h 02m | Switch the light source on.
+[107/1349] en 1.8s | speed 0.49x | left ~2h 04m | Let the last drops run out.
+[108/1349] en 1.7s | speed 0.49x | left ~2h 04m | Verification of Hooke's Law.
+[109/1349] en 1.8s | speed 0.49x | left ~2h 03m | Put on safety goggles first.
+[110/1349] en 2.6s | speed 0.49x | left ~2h 03m | …and its − to the other end.
+[111/1349] en 1.9s | speed 0.49x | left ~2h 02m | Record the parallel readings.
+[112/1349] en 2.2s | speed 0.50x | left ~2h 01m | Open the key before rewiring.
+[113/1349] en 1.8s | speed 0.50x | left ~2h 01m | Note where the needle points.
+[114/1349] en 2.4s | speed 0.50x | left ~2h 01m | Switch the ray box’s lamp on.
+[115/1349] en 1.7s | speed 0.49x | left ~2h 01m | This is the background count.
+[116/1349] en 2.1s | speed 0.50x | left ~2h 01m | Principle of Moments — Lever.
+[117/1349] en 1.9s | speed 0.50x | left ~2h 01m | Pitch and Frequency of Sound.
+[118/1349] en 1.8s | speed 0.49x | left ~2h 02m | Empty the measuring cylinder.
+[119/1349] en 1.9s | speed 0.49x | left ~2h 03m | Lift the mass out of the can.
+[120/1349] en 3.0s | speed 0.49x | left ~2h 02m | Turn the frequency to 440 Hz.
+[121/1349] en 3.0s | speed 0.49x | left ~2h 01m | Turn the frequency to 220 Hz.
+[122/1349] en 1.8s | speed 0.50x | left ~2h 00m | Start with a short air column.
+[123/1349] en 3.1s | speed 0.50x | left ~1h 59m | Turn the frequency to 880 Hz.
+[124/1349] en 2.1s | speed 0.50x | left ~1h 58m | Stand the beaker on the gauze.
+[125/1349] en 1.6s | speed 0.50x | left ~1h 59m | Put the block back at the top.
+[126/1349] en 2.7s | speed 0.50x | left ~1h 59m | Motion Down an Inclined Plane.
+[127/1349] en 1.6s | speed 0.50x | left ~2h 00m | Click the switch on the motor.
+[128/1349] en 2.3s | speed 0.50x | left ~2h 00m | Watch the LED and the ammeter.
+[129/1349] en 2.2s | speed 0.50x | left ~1h 59m | How a Fuse Protects a Circuit.
+[130/1349] en 2.6s | speed 0.50x | left ~1h 59m | Let 0 % light fall on the LDR.
+[131/1349] en 2.5s | speed 0.50x | left ~1h 58m | Raise the pressure to 100 kPa.
+[132/1349] en 2.6s | speed 0.50x | left ~1h 58m | Raise the pressure to 150 kPa.
+[133/1349] en 2.5s | speed 0.51x | left ~1h 57m | Raise the pressure to 200 kPa.
+[134/1349] en 2.2s | speed 0.51x | left ~1h 57m | Raise the pressure to 250 kPa.
+[135/1349] en 2.2s | speed 0.51x | left ~1h 57m | Wait for the needles to settle.
+[136/1349] en 2.2s | speed 0.51x | left ~1h 57m | Keep the key open while wiring.
+[137/1349] en 2.0s | speed 0.50x | left ~1h 57m | Hang the spring from the clamp.
+[138/1349] en 2.6s | speed 0.51x | left ~1h 57m | Set the first resistor to 10 Ω.
+[139/1349] en 1.9s | speed 0.51x | left ~1h 57m | Place the beaker on the tripod.
+[140/1349] en 2.6s | speed 0.51x | left ~1h 56m | Read the angle of emergence ∠e.
+[141/1349] en 2.3s | speed 0.51x | left ~1h 55m | Magnetic Field of a Bar Magnet.
+[142/1349] en 1.9s | speed 0.51x | left ~1h 55m | Put a matchbox near the burner.
+[143/1349] en 2.4s | speed 0.51x | left ~1h 56m | Hang a 200 g load on the right.
+[144/1349] en 2.2s | speed 0.50x | left ~1h 57m | Record the load and the effort.
+[145/1349] en 2.8s | speed 0.51x | left ~1h 56m | Hang a 300 g load on the right.
+[146/1349] en 3.0s | speed 0.51x | left ~1h 56m | Hang a 400 g load on the right.
+[147/1349] en 2.6s | speed 0.51x | left ~1h 56m | Let 50 % light fall on the LDR.
+[148/1349] en 1.8s | speed 0.51x | left ~1h 55m | Turn the speaker’s loudness up.
+[149/1349] en 2.9s | speed 0.51x | left ~1h 55m | Let 75 % light fall on the LDR.
+[150/1349] en 3.1s | speed 0.51x | left ~1h 54m | Let 25 % light fall on the LDR.
+[151/1349] en 2.1s | speed 0.51x | left ~1h 55m | Read the extension on the scale.
+[152/1349] en 4.2s | speed 0.51x | left ~1h 54m | Change the LED to red (620 nm).
+[153/1349] en 2.6s | speed 0.52x | left ~1h 53m | Set the second resistor to 20 Ω.
+[154/1349] en 2.0s | speed 0.52x | left ~1h 53m | Refraction through a Glass Slab.
+[155/1349] en 2.6s | speed 0.51x | left ~1h 54m | Speed of Sound — Resonance Tube.
+[156/1349] en 2.9s | speed 0.51x | left ~1h 54m | LED in Forward and Reverse Bias.
+[157/1349] en 2.7s | speed 0.52x | left ~1h 53m | Let 100 % light fall on the LDR.
+[158/1349] en 2.0s | speed 0.52x | left ~1h 53m | Put a matchbox beside the candle.
+[159/1349] en 1.8s | speed 0.52x | left ~1h 52m | Put the thermometer in the water.
+[160/1349] en 2.7s | speed 0.52x | left ~1h 52m | Sound Needs a Medium (Bell Jar).
+[161/1349] en 2.4s | speed 0.52x | left ~1h 52m | Wait one minute (fast-forwarded).
+[162/1349] en 4.2s | speed 0.52x | left ~1h 52m | Change the LED to blue (470 nm).
+[163/1349] en 2.2s | speed 0.52x | left ~1h 51m | Lay the wire gauze on the tripod.
+[164/1349] en 2.6s | speed 0.52x | left ~1h 52m | Wait 10 seconds (fast-forwarded).
+[165/1349] en 2.2s | speed 0.52x | left ~1h 51m | Switch the generator’s output on.
+[166/1349] en 2.6s | speed 0.52x | left ~1h 51m | Press Run to lift the 400 g load.
+[167/1349] en 2.4s | speed 0.52x | left ~1h 51m | Press Run to start the simulation.
+[168/1349] en 2.3s | speed 0.52x | left ~1h 51m | Let the motor reach its new speed.
+[169/1349] en 2.1s | speed 0.52x | left ~1h 51m | Read the gauge and the air column.
+[170/1349] en 3.6s | speed 0.52x | left ~1h 50m | Change the LED to green (530 nm).
+[171/1349] en 2.5s | speed 0.53x | left ~1h 50m | Top the can up to the spout again.
+[172/1349] en 2.4s | speed 0.52x | left ~1h 51m | Electricity from a Hand Generator.
+[173/1349] en 2.6s | speed 0.52x | left ~1h 50m | Press the stopwatch’s reset button.
+[174/1349] en 2.9s | speed 0.52x | left ~1h 50m | Heating Water to its Boiling Point.
+[175/1349] en 2.4s | speed 0.53x | left ~1h 49m | Keep heating until the water boils.
+[176/1349] en 2.5s | speed 0.53x | left ~1h 49m | Louder — but the pitch is the same.
+[177/1349] en 2.7s | speed 0.53x | left ~1h 49m | Record the time for 20 oscillations.
+[178/1349] en 2.6s | speed 0.53x | left ~1h 49m | Record the current and speed at 5 Ω.
+[179/1349] en 2.7s | speed 0.53x | left ~1h 49m | Record the current and speed at 2 Ω.
+[180/1349] en 2.2s | speed 0.53x | left ~1h 49m | The trapped air column gets shorter.
+[181/1349] en 2.0s | speed 0.53x | left ~1h 49m | Click the crank to start turning it.
+[182/1349] en 2.1s | speed 0.53x | left ~1h 49m | Hang the pendulum bob from the clamp.
+[183/1349] en 3.1s | speed 0.53x | left ~1h 48m | Record the current and speed at 0 Ω.
+[184/1349] en 2.7s | speed 0.53x | left ~1h 48m | Join the left ends of both resistors.
+[185/1349] en 2.0s | speed 0.53x | left ~1h 47m | Wait for the spring to stop bouncing.
+[186/1349] en 2.6s | speed 0.52x | left ~1h 50m | Join the right ends of both resistors.
+[187/1349] en 3.8s | speed 0.52x | left ~1h 49m | Place the candle 78 cm from the lens.
+[188/1349] en 3.4s | speed 0.53x | left ~1h 48m | Place the candle 47 cm from the lens.
+[189/1349] en 3.2s | speed 0.53x | left ~1h 48m | Place the candle 31 cm from the lens.
+[190/1349] en 2.7s | speed 0.53x | left ~1h 47m | Open the key, then turn the LED round.
+[191/1349] en 2.7s | speed 0.53x | left ~1h 47m | The pump removes air (fast-forwarded).
+[192/1349] en 2.5s | speed 0.54x | left ~1h 46m | Turn the thimble until the studs touch.
+[193/1349] en 3.0s | speed 0.53x | left ~1h 46m | Slide the jaw open, wider than the bob.
+[194/1349] en 2.4s | speed 0.53x | left ~1h 48m | The beam tips toward the larger moment.
+[195/1349] en 2.0s | speed 0.53x | left ~1h 47m | Hang the spring balance from the clamp.
+[196/1349] en 2.6s | speed 0.53x | left ~1h 47m | Note the first compass and the ammeter.
+[197/1349] en 2.9s | speed 0.53x | left ~1h 47m | Note the first compass and the current.
+[198/1349] en 2.6s | speed 0.53x | left ~1h 46m | Mechanical Advantage of a Pulley System.
+[199/1349] en 2.9s | speed 0.53x | left ~1h 46m | The ammeter reads a much larger current.
+[200/1349] en 3.4s | speed 0.53x | left ~1h 46m | Press Run: the motor spins up and hums.
+[201/1349] en 2.7s | speed 0.54x | left ~1h 45m | No current flows and the LED stays dark.
+[202/1349] en 2.7s | speed 0.53x | left ~1h 47m | Place the source 50 cm from the counter.
+[203/1349] en 3.1s | speed 0.53x | left ~1h 46m | Place the source 40 cm from the counter.
+[204/1349] en 2.2s | speed 0.53x | left ~1h 46m | You can hear it clearly through the air.
+[205/1349] en 2.7s | speed 0.53x | left ~1h 46m | Place the source 80 cm from the counter.
+[206/1349] en 2.8s | speed 0.53x | left ~1h 46m | Place the Bunsen burner under the tripod.
+[207/1349] en 2.5s | speed 0.53x | left ~1h 45m | Lower it further to the second resonance.
+[208/1349] en 4.2s | speed 0.53x | left ~1h 45m | Place the source 60 cm from the counter.
+[209/1349] en 3.0s | speed 0.54x | left ~1h 44m | Connect the resistor to the LED’s − leg….
+[210/1349] en 2.2s | speed 0.54x | left ~1h 45m | Read the water collected in the cylinder.
+[211/1349] en 2.4s | speed 0.53x | left ~1h 45m | Turn the thimble back to open the spindle.
+[212/1349] en 2.6s | speed 0.53x | left ~1h 44m | Start the stopwatch as the heating begins.
+[213/1349] en 3.1s | speed 0.53x | left ~1h 45m | The current passes 0.5 A — watch the fuse!
+[214/1349] en 3.0s | speed 0.53x | left ~1h 45m | Switch on: press Run with no source nearby.
+[215/1349] en 3.0s | speed 0.53x | left ~1h 45m | Radiation and Distance (Inverse Square Law).
+[216/1349] en 3.0s | speed 0.53x | left ~1h 44m | Bring the sealed source (handle with tongs).
+[217/1349] en 2.6s | speed 0.54x | left ~1h 44m | Fill the overflow can right up to the spout.
+[218/1349] en 4.2s | speed 0.54x | left ~1h 43m | …and its + leg to the ammeter: reverse bias.
+[219/1349] en 2.8s | speed 0.54x | left ~1h 43m | Hang the mass on the spring balance, in air.
+[220/1349] en 3.3s | speed 0.54x | left ~1h 43m | Strike the fork on the rubber pad: press Run.
+[221/1349] en 2.6s | speed 0.54x | left ~1h 43m | Read the spring balance while the load rises.
+[222/1349] en 3.1s | speed 0.53x | left ~1h 44m | Magnetic Field of a Current-Carrying Solenoid.
+[223/1349] en 3.0s | speed 0.53x | left ~1h 44m | Press the gas button again to shut the gas off.
+[224/1349] en 2.6s | speed 0.53x | left ~1h 43m | Keep the key open while you connect the circuit.
+[225/1349] en 3.9s | speed 0.53x | left ~1h 44m | Place it 20 cm from the fulcrum: the beam tips.
+[226/1349] en 3.1s | speed 0.54x | left ~1h 43m | Stand the metre scale upright beside the spring.
+[227/1349] en 2.5s | speed 0.54x | left ~1h 43m | Hold the tuning fork over the mouth of the tube.
+[228/1349] en 2.7s | speed 0.54x | left ~1h 42m | Read the thermometer and record the temperature.
+[229/1349] en 4.3s | speed 0.54x | left ~1h 42m | Place it 15 cm from the fulcrum: the beam tips.
+[230/1349] en 3.5s | speed 0.53x | left ~1h 43m | Current must enter the ammeter at its + terminal.
+[231/1349] en 3.5s | speed 0.53x | left ~1h 43m | Read the angle of incidence ∠i on the protractor.
+[232/1349] en 2.7s | speed 0.53x | left ~1h 43m | Move the compass beside the middle of the magnet.
+[233/1349] en 3.8s | speed 0.54x | left ~1h 42m | Read the angle of refraction ∠r inside the glass.
+[234/1349] en 3.3s | speed 0.53x | left ~1h 42m | Set the slope to 30° (check with the protractor).
+[235/1349] en 3.7s | speed 0.54x | left ~1h 42m | Set the slope to 20° (check with the protractor).
+[236/1349] en 3.5s | speed 0.54x | left ~1h 41m | Set the slope to 45° (check with the protractor).
+[237/1349] en 4.2s | speed 0.54x | left ~1h 41m | Heat for longer: the temperature stays at 100 °C.
+[238/1349] en 2.8s | speed 0.53x | left ~1h 42m | Here is the result, worked out from your readings.
+[239/1349] en 3.7s | speed 0.54x | left ~1h 42m | Read its weight in water: the balance shows less.
+[240/1349] en 3.4s | speed 0.54x | left ~1h 41m | Stand the metre scale upright beside the pendulum.
+[241/1349] en 3.3s | speed 0.54x | left ~1h 41m | Measure u (candle to lens) and v (lens to screen).
+[242/1349] en 3.5s | speed 0.54x | left ~1h 41m | Put the bob between the jaws: the jaw stops on it.
+[243/1349] en 3.3s | speed 0.54x | left ~1h 41m | Thread the rope so 3 strands hold the lower block.
+[244/1349] en 3.0s | speed 0.54x | left ~1h 40m | Thread the rope so 4 strands hold the lower block.
+[245/1349] en 3.7s | speed 0.54x | left ~1h 40m | Thread the rope so 2 strands hold the lower block.
+[246/1349] en 3.0s | speed 0.54x | left ~1h 40m | Close the key: current flows through the solenoid.
+[247/1349] en 3.5s | speed 0.54x | left ~1h 41m | Fill in column 2 of row 1 in the observation table.
+[248/1349] en 3.5s | speed 0.54x | left ~1h 41m | Fill in column 3 of row 1 in the observation table.
+[249/1349] en 3.8s | speed 0.54x | left ~1h 40m | Fill in column 4 of row 1 in the observation table.
+[250/1349] en 3.7s | speed 0.54x | left ~1h 40m | Fill in column 2 of row 2 in the observation table.
+[251/1349] en 3.5s | speed 0.54x | left ~1h 40m | Fill in column 4 of row 2 in the observation table.
+[252/1349] en 3.8s | speed 0.54x | left ~1h 39m | Fill in column 3 of row 2 in the observation table.
+[253/1349] en 3.9s | speed 0.54x | left ~1h 39m | Fill in column 5 of row 1 in the observation table.
+[254/1349] en 3.6s | speed 0.54x | left ~1h 39m | Fill in column 5 of row 2 in the observation table.
+[255/1349] en 3.4s | speed 0.54x | left ~1h 39m | Fill in column 2 of row 3 in the observation table.
+[256/1349] en 3.6s | speed 0.54x | left ~1h 39m | Fill in column 3 of row 3 in the observation table.
+[257/1349] en 3.7s | speed 0.54x | left ~1h 39m | Fill in column 4 of row 3 in the observation table.
+[258/1349] en 3.4s | speed 0.54x | left ~1h 39m | Fill in column 5 of row 3 in the observation table.
+[259/1349] en 3.8s | speed 0.54x | left ~1h 39m | Fill in column 2 of row 4 in the observation table.
+[260/1349] en 3.7s | speed 0.54x | left ~1h 38m | Fill in column 3 of row 4 in the observation table.
+[261/1349] en 3.9s | speed 0.54x | left ~1h 38m | Fill in column 4 of row 4 in the observation table.
+[262/1349] en 4.1s | speed 0.54x | left ~1h 38m | Fill in column 5 of row 4 in the observation table.
+[263/1349] en 3.7s | speed 0.54x | left ~1h 38m | Fill in column 2 of row 5 in the observation table.
+[264/1349] en 3.4s | speed 0.54x | left ~1h 38m | Fill in column 2 of row 6 in the observation table.
+[265/1349] en 3.7s | speed 0.54x | left ~1h 38m | Fill in column 2 of row 7 in the observation table.
+[266/1349] en 3.8s | speed 0.54x | left ~1h 38m | Fill in column 2 of row 8 in the observation table.
+[267/1349] en 3.8s | speed 0.54x | left ~1h 38m | Fill in column 2 of row 9 in the observation table.
+[268/1349] en 3.7s | speed 0.54x | left ~1h 37m | Fill in column 3 of row 5 in the observation table.
+[269/1349] en 3.6s | speed 0.54x | left ~1h 37m | Fill in column 3 of row 6 in the observation table.
+[270/1349] en 3.5s | speed 0.54x | left ~1h 37m | Fill in column 3 of row 7 in the observation table.
+[271/1349] en 4.0s | speed 0.54x | left ~1h 37m | Fill in column 3 of row 8 in the observation table.
+[272/1349] en 4.2s | speed 0.54x | left ~1h 37m | Fill in column 3 of row 9 in the observation table.
+[273/1349] en 3.8s | speed 0.54x | left ~1h 37m | Fill in column 6 of row 1 in the observation table.
+[274/1349] en 3.6s | speed 0.54x | left ~1h 37m | Fill in column 6 of row 2 in the observation table.
+[275/1349] en 3.6s | speed 0.54x | left ~1h 36m | Fill in column 6 of row 3 in the observation table.
+[276/1349] en 4.1s | speed 0.54x | left ~1h 36m | Fill in column 4 of row 5 in the observation table.
+[277/1349] en 3.7s | speed 0.54x | left ~1h 36m | Stand the measuring cylinder right under the spout.
+[278/1349] en 3.8s | speed 0.54x | left ~1h 36m | First join the two resistors end to end — in series.
+[279/1349] en 3.9s | speed 0.54x | left ~1h 36m | Fill in column 2 of row 10 in the observation table.
+[280/1349] en 3.8s | speed 0.54x | left ~1h 36m | Fill in column 2 of row 11 in the observation table.
+[281/1349] en 4.2s | speed 0.54x | left ~1h 36m | Fill in column 2 of row 13 in the observation table.
+[282/1349] en 4.7s | speed 0.54x | left ~1h 36m | Fill in column 2 of row 12 in the observation table.
+[283/1349] en 4.0s | speed 0.54x | left ~1h 35m | Fill in column 2 of row 14 in the observation table.
+[284/1349] en 3.9s | speed 0.54x | left ~1h 35m | Fill in column 2 of row 16 in the observation table.
+[285/1349] en 4.3s | speed 0.54x | left ~1h 35m | Fill in column 2 of row 15 in the observation table.
+[286/1349] en 3.5s | speed 0.55x | left ~1h 34m | Fill in column 3 of row 10 in the observation table.
+[287/1349] en 3.7s | speed 0.54x | left ~1h 35m | Fill in column 3 of row 11 in the observation table.
+[288/1349] en 3.5s | speed 0.54x | left ~1h 35m | Click the bell button: the bell inside the jar rings.
+[289/1349] en 3.2s | speed 0.54x | left ~1h 35m | Slide the protractor across the face to the glass side.
+[290/1349] en 3.5s | speed 0.54x | left ~1h 35m | Fix a second pin on the incident ray, nearer the slab.
+[291/1349] en 2.9s | speed 0.54x | left ~1h 34m | The needles swing to line up with the solenoid’s field.
+[292/1349] en 3.5s | speed 0.54x | left ~1h 34m | Start the stopwatch: this is time zero for the cooling.
+[293/1349] en 4.2s | speed 0.55x | left ~1h 34m | Connect the voltmeter + across the whole combination….
+[294/1349] en 3.8s | speed 0.55x | left ~1h 34m | Aim: To show that sound cannot travel through a vacuum.
+[295/1349] en 3.4s | speed 0.54x | left ~1h 34m | Put the wire between the studs: the spindle stops on it.
+[296/1349] en 5.0s | speed 0.54x | left ~1h 34m | Slide the 100 g effort to 40 cm until the beam is level.
+[297/1349] en 4.5s | speed 0.54x | left ~1h 34m | Slide the 100 g effort to 60 cm until the beam is level.
+[298/1349] en 4.0s | speed 0.54x | left ~1h 34m | Aim: To verify Hooke’s law and find the spring constant k.
+[299/1349] en 4.4s | speed 0.54x | left ~1h 33m | Place the bob — the object to measure — between the jaws.
+[300/1349] en 3.8s | speed 0.55x | left ~1h 33m | Slide the jaw closed onto the bob: it stops when it touches.
+[301/1349] en 4.2s | speed 0.55x | left ~1h 32m | With the key open the needles point north (Earth’s field).
+[302/1349] en 4.4s | speed 0.55x | left ~1h 32m | Move the compass just past the N pole, on the magnet’s axis.
+[303/1349] en 4.1s | speed 0.55x | left ~1h 32m | Move the compass just past the S pole, on the magnet’s axis.
+[304/1349] en 4.3s | speed 0.54x | left ~1h 33m | Aim: To find the mechanical advantage of a block and tackle.
+[305/1349] en 3.8s | speed 0.54x | left ~1h 33m | Slide the screen until the flame’s image is sharp and invert
+[306/1349] en 3.6s | speed 0.54x | left ~1h 32m | Hook the spring balance onto the free end of the rope and pu
+[307/1349] en 4.2s | speed 0.54x | left ~1h 32m | Slide the ray box so its ray strikes the top face of the sla
+[308/1349] en 3.4s | speed 0.54x | left ~1h 32m | Keep the mass hanging from the spring balance, under the wat
+[309/1349] en 5.0s | speed 0.55x | left ~1h 32m | Record the first reading at 0 min: the water is at about 80 
+[310/1349] en 5.2s | speed 0.55x | left ~1h 31m | Close the key: the LED is forward biased (+ leg to the + sid
+[311/1349] en 4.8s | speed 0.54x | left ~1h 32m | Turn the ray box so its ray will meet the top face at about 
+[312/1349] en 3.8s | speed 0.54x | left ~1h 32m | Place the wire to be measured between the anvil and the spin
+[313/1349] en 4.2s | speed 0.54x | left ~1h 32m | Fix a pin on the incident ray, between the ray box and the s
+[314/1349] en 4.6s | speed 0.54x | left ~1h 31m | Turn the ray box so its ray will meet the top face at about 
+[315/1349] en 3.3s | speed 0.54x | left ~1h 31m | Take the led from the apparatus shelf and place it on the ta
+[316/1349] en 3.8s | speed 0.55x | left ~1h 31m | Stop the watch as the block reaches the bottom of the 1 m sl
+[317/1349] en 5.2s | speed 0.55x | left ~1h 30m | Turn the ray box so its ray will meet the top face at about 
+[318/1349] en 4.0s | speed 0.55x | left ~1h 30m | Take the ldr from the apparatus shelf and place it on the ta
+[319/1349] en 4.1s | speed 0.54x | left ~1h 30m | Aim: To show that the pitch of a sound depends on its freque
+[320/1349] en 3.7s | speed 0.54x | left ~1h 31m | Take the pins from the apparatus shelf and place it on the t
+[321/1349] en 3.4s | speed 0.54x | left ~1h 31m | Take the fuse from the apparatus shelf and place it on the t
+[322/1349] en 4.3s | speed 0.54x | left ~1h 30m | Press Run: the bob is released and the stopwatch starts with
+[323/1349] en 4.2s | speed 0.55x | left ~1h 30m | Aim: To measure the diameter of a given wire using a screw g
+[324/1349] en 3.6s | speed 0.55x | left ~1h 29m | Take the bulb from the apparatus shelf and place it on the t
+[325/1349] en 4.7s | speed 0.55x | left ~1h 29m | Aim: To find the focal length of a convex lens by the u–v me
+[326/1349] en 3.8s | speed 0.55x | left ~1h 29m | Move the protractor to where the ray comes out of the bottom
+[327/1349] en 4.3s | speed 0.54x | left ~1h 30m | Press the gas button on the burner’s base: the gas starts fl
+[328/1349] en 3.5s | speed 0.55x | left ~1h 29m | Take the laser from the apparatus shelf and place it on the 
+[329/1349] en 3.7s | speed 0.54x | left ~1h 30m | Take the candle from the apparatus shelf and place it on the
+[330/1349] en 3.7s | speed 0.54x | left ~1h 29m | Take the screen from the apparatus shelf and place it on the
+[331/1349] en 5.0s | speed 0.54x | left ~1h 29m | Set the string length to 40 cm (measured to the centre of th
+[332/1349] en 4.9s | speed 0.55x | left ~1h 29m | Set the string length to 70 cm (measured to the centre of th
+[333/1349] en 5.8s | speed 0.55x | left ~1h 28m | Connect the battery, key, rheostat, resistor and ammeter in 
+[334/1349] en 4.6s | speed 0.55x | left ~1h 28m | Press Run: the block is released and the stopwatch starts wi
+[335/1349] en 3.8s | speed 0.55x | left ~1h 28m | Take the battery from the apparatus shelf and place it on th
+[336/1349] en 4.4s | speed 0.55x | left ~1h 28m | Connect the − terminal of the led to the + terminal of the a
+[337/1349] en 3.8s | speed 0.55x | left ~1h 28m | Take the ammeter from the apparatus shelf and place it on th
+[338/1349] en 4.1s | speed 0.54x | left ~1h 28m | Fix a fourth pin in line with them: these two mark the emerg
+[339/1349] en 4.0s | speed 0.54x | left ~1h 28m | Take the compass from the apparatus shelf and place it on th
+[340/1349] en 4.8s | speed 0.55x | left ~1h 27m | Set the string length to 100 cm (measured to the centre of t
+[341/1349] en 3.8s | speed 0.55x | left ~1h 27m | Take the rheostat from the apparatus shelf and place it on t
+[342/1349] en 3.4s | speed 0.55x | left ~1h 27m | Take the resistor from the apparatus shelf and place it on t
+[343/1349] en 5.1s | speed 0.55x | left ~1h 27m | Lower the water slowly until the sound is loudest — first re
+[344/1349] en 4.6s | speed 0.55x | left ~1h 27m | Count 20 complete oscillations, then stop the watch (fast-fo
+[345/1349] en 4.7s | speed 0.55x | left ~1h 27m | Aim: To study the forward and reverse bias of a light-emitti
+[346/1349] en 3.6s | speed 0.55x | left ~1h 27m | Take the solenoid from the apparatus shelf and place it on t
+[347/1349] en 4.1s | speed 0.55x | left ~1h 26m | Take the dc motor from the apparatus shelf and place it on t
+[348/1349] en 4.0s | speed 0.55x | left ~1h 26m | Take the voltmeter from the apparatus shelf and place it on 
+[349/1349] en 3.8s | speed 0.55x | left ~1h 26m | Take the stopwatch from the apparatus shelf and place it on 
+[350/1349] en 4.1s | speed 0.55x | left ~1h 26m | Connect the + terminal of the battery to the left terminal o
+[351/1349] en 5.7s | speed 0.55x | left ~1h 26m | Aim: To show that the count rate from a gamma source falls a
+[352/1349] en 3.9s | speed 0.55x | left ~1h 26m | Take the glass slab from the apparatus shelf and place it on
+[353/1349] en 4.9s | speed 0.55x | left ~1h 26m | Connect the − terminal of the ammeter to the − terminal of t
+[354/1349] en 4.0s | speed 0.55x | left ~1h 25m | Take the protractor from the apparatus shelf and place it on
+[355/1349] en 4.3s | speed 0.55x | left ~1h 25m | Turn the thimble (use the ratchet) until the spindle stops o
+[356/1349] en 3.8s | speed 0.55x | left ~1h 25m | Take the bar magnet from the apparatus shelf and place it on
+[357/1349] en 4.6s | speed 0.55x | left ~1h 25m | Connect the right terminal of the ldr to the + terminal of t
+[358/1349] en 4.1s | speed 0.55x | left ~1h 25m | Take the gm counter from the apparatus shelf and place it on
+[359/1349] en 4.4s | speed 0.55x | left ~1h 24m | Connect the − terminal of the ammeter to the left terminal o
+[360/1349] en 3.6s | speed 0.55x | left ~1h 25m | Take the screw gauge from the apparatus shelf and place it o
+[361/1349] en 4.0s | speed 0.55x | left ~1h 24m | Take the metre scale from the apparatus shelf and place it o
+[362/1349] en 4.2s | speed 0.55x | left ~1h 24m | Take the convex lens from the apparatus shelf and place it o
+[363/1349] en 4.8s | speed 0.55x | left ~1h 24m | Lift the water bottle over the beaker and pour in about 250 
+[364/1349] en 4.1s | speed 0.55x | left ~1h 24m | Connect the right terminal of the bulb to the + terminal of 
+[365/1349] en 5.4s | speed 0.55x | left ~1h 24m | Heat the water until the thermometer reads about 80 °C (fast
+[366/1349] en 4.2s | speed 0.55x | left ~1h 23m | Connect the right terminal of the resistor to the + terminal
+[367/1349] en 4.8s | speed 0.55x | left ~1h 24m | Aim: To show that a current-carrying solenoid behaves like a
+[368/1349] en 4.0s | speed 0.55x | left ~1h 23m | Take the loudspeaker from the apparatus shelf and place it o
+[369/1349] en 4.6s | speed 0.55x | left ~1h 23m | Connect the − terminal of the dc motor to the + terminal of 
+[370/1349] en 5.0s | speed 0.55x | left ~1h 23m | Take the switch / key from the apparatus shelf and place it 
+[371/1349] en 4.1s | speed 0.55x | left ~1h 23m | Take the iron filings from the apparatus shelf and place it 
+[372/1349] en 4.1s | speed 0.55x | left ~1h 23m | Take the tripod stand from the apparatus shelf and place it 
+[373/1349] en 4.0s | speed 0.55x | left ~1h 22m | Take the water bottle from the apparatus shelf and place it 
+[374/1349] en 4.4s | speed 0.55x | left ~1h 22m | Take the overflow can from the apparatus shelf and place it 
+[375/1349] en 4.0s | speed 0.55x | left ~1h 22m | Take the optical bench from the apparatus shelf and place it
+[376/1349] en 4.1s | speed 0.55x | left ~1h 22m | Strike a match on the side of the box and hold it to the top
+[377/1349] en 3.8s | speed 0.55x | left ~1h 22m | Take the resonance tube from the apparatus shelf and place i
+[378/1349] en 4.2s | speed 0.55x | left ~1h 22m | Take the spring balance from the apparatus shelf and place i
+[379/1349] en 4.6s | speed 0.55x | left ~1h 22m | Take the inclined plane from the apparatus shelf and place i
+[380/1349] en 4.8s | speed 0.55x | left ~1h 22m | Connect the − terminal of the ammeter to the left terminal o
+[381/1349] en 5.0s | speed 0.55x | left ~1h 21m | Lower the mass into the can: water runs out of the spout int
+[382/1349] en 4.6s | speed 0.55x | left ~1h 21m | Connect the right terminal of the resistor to the + terminal
+[383/1349] en 3.9s | speed 0.55x | left ~1h 21m | Take the slotted weights from the apparatus shelf and place 
+[384/1349] en 4.0s | speed 0.55x | left ~1h 21m | Take the lever (see-saw) from the apparatus shelf and place 
+[385/1349] en 4.1s | speed 0.55x | left ~1h 21m | Connect the right terminal of the fuse to the left terminal 
+[386/1349] en 5.8s | speed 0.55x | left ~1h 21m | Set the resistor to 220 Ω — it limits the current so the LED
+[387/1349] en 4.1s | speed 0.55x | left ~1h 21m | Connect the right terminal of the rheostat to the left termi
+[388/1349] en 4.6s | speed 0.55x | left ~1h 21m | Connect the right terminal of the solenoid to the − terminal
+[389/1349] en 4.3s | speed 0.55x | left ~1h 20m | Connect the + terminal of the voltmeter to the left terminal
+[390/1349] en 5.0s | speed 0.55x | left ~1h 20m | Aim: To study how the speed of a DC motor depends on the cur
+[391/1349] en 4.2s | speed 0.55x | left ~1h 20m | Take the stand with clamp from the apparatus shelf and place
+[392/1349] en 4.9s | speed 0.56x | left ~1h 19m | Now put the resistors side by side between the same two poin
+[393/1349] en 4.5s | speed 0.55x | left ~1h 20m | Take the vernier calipers from the apparatus shelf and place
+[394/1349] en 4.3s | speed 0.55x | left ~1h 19m | Take the block and tackle from the apparatus shelf and place
+[395/1349] en 4.6s | speed 0.55x | left ~1h 19m | Connect the right terminal of the rheostat to the + terminal
+[396/1349] en 4.1s | speed 0.55x | left ~1h 19m | Connect the − terminal of the voltmeter to the right termina
+[397/1349] en 4.3s | speed 0.55x | left ~1h 19m | Take the signal generator from the apparatus shelf and place
+[398/1349] en 4.9s | speed 0.55x | left ~1h 19m | Read the linear scale, then the circular-scale division on t
+[399/1349] en 5.4s | speed 0.55x | left ~1h 19m | Aim: To measure the diameter of a small spherical body using
+[400/1349] en 5.7s | speed 0.55x | left ~1h 18m | Aim: To find the equivalent resistance of resistors in serie
+[401/1349] en 5.0s | speed 0.55x | left ~1h 18m | Click the brass collar: the flame goes from Medium to Fast —
+[402/1349] en 4.2s | speed 0.55x | left ~1h 18m | Connect the right terminal of the rheostat to the left termi
+[403/1349] en 5.1s | speed 0.55x | left ~1h 18m | Connect the + terminal of the battery to the left terminal o
+[404/1349] en 4.0s | speed 0.55x | left ~1h 18m | Connect the right terminal of the resistor to the left termi
+[405/1349] en 5.0s | speed 0.55x | left ~1h 18m | Connect the right terminal of the switch / key to the left t
+[406/1349] en 5.0s | speed 0.55x | left ~1h 18m | Connect the right terminal of the switch / key to the + term
+[407/1349] en 4.8s | speed 0.55x | left ~1h 18m | If the vernier zero is not on the main-scale zero, this read
+[408/1349] en 5.3s | speed 0.55x | left ~1h 17m | Aim: To study how the resistance of an LDR changes with the 
+[409/1349] en 4.2s | speed 0.55x | left ~1h 17m | Take the light source / ray box from the apparatus shelf and
+[410/1349] en 4.4s | speed 0.55x | left ~1h 17m | Take the boyle's law apparatus from the apparatus shelf and 
+[411/1349] en 5.2s | speed 0.55x | left ~1h 17m | Aim: To find the speed of sound in air at room temperature u
+[412/1349] en 6.2s | speed 0.55x | left ~1h 17m | Aim: To verify that PV is constant for a fixed mass of gas a
+[413/1349] en 6.2s | speed 0.55x | left ~1h 17m | Aim: To verify that V ∝ I for a resistor and find its resist
+[414/1349] en 4.2s | speed 0.55x | left ~1h 17m | Take the hand generator (dynamo) from the apparatus shelf an
+[415/1349] en 5.8s | speed 0.55x | left ~1h 17m | Connect the right terminal of the switch / key to the left t
+[416/1349] en 5.4s | speed 0.55x | left ~1h 16m | Connect the right terminal of the switch / key to the left t
+[417/1349] en 5.7s | speed 0.55x | left ~1h 16m | Remove the wire between the − terminal of the led and the + 
+[418/1349] en 6.0s | speed 0.55x | left ~1h 16m | Aim: To verify that the upthrust on a body equals the weight
+[419/1349] en 7.1s | speed 0.55x | left ~1h 16m | Aim: To study how the period T depends on length L and to fi
+[420/1349] en 5.8s | speed 0.55x | left ~1h 16m | Aim: To trace the magnetic field lines of a bar magnet and l
+[421/1349] en 4.5s | speed 0.55x | left ~1h 16m | Take the vacuum pump with bell jar from the apparatus shelf 
+[422/1349] en 4.9s | speed 0.55x | left ~1h 16m | If the circular-scale zero is not on the reference line, thi
+[423/1349] en 5.2s | speed 0.55x | left ~1h 15m | Connect the + terminal of the hand generator (dynamo) to the
+[424/1349] en 5.2s | speed 0.55x | left ~1h 15m | Connect the right terminal of the bulb to the − terminal of 
+[425/1349] en 5.6s | speed 0.55x | left ~1h 15m | Aim: To study how the temperature of hot water falls with ti
+[426/1349] en 5.5s | speed 0.55x | left ~1h 15m | Aim: To study how the temperature of water changes on heatin
+[427/1349] en 5.4s | speed 0.55x | left ~1h 15m | Remove the wire between the right terminal of the resistor a
+[428/1349] en 9.4s | speed 0.55x | left ~1h 15m | Aim: To study the acceleration of a block on an inclined pla
+[429/1349] en 5.8s | speed 0.55x | left ~1h 14m | Read the main scale just before the vernier zero, then the v
+[430/1349] en 5.5s | speed 0.55x | left ~1h 14m | Aim: To show that a fuse melts and breaks the circuit when t
+[431/1349] en 5.4s | speed 0.55x | left ~1h 14m | Remove the wire between the right terminal of the resistor a
+[432/1349] hi 0.6s | speed 0.55x | left ~1h 14m | रुकें।
+[433/1349] en 6.9s | speed 0.55x | left ~1h 14m | Aim: To verify that a lever balances when the clockwise mome
+[434/1349] en 5.1s | speed 0.55x | left ~1h 14m | Look through the slab from the other side and fix a pin in l
+[435/1349] hi 1.1s | speed 0.55x | left ~1h 14m | सरल लोलक।
+[436/1349] hi 1.4s | speed 0.54x | left ~1h 14m | प्रयास 1।
+[437/1349] hi 1.3s | speed 0.54x | left ~1h 14m | प्रयास 2।
+[438/1349] hi 1.4s | speed 0.54x | left ~1h 14m | प्रयास 3।
+[439/1349] hi 1.1s | speed 0.54x | left ~1h 14m | ओम का नियम।
+[440/1349] en 6.5s | speed 0.54x | left ~1h 14m | Now connect the voltmeter across the resistor (in parallel),
+[441/1349] hi 1.5s | speed 0.54x | left ~1h 14m | सबसे तेज़!
+[442/1349] en 5.9s | speed 0.54x | left ~1h 14m | Lay the protractor on the face where the ray goes in, its 90
+[443/1349] hi 1.4s | speed 0.54x | left ~1h 14m | पाठ्यांक 1।
+[444/1349] en 6.6s | speed 0.54x | left ~1h 14m | Aim: To show that a coil turning in a magnetic field produce
+[445/1349] en 7.1s | speed 0.54x | left ~1h 13m | Aim: To trace the path of a ray through a glass slab and mea
+[446/1349] hi 1.4s | speed 0.54x | left ~1h 13m | पाठ्यांक 2।
+[447/1349] hi 1.6s | speed 0.54x | left ~1h 13m | पाठ्यांक 3।
+[448/1349] hi 1.6s | speed 0.54x | left ~1h 13m | पाठ्यांक 4।
+[449/1349] hi 1.4s | speed 0.54x | left ~1h 13m | पाठ्यांक 5।
+[450/1349] hi 1.0s | speed 0.54x | left ~1h 13m | Reset करें।
+[451/1349] hi 1.1s | speed 0.54x | left ~1h 13m | स्क्रू गेज।
+[452/1349] en 6.8s | speed 0.54x | left ~1h 13m | Light the candle: take a match, strike it along the side of 
+[453/1349] hi 1.8s | speed 0.54x | left ~1h 13m | भार में कमी।
+[454/1349] hi 1.0s | speed 0.54x | left ~1h 13m | बॉयल का नियम।
+[455/1349] hi 1.8s | speed 0.54x | left ~1h 13m | l₁ दर्ज करें।
+[456/1349] hi 1.0s | speed 0.54x | left ~1h 13m | कुंजी बंद करें।
+[457/1349] hi 1.4s | speed 0.54x | left ~1h 13m | l₂ दर्ज करें।
+[458/1349] hi 1.2s | speed 0.54x | left ~1h 13m | पंप बंद करें।
+[459/1349] hi 1.3s | speed 0.54x | left ~1h 13m | ध्वनि धीमी है।
+[460/1349] hi 1.3s | speed 0.54x | left ~1h 13m | बर्नर बुझा दें।
+[461/1349] hi 1.1s | speed 0.54x | left ~1h 13m | 0 s पर पाठ्यांक।
+[462/1349] hi 1.3s | speed 0.54x | left ~1h 13m | स्टॉपवॉच रोकें।
+[463/1349] hi 1.3s | speed 0.54x | left ~1h 13m | आउटपुट बंद करें।
+[464/1349] hi 1.3s | speed 0.54x | left ~1h 13m | वर्नियर कैलिपर्स।
+[465/1349] hi 1.5s | speed 0.54x | left ~1h 13m | DC मोटर की चाल।
+[466/1349] hi 1.4s | speed 0.54x | left ~1h 13m | 10 s पर पाठ्यांक।
+[467/1349] hi 1.7s | speed 0.54x | left ~1h 13m | 30 s पर पाठ्यांक।
+[468/1349] hi 1.6s | speed 0.54x | left ~1h 13m | 40 s पर पाठ्यांक।
+[469/1349] hi 1.7s | speed 0.54x | left ~1h 13m | 70 s पर पाठ्यांक।
+[470/1349] hi 2.7s | speed 0.54x | left ~1h 13m | 20 s पर पाठ्यांक।
+[471/1349] hi 1.9s | speed 0.54x | left ~1h 13m | 60 s पर पाठ्यांक।
+[472/1349] hi 1.8s | speed 0.54x | left ~1h 12m | 80 s पर पाठ्यांक।
+[473/1349] hi 2.3s | speed 0.54x | left ~1h 12m | 50 s पर पाठ्यांक।
+[474/1349] hi 4.0s | speed 0.54x | left ~1h 12m | v = 2f(l₂ − l₁)।
+[475/1349] hi 1.3s | speed 0.54x | left ~1h 12m | इसे रिकॉर्ड करें।
+[476/1349] hi 1.5s | speed 0.54x | left ~1h 12m | स्पीकर चालू करें।
+[477/1349] hi 1.4s | speed 0.54x | left ~1h 12m | कुंजी को खुला रखें।
+[478/1349] hi 1.5s | speed 0.54x | left ~1h 12m | क्वथनांक दर्ज करें।
+[479/1349] hi 1.4s | speed 0.54x | left ~1h 12m | स्टॉपवॉच चालू करें।
+[480/1349] hi 1.8s | speed 0.54x | left ~1h 12m | 6 Ω का बल्ब लगाएँ।
+[481/1349] hi 1.4s | speed 0.54x | left ~1h 12m | समय को रिकॉर्ड करें।
+[482/1349] hi 2.0s | speed 0.54x | left ~1h 12m | निर्गत कोण ∠e पढ़ें।
+[483/1349] hi 1.7s | speed 0.54x | left ~1h 12m | बीकर को जाली पर रखें।
+[484/1349] hi 1.5s | speed 0.54x | left ~1h 12m | सुई को स्थिर होने दें।
+[485/1349] hi 1.8s | speed 0.54x | left ~1h 12m | कुंजी फिर से बंद करें।
+[486/1349] hi 1.8s | speed 0.54x | left ~1h 12m | शून्यांक त्रुटि घटाएँ।
+[487/1349] hi 2.6s | speed 0.54x | left ~1h 12m | यह लंबाई l₁ नोट करें।
+[488/1349] hi 2.1s | speed 0.54x | left ~1h 12m | यह पृष्ठभूमि गणना है।
+[489/1349] hi 1.8s | speed 0.54x | left ~1h 12m | बीकर को तिपाई पर रखें।
+[490/1349] hi 2.3s | speed 0.54x | left ~1h 12m | फिर से तेज़ ध्वनि: l₂।
+[491/1349] hi 1.6s | speed 0.54x | left ~1h 12m | वैक्यूम पंप चालू करें।
+[492/1349] hi 1.8s | speed 0.54x | left ~1h 12m | और दूसरे कम्पास का भी।
+[493/1349] hi 2.4s | speed 0.54x | left ~1h 12m | 0.5 A का फ्यूज़ लगाएँ।
+[494/1349] hi 1.8s | speed 0.54x | left ~1h 12m | R = V / I की गणना करें।
+[495/1349] hi 1.5s | speed 0.54x | left ~1h 12m | संतुलन को रिकॉर्ड करें।
+[496/1349] hi 1.9s | speed 0.54x | left ~1h 11m | हुक के नियम का सत्यापन।
+[497/1349] hi 2.3s | speed 0.54x | left ~1h 11m | श्रेणी और समांतर परिपथ।
+[498/1349] hi 1.9s | speed 0.53x | left ~1h 12m | प्रकाश स्रोत चालू करें।
+[499/1349] hi 1.8s | speed 0.54x | left ~1h 11m | स्पीकर की आवाज़ बढ़ाएँ।
+[500/1349] hi 1.7s | speed 0.54x | left ~1h 11m | सूचक को स्थिर होने दें।
+[501/1349] hi 1.6s | speed 0.54x | left ~1h 11m | हवा में इसका भार पढ़ें।
+[502/1349] hi 1.8s | speed 0.54x | left ~1h 11m | मापक सिलिंडर खाली करें।
+[503/1349] hi 1.6s | speed 0.54x | left ~1h 11m | बल्ब को ध्यान से देखें।
+[504/1349] hi 1.9s | speed 0.54x | left ~1h 11m | अमीटर का पाठ्यांक पढ़ें।
+[505/1349] hi 1.8s | speed 0.54x | left ~1h 11m | उत्तल लेंस की फोकस दूरी।
+[506/1349] hi 1.7s | speed 0.53x | left ~1h 11m | जबड़ों को पूरा बंद करें।
+[507/1349] hi 1.8s | speed 0.53x | left ~1h 11m | अमीटर को ध्यान से देखें।
+[508/1349] hi 1.8s | speed 0.53x | left ~1h 11m | आर्किमिडीज़ का सिद्धांत।
+[509/1349] hi 2.1s | speed 0.53x | left ~1h 11m | गर्म पानी का शीतलन वक्र।
+[510/1349] hi 2.1s | speed 0.53x | left ~1h 11m | प्रकाश-आश्रित प्रतिरोधक।
+[511/1349] hi 1.7s | speed 0.53x | left ~1h 11m | मीटरों को स्थिर होने दें।
+[512/1349] hi 2.4s | speed 0.53x | left ~1h 11m | 5000 cpm वाला स्रोत लें।
+[513/1349] hi 2.2s | speed 0.53x | left ~1h 11m | …और उसका − दूसरे सिरे पर।
+[514/1349] hi 2.2s | speed 0.53x | left ~1h 11m | स्प्रिंग पर 100 g लटकाएँ।
+[515/1349] hi 2.3s | speed 0.53x | left ~1h 11m | स्प्रिंग पर 200 g लटकाएँ।
+[516/1349] hi 2.2s | speed 0.53x | left ~1h 11m | स्प्रिंग पर 300 g लटकाएँ।
+[517/1349] hi 2.2s | speed 0.53x | left ~1h 11m | इसे एक बार फिर दर्ज करें।
+[518/1349] hi 1.8s | speed 0.53x | left ~1h 10m | ब्लॉक को फिर से ऊपर रखें।
+[519/1349] hi 1.9s | speed 0.53x | left ~1h 10m | आनत तल पर नीचे की ओर गति।
+[520/1349] hi 1.7s | speed 0.53x | left ~1h 10m | तारत्व को ध्यान से सुनें।
+[521/1349] hi 2.6s | speed 0.53x | left ~1h 10m | स्प्रिंग पर 400 g लटकाएँ।
+[522/1349] hi 1.9s | speed 0.53x | left ~1h 10m | 100 g का पीतल का बाट लें।
+[523/1349] hi 2.1s | speed 0.53x | left ~1h 10m | काँच की सिल्ली से अपवर्तन।
+[524/1349] hi 1.8s | speed 0.53x | left ~1h 10m | कुछ देर तक गिनती होने दें।
+[525/1349] hi 2.3s | speed 0.53x | left ~1h 10m | 200 g का पीतल का बाट लें।
+[526/1349] hi 2.2s | speed 0.53x | left ~1h 10m | बैटरी को 12 V पर सेट करें।
+[527/1349] hi 2.8s | speed 0.53x | left ~1h 10m | ध्वनि की चाल — अनुनाद नली।
+[528/1349] hi 3.0s | speed 0.53x | left ~1h 10m | अग्र और पश्च बायस में LED।
+[529/1349] hi 3.0s | speed 0.53x | left ~1h 10m | हैंडल को 60 rpm पर घुमाएँ।
+[530/1349] hi 2.0s | speed 0.53x | left ~1h 10m | 20 दोलनों का समय दर्ज करें।
+[531/1349] hi 1.9s | speed 0.53x | left ~1h 10m | रे बॉक्स का लैंप चालू करें।
+[532/1349] hi 1.8s | speed 0.53x | left ~1h 10m | थर्मामीटर को पानी में रखें।
+[533/1349] hi 2.3s | speed 0.53x | left ~1h 10m | दाब को बढ़ाकर 100 kPa करें।
+[534/1349] hi 3.0s | speed 0.53x | left ~1h 10m | चाँदे पर आपतन कोण ∠i पढ़ें।
+[535/1349] hi 2.7s | speed 0.53x | left ~1h 10m | दाब को बढ़ाकर 150 kPa करें।
+[536/1349] hi 2.7s | speed 0.53x | left ~1h 09m | दाब को बढ़ाकर 200 kPa करें।
+[537/1349] hi 2.6s | speed 0.53x | left ~1h 09m | दाब को बढ़ाकर 250 kPa करें।
+[538/1349] hi 2.1s | speed 0.53x | left ~1h 09m | जनरेटर का आउटपुट चालू करें।
+[539/1349] hi 2.6s | speed 0.53x | left ~1h 09m | ध्वनि का तारत्व और आवृत्ति।
+[540/1349] hi 2.2s | speed 0.53x | left ~1h 09m | बाट को कैन से बाहर निकालें।
+[541/1349] hi 2.6s | speed 0.53x | left ~1h 09m | हैंडल को 120 rpm पर घुमाएँ।
+[542/1349] hi 2.0s | speed 0.53x | left ~1h 09m | वोल्टमीटर का पाठ्यांक पढ़ें।
+[543/1349] hi 3.0s | speed 0.53x | left ~1h 09m | हैंडल को 180 rpm पर घुमाएँ।
+[544/1349] hi 2.1s | speed 0.53x | left ~1h 09m | स्टॉपवॉच का रीसेट बटन दबाएँ।
+[545/1349] hi 2.3s | speed 0.53x | left ~1h 09m | रिओस्टेट को 2 Ω पर सेट करें।
+[546/1349] hi 2.4s | speed 0.53x | left ~1h 09m | यहाँ प्रतिबिंब सबसे साफ़ है।
+[547/1349] hi 3.0s | speed 0.53x | left ~1h 09m | रिओस्टेट को 5 Ω पर सेट करें।
+[548/1349] hi 3.0s | speed 0.53x | left ~1h 09m | दाईं ओर 200 g का भार लटकाएँ।
+[549/1349] hi 2.2s | speed 0.53x | left ~1h 09m | बीम सीधा संतुलित हो जाता है।
+[550/1349] hi 1.9s | speed 0.53x | left ~1h 09m | घिरनी तंत्र का यांत्रिक लाभ।
+[551/1349] hi 3.0s | speed 0.53x | left ~1h 09m | दाईं ओर 300 g का भार लटकाएँ।
+[552/1349] hi 2.8s | speed 0.53x | left ~1h 08m | दाईं ओर 400 g का भार लटकाएँ।
+[553/1349] hi 2.9s | speed 0.53x | left ~1h 08m | रिओस्टेट को घटाकर 20 Ω करें।
+[554/1349] hi 2.7s | speed 0.53x | left ~1h 08m | रिओस्टेट को घटाकर 15 Ω करें।
+[555/1349] hi 3.0s | speed 0.53x | left ~1h 08m | रिओस्टेट को घटाकर 10 Ω करें।
+[556/1349] hi 2.8s | speed 0.53x | left ~1h 08m | रिओस्टेट को 0 Ω पर सेट करें।
+[557/1349] hi 2.0s | speed 0.53x | left ~1h 08m | पृष्ठभूमि गणना रिकॉर्ड करें।
+[558/1349] hi 2.9s | speed 0.53x | left ~1h 08m | LDR पर 0 % प्रकाश पड़ने दें।
+[559/1349] hi 2.7s | speed 0.53x | left ~1h 08m | आवृत्ति को 220 Hz पर घुमाएँ।
+[560/1349] hi 2.2s | speed 0.53x | left ~1h 08m | कैन को फिर से टोंटी तक भरें।
+[561/1349] hi 3.1s | speed 0.53x | left ~1h 08m | आवृत्ति को 440 Hz पर घुमाएँ।
+[562/1349] hi 3.1s | speed 0.53x | left ~1h 08m | आवृत्ति को 880 Hz पर घुमाएँ।
+[563/1349] hi 2.2s | speed 0.53x | left ~1h 08m | स्प्रिंग को क्लैंप से लटकाएँ।
+[564/1349] hi 3.1s | speed 0.53x | left ~1h 08m | रिओस्टेट को 20 Ω पर सेट करें।
+[565/1349] hi 3.1s | speed 0.53x | left ~1h 07m | रिओस्टेट को 15 Ω पर सेट करें।
+[566/1349] hi 3.1s | speed 0.53x | left ~1h 07m | रिओस्टेट को 10 Ω पर सेट करें।
+[567/1349] hi 2.2s | speed 0.53x | left ~1h 07m | छड़ चुंबक का चुंबकीय क्षेत्र।
+[568/1349] hi 2.2s | speed 0.53x | left ~1h 07m | स्वरित्र की आवृत्ति नोट करें।
+[569/1349] hi 2.2s | speed 0.53x | left ~1h 07m | तार की जाली को तिपाई पर रखें।
+[570/1349] hi 2.1s | speed 0.53x | left ~1h 07m | पानी उबलने तक गर्म करते रहें।
+[571/1349] hi 2.0s | speed 0.53x | left ~1h 07m | भार और प्रयास को रिकॉर्ड करें।
+[572/1349] hi 2.9s | speed 0.53x | left ~1h 07m | LDR पर 25 % प्रकाश पड़ने दें।
+[573/1349] hi 3.5s | speed 0.53x | left ~1h 07m | LDR पर 50 % प्रकाश पड़ने दें।
+[574/1349] hi 3.8s | speed 0.53x | left ~1h 07m | LDR पर 75 % प्रकाश पड़ने दें।
+[575/1349] hi 2.7s | speed 0.53x | left ~1h 07m | 20 Ω पर पाठ्यांक रिकॉर्ड करें।
+[576/1349] hi 2.6s | speed 0.53x | left ~1h 07m | 15 Ω पर पाठ्यांक रिकॉर्ड करें।
+[577/1349] hi 3.9s | speed 0.53x | left ~1h 07m | LED को लाल (620 nm) में बदलें।
+[578/1349] hi 2.6s | speed 0.53x | left ~1h 06m | 10 Ω पर पाठ्यांक रिकॉर्ड करें।
+[579/1349] hi 4.6s | speed 0.53x | left ~1h 06m | LED को हरे (530 nm) में बदलें।
+[580/1349] hi 2.9s | speed 0.53x | left ~1h 06m | LDR पर 100 % प्रकाश पड़ने दें।
+[581/1349] hi 2.1s | speed 0.53x | left ~1h 06m | सबसे पहले सुरक्षा चश्मा पहनें।
+[582/1349] hi 2.2s | speed 0.53x | left ~1h 06m | आखिरी बूँदें भी निकल जाने दें।
+[583/1349] hi 2.2s | speed 0.53x | left ~1h 06m | तार जोड़ते समय कुंजी खुली रखें।
+[584/1349] hi 2.4s | speed 0.53x | left ~1h 06m | छोटे वायु स्तंभ से शुरुआत करें।
+[585/1349] hi 2.7s | speed 0.53x | left ~1h 06m | आघूर्णों का सिद्धांत — उत्तोलक।
+[586/1349] hi 2.4s | speed 0.53x | left ~1h 06m | LED और अमीटर को ध्यान से देखें।
+[587/1349] hi 3.8s | speed 0.53x | left ~1h 06m | μ = sin i / sin r की गणना करें।
+[588/1349] hi 2.6s | speed 0.53x | left ~1h 06m | 40 cm पर पाठ्यांक रिकॉर्ड करें।
+[589/1349] hi 3.8s | speed 0.53x | left ~1h 06m | LED को नीले (470 nm) में बदलें।
+[590/1349] hi 3.1s | speed 0.53x | left ~1h 05m | 50 cm पर पाठ्यांक रिकॉर्ड करें।
+[591/1349] hi 3.2s | speed 0.53x | left ~1h 05m | 60 cm पर पाठ्यांक रिकॉर्ड करें।
+[592/1349] hi 2.7s | speed 0.53x | left ~1h 05m | 80 cm पर पाठ्यांक रिकॉर्ड करें।
+[593/1349] hi 2.0s | speed 0.53x | left ~1h 05m | मोटर पर लगे स्विच को क्लिक करें।
+[594/1349] hi 2.6s | speed 0.53x | left ~1h 05m | स्केल पर विस्तार (खिंचाव) पढ़ें।
+[595/1349] hi 2.6s | speed 0.53x | left ~1h 05m | थर्मामीटर पढ़ें और तापमान लिखें।
+[596/1349] hi 3.0s | speed 0.53x | left ~1h 05m | कुंजी खोलें, फिर LED को उलट दें।
+[597/1349] hi 2.9s | speed 0.53x | left ~1h 05m | 5 Ω पर धारा और चाल रिकॉर्ड करें।
+[598/1349] hi 2.6s | speed 0.53x | left ~1h 05m | 220 Hz का पाठ्यांक रिकॉर्ड करें।
+[599/1349] hi 3.0s | speed 0.53x | left ~1h 05m | 2 Ω पर धारा और चाल रिकॉर्ड करें।
+[600/1349] hi 2.5s | speed 0.53x | left ~1h 05m | 440 Hz का पाठ्यांक रिकॉर्ड करें।
+[601/1349] hi 2.9s | speed 0.53x | left ~1h 05m | 880 Hz का पाठ्यांक रिकॉर्ड करें।
+[602/1349] hi 3.8s | speed 0.53x | left ~1h 04m | 0 Ω पर धारा और चाल रिकॉर्ड करें।
+[603/1349] hi 2.8s | speed 0.53x | left ~1h 04m | ध्वनि को माध्यम चाहिए (बेल जार)।
+[604/1349] hi 3.4s | speed 0.53x | left ~1h 04m | 60 rpm का पाठ्यांक रिकॉर्ड करें।
+[605/1349] hi 2.1s | speed 0.53x | left ~1h 04m | शुरुआत का पाठ्यांक रिकॉर्ड करें।
+[606/1349] hi 2.5s | speed 0.53x | left ~1h 04m | परिपथ जोड़ते समय कुंजी खुली रखें।
+[607/1349] hi 2.4s | speed 0.53x | left ~1h 04m | कुंजी बंद करें: उस पर क्लिक करें।
+[608/1349] hi 2.3s | speed 0.53x | left ~1h 04m | श्रेणीक्रम के पाठ्यांक दर्ज करें।
+[609/1349] hi 2.3s | speed 0.53x | left ~1h 04m | लोलक के गोलक को क्लैंप से लटकाएँ।
+[610/1349] hi 2.3s | speed 0.53x | left ~1h 04m | लाल LED का पाठ्यांक रिकॉर्ड करें।
+[611/1349] hi 2.6s | speed 0.53x | left ~1h 04m | हरी LED का पाठ्यांक रिकॉर्ड करें।
+[612/1349] hi 2.4s | speed 0.53x | left ~1h 04m | बंद हवा का स्तंभ छोटा हो जाता है।
+[613/1349] hi 2.9s | speed 0.53x | left ~1h 04m | आवाज़ तेज़ है — पर तारत्व वही है।
+[614/1349] hi 2.4s | speed 0.53x | left ~1h 03m | हाथ से चलने वाले जनरेटर से बिजली।
+[615/1349] hi 3.1s | speed 0.53x | left ~1h 03m | 120 rpm का पाठ्यांक रिकॉर्ड करें।
+[616/1349] hi 2.4s | speed 0.53x | left ~1h 03m | समांतर क्रम के पाठ्यांक दर्ज करें।
+[617/1349] hi 3.0s | speed 0.53x | left ~1h 03m | 180 rpm का पाठ्यांक रिकॉर्ड करें।
+[618/1349] hi 3.3s | speed 0.53x | left ~1h 03m | काँच के अंदर अपवर्तन कोण ∠r पढ़ें।
+[619/1349] hi 2.6s | speed 0.53x | left ~1h 03m | नीली LED का पाठ्यांक रिकॉर्ड करें।
+[620/1349] hi 2.4s | speed 0.53x | left ~1h 03m | दूसरे कम्पास का पाठ्यांक नोट करें।
+[621/1349] hi 3.4s | speed 0.53x | left ~1h 03m | इसे और नीचे करें, दूसरे अनुनाद तक।
+[622/1349] hi 3.6s | speed 0.53x | left ~1h 03m | स्रोत को काउंटर से 40 cm दूर रखें।
+[623/1349] hi 3.2s | speed 0.53x | left ~1h 03m | स्रोत को काउंटर से 50 cm दूर रखें।
+[624/1349] hi 3.2s | speed 0.53x | left ~1h 03m | स्रोत को काउंटर से 60 cm दूर रखें।
+[625/1349] hi 3.3s | speed 0.53x | left ~1h 02m | स्रोत को काउंटर से 80 cm दूर रखें।
+[626/1349] hi 2.4s | speed 0.53x | left ~1h 02m | ओवरफ्लो कैन को टोंटी तक पूरा भरें।
+[627/1349] hi 2.6s | speed 0.53x | left ~1h 02m | पहले प्रतिरोधक को 10 Ω पर सेट करें।
+[628/1349] hi 3.3s | speed 0.53x | left ~1h 02m | मोमबत्ती को लेंस से 47 cm दूर रखें।
+[629/1349] hi 3.5s | speed 0.53x | left ~1h 02m | मोमबत्ती को लेंस से 78 cm दूर रखें।
+[630/1349] hi 2.6s | speed 0.53x | left ~1h 02m | बुन्सन बर्नर को तिपाई के नीचे रखें।
+[631/1349] hi 2.8s | speed 0.53x | left ~1h 02m | 480 Hz वाला स्वरित्र इस्तेमाल करें।
+[632/1349] hi 2.6s | speed 0.53x | left ~1h 02m | पश्च बायस का पाठ्यांक रिकॉर्ड करें।
+[633/1349] hi 2.9s | speed 0.53x | left ~1h 02m | पानी को उसके क्वथनांक तक गर्म करना।
+[634/1349] hi 3.4s | speed 0.53x | left ~1h 02m | मोमबत्ती को लेंस से 31 cm दूर रखें।
+[635/1349] hi 3.2s | speed 0.53x | left ~1h 01m | 512 Hz वाला स्वरित्र इस्तेमाल करें।
+[636/1349] hi 2.6s | speed 0.53x | left ~1h 01m | फ्यूज़ परिपथ की रक्षा कैसे करता है।
+[637/1349] hi 2.5s | speed 0.53x | left ~1h 01m | मोटर को अपनी नई चाल तक पहुँचने दें।
+[638/1349] hi 2.6s | speed 0.53x | left ~1h 01m | सिमुलेशन शुरू करने के लिए Run दबाएँ।
+[639/1349] hi 2.8s | speed 0.52x | left ~1h 01m | अमीटर अब बहुत अधिक धारा दिखा रहा है।
+[640/1349] hi 2.6s | speed 0.53x | left ~1h 01m | सीलबंद स्रोत लाएँ (चिमटे से पकड़ें)।
+[641/1349] hi 2.9s | speed 0.53x | left ~1h 01m | पहले कम्पास और धारा का मान नोट करें।
+[642/1349] hi 2.9s | speed 0.53x | left ~1h 01m | 0 % प्रकाश का पाठ्यांक रिकॉर्ड करें।
+[643/1349] hi 3.1s | speed 0.53x | left ~1h 01m | दूसरे प्रतिरोधक को 20 Ω पर सेट करें।
+[644/1349] hi 2.3s | speed 0.53x | left ~1h 01m | स्प्रिंग बैलेंस को क्लैंप से लटकाएँ।
+[645/1349] hi 2.6s | speed 0.53x | left ~1h 01m | बर्नर के पास एक माचिस की डिब्बी रखें।
+[646/1349] hi 2.6s | speed 0.52x | left ~1h 01m | 25 % प्रकाश का पाठ्यांक रिकॉर्ड करें।
+[647/1349] hi 3.4s | speed 0.52x | left ~1h 01m | उपकरण शेल्फ से LED लेकर मेज़ पर रखें।
+[648/1349] hi 2.7s | speed 0.52x | left ~1h 01m | स्वरित्र को नली के मुँह के ऊपर पकड़ें।
+[649/1349] hi 2.9s | speed 0.53x | left ~1h 00m | 75 % प्रकाश का पाठ्यांक रिकॉर्ड करें।
+[650/1349] hi 3.4s | speed 0.53x | left ~1h 00m | उपकरण शेल्फ से LDR लेकर मेज़ पर रखें।
+[651/1349] hi 3.6s | speed 0.53x | left ~1h 00m | 50 % प्रकाश का पाठ्यांक रिकॉर्ड करें।
+[652/1349] hi 3.3s | speed 0.53x | left ~1h 00m | 400 g का भार उठाने के लिए "Run" दबाएँ।
+[653/1349] hi 3.2s | speed 0.53x | left ~1h 00m | प्रतिरोधक को LED की − टाँग से जोड़ें….
+[654/1349] hi 3.0s | speed 0.52x | left ~1h 00m | उपकरण शेल्फ से बल्ब लेकर मेज़ पर रखें।
+[655/1349] hi 2.9s | speed 0.52x | left ~1h 00m | धारावाही परिनालिका का चुंबकीय क्षेत्र।
+[656/1349] hi 2.9s | speed 0.52x | left ~1h 00m | 100 % प्रकाश का पाठ्यांक रिकॉर्ड करें।
+[657/1349] hi 3.0s | speed 0.53x | left ~1h 00m | विकिरण और दूरी (व्युत्क्रम वर्ग नियम)।
+[658/1349] hi 2.7s | speed 0.53x | left ~59m 58s | गेज और हवा के स्तंभ का पाठ्यांक पढ़ें।
+[659/1349] hi 2.6s | speed 0.53x | left ~59m 53s | सुइयों के स्थिर होने तक प्रतीक्षा करें।
+[660/1349] hi 3.4s | speed 0.52x | left ~59m 57s | बीम उस ओर झुकता है जिधर आघूर्ण अधिक है।
+[661/1349] hi 3.3s | speed 0.52x | left ~59m 47s | कोई धारा नहीं बहती और LED बुझी रहती है।
+[662/1349] hi 3.0s | speed 0.52x | left ~59m 47s | उपकरण शेल्फ से लेज़र लेकर मेज़ पर रखें।
+[663/1349] hi 2.9s | speed 0.52x | left ~59m 39s | मापक सिलिंडर को टोंटी के ठीक नीचे रखें।
+[664/1349] hi 2.7s | speed 0.52x | left ~59m 29s | तार दोबारा जोड़ने से पहले कुंजी खोल दें।
+[665/1349] hi 2.8s | speed 0.52x | left ~59m 24s | देखें कि सुई किस दिशा में इशारा करती है।
+[666/1349] hi 2.9s | speed 0.53x | left ~59m 16s | मोमबत्ती के पास एक माचिस की डिब्बी रखें।
+[667/1349] hi 3.0s | speed 0.53x | left ~59m 09s | स्वरित्र को रबर पैड पर मारें: Run दबाएँ।
+[668/1349] hi 3.1s | speed 0.52x | left ~59m 17s | उपकरण शेल्फ से फ्यूज़ लेकर मेज़ पर रखें।
+[669/1349] hi 3.3s | speed 0.52x | left ~59m 07s | उपकरण शेल्फ से आनत तल लेकर मेज़ पर रखें।
+[670/1349] hi 3.0s | speed 0.52x | left ~59m 04s | गेज का पाठ्यांक पढ़ें और ध्यान से सुनें।
+[671/1349] hi 2.7s | speed 0.52x | left ~58m 57s | बाट को स्प्रिंग बैलेंस पर हवा में लटकाएँ।
+[672/1349] hi 3.2s | speed 0.52x | left ~58m 48s | गैस बंद करने के लिए गैस बटन फिर से दबाएँ।
+[673/1349] hi 3.4s | speed 0.52x | left ~58m 39s | चाँदे को सतह के पार काँच वाली ओर खिसकाएँ।
+[674/1349] hi 3.0s | speed 0.52x | left ~58m 32s | मीटर पैमाने को लोलक के पास सीधा खड़ा करें।
+[675/1349] hi 3.5s | speed 0.53x | left ~58m 21s | उपकरण शेल्फ से DC मोटर लेकर मेज़ पर रखें।
+[676/1349] hi 2.9s | speed 0.52x | left ~58m 27s | गर्म करना शुरू होते ही स्टॉपवॉच चालू करें।
+[677/1349] hi 3.2s | speed 0.52x | left ~58m 20s | पहले कम्पास और अमीटर का पाठ्यांक नोट करें।
+[678/1349] hi 2.7s | speed 0.52x | left ~58m 15s | स्पिंडल खोलने के लिए थिम्बल को पीछे घुमाएँ।
+[679/1349] hi 3.0s | speed 0.52x | left ~58m 07s | हवा के माध्यम से आप इसे साफ़ सुन सकते हैं।
+[680/1349] hi 3.3s | speed 0.52x | left ~58m 02s | उपकरण शेल्फ से परिनालिका लेकर मेज़ पर रखें।
+[681/1349] hi 3.5s | speed 0.52x | left ~57m 55s | कुंजी बंद करें: परिनालिका में धारा बहती है।
+[682/1349] hi 3.4s | speed 0.52x | left ~57m 46s | उपकरण शेल्फ से GM काउंटर लेकर मेज़ पर रखें।
+[683/1349] hi 4.1s | speed 0.52x | left ~57m 40s | प्रेक्षण तालिका की पंक्ति 1 में कॉलम 2 भरें।
+[684/1349] hi 3.7s | speed 0.52x | left ~57m 39s | प्रेक्षण तालिका की पंक्ति 1 में कॉलम 3 भरें।
+[685/1349] hi 3.6s | speed 0.52x | left ~57m 34s | प्रेक्षण तालिका की पंक्ति 2 में कॉलम 2 भरें।
+[686/1349] hi 3.5s | speed 0.52x | left ~57m 23s | प्रेक्षण तालिका की पंक्ति 2 में कॉलम 3 भरें।
+[687/1349] hi 4.3s | speed 0.52x | left ~57m 12s | प्रेक्षण तालिका की पंक्ति 1 में कॉलम 4 भरें।
+[688/1349] hi 3.7s | speed 0.52x | left ~57m 04s | प्रेक्षण तालिका की पंक्ति 2 में कॉलम 4 भरें।
+[689/1349] hi 3.7s | speed 0.52x | left ~56m 59s | प्रेक्षण तालिका की पंक्ति 2 में कॉलम 5 भरें।
+[690/1349] hi 4.2s | speed 0.52x | left ~56m 48s | प्रेक्षण तालिका की पंक्ति 1 में कॉलम 5 भरें।
+[691/1349] hi 3.8s | speed 0.52x | left ~56m 41s | प्रेक्षण तालिका की पंक्ति 3 में कॉलम 2 भरें।
+[692/1349] hi 3.7s | speed 0.52x | left ~56m 39s | प्रेक्षण तालिका की पंक्ति 3 में कॉलम 3 भरें।
+[693/1349] hi 3.8s | speed 0.52x | left ~56m 35s | प्रेक्षण तालिका की पंक्ति 3 में कॉलम 4 भरें।
+[694/1349] hi 3.8s | speed 0.52x | left ~56m 22s | प्रेक्षण तालिका की पंक्ति 3 में कॉलम 5 भरें।
+[695/1349] hi 3.4s | speed 0.52x | left ~56m 16s | प्रेक्षण तालिका की पंक्ति 4 में कॉलम 3 भरें।
+[696/1349] hi 4.0s | speed 0.52x | left ~56m 05s | प्रेक्षण तालिका की पंक्ति 4 में कॉलम 2 भरें।
+[697/1349] hi 4.1s | speed 0.52x | left ~56m 03s | प्रेक्षण तालिका की पंक्ति 4 में कॉलम 4 भरें।
+[698/1349] hi 4.2s | speed 0.52x | left ~55m 53s | प्रेक्षण तालिका की पंक्ति 4 में कॉलम 5 भरें।
+[699/1349] hi 4.2s | speed 0.52x | left ~55m 46s | प्रेक्षण तालिका की पंक्ति 5 में कॉलम 2 भरें।
+[700/1349] hi 3.7s | speed 0.52x | left ~55m 37s | प्रेक्षण तालिका की पंक्ति 6 में कॉलम 2 भरें।
+[701/1349] hi 3.8s | speed 0.52x | left ~55m 34s | प्रेक्षण तालिका की पंक्ति 7 में कॉलम 2 भरें।
+[702/1349] hi 4.0s | speed 0.52x | left ~55m 23s | प्रेक्षण तालिका की पंक्ति 8 में कॉलम 2 भरें।
+[703/1349] hi 3.7s | speed 0.52x | left ~55m 12s | प्रेक्षण तालिका की पंक्ति 9 में कॉलम 2 भरें।
+[704/1349] hi 4.6s | speed 0.52x | left ~55m 08s | प्रेक्षण तालिका की पंक्ति 5 में कॉलम 3 भरें।
+[705/1349] hi 3.8s | speed 0.52x | left ~55m 00s | प्रेक्षण तालिका की पंक्ति 6 में कॉलम 3 भरें।
+[706/1349] hi 3.8s | speed 0.52x | left ~54m 51s | प्रेक्षण तालिका की पंक्ति 7 में कॉलम 3 भरें।
+[707/1349] hi 3.9s | speed 0.52x | left ~54m 46s | प्रेक्षण तालिका की पंक्ति 8 में कॉलम 3 भरें।
+[708/1349] hi 4.4s | speed 0.52x | left ~54m 39s | प्रेक्षण तालिका की पंक्ति 9 में कॉलम 3 भरें।
+[709/1349] hi 3.7s | speed 0.52x | left ~54m 32s | प्रेक्षण तालिका की पंक्ति 1 में कॉलम 6 भरें।
+[710/1349] hi 4.2s | speed 0.52x | left ~54m 21s | इसे आलंब से 20 cm दूर रखें: दंड झुक जाता है।
+[711/1349] hi 4.1s | speed 0.52x | left ~54m 10s | प्रेक्षण तालिका की पंक्ति 2 में कॉलम 6 भरें।
+[712/1349] hi 4.2s | speed 0.52x | left ~54m 08s | इसे आलंब से 15 cm दूर रखें: दंड झुक जाता है।
+[713/1349] hi 3.8s | speed 0.52x | left ~53m 56s | प्रेक्षण तालिका की पंक्ति 3 में कॉलम 6 भरें।
+[714/1349] hi 3.8s | speed 0.52x | left ~53m 48s | ढलान को 20° पर सेट करें (चाँदे से जाँच लें)।
+[715/1349] hi 3.4s | speed 0.52x | left ~53m 40s | ढलान को 30° पर सेट करें (चाँदे से जाँच लें)।
+[716/1349] hi 3.8s | speed 0.52x | left ~53m 40s | ढलान को 45° पर सेट करें (चाँदे से जाँच लें)।
+[717/1349] hi 3.2s | speed 0.52x | left ~53m 31s | उपकरण शेल्फ से लाउडस्पीकर लेकर मेज़ पर रखें।
+[718/1349] hi 3.3s | speed 0.52x | left ~53m 23s | उपकरण शेल्फ से बैटरी लें और उसे मेज़ पर रखें।
+[719/1349] hi 4.2s | speed 0.52x | left ~53m 14s | प्रेक्षण तालिका की पंक्ति 5 में कॉलम 4 भरें।
+[720/1349] hi 3.2s | speed 0.52x | left ~53m 11s | उपकरण शेल्फ से अमीटर लें और उसे मेज़ पर रखें।
+[721/1349] hi 3.2s | speed 0.52x | left ~53m 01s | स्प्रिंग के उछलना बंद होने तक प्रतीक्षा करें।
+[722/1349] hi 3.4s | speed 0.52x | left ~52m 56s | उपकरण शेल्फ से चाँदा लें और उसे मेज़ पर रखें।
+[723/1349] hi 3.3s | speed 0.52x | left ~52m 47s | उपकरण शेल्फ से पर्दा लें और उसे मेज़ पर रखें।
+[724/1349] hi 3.4s | speed 0.52x | left ~52m 48s | जबड़े को खिसकाकर गोलक से ज़्यादा चौड़ा खोलें।
+[725/1349] hi 4.0s | speed 0.52x | left ~52m 42s | प्रेक्षण तालिका की पंक्ति 10 में कॉलम 2 भरें।
+[726/1349] hi 3.8s | speed 0.52x | left ~52m 32s | प्रेक्षण तालिका की पंक्ति 11 में कॉलम 2 भरें।
+[727/1349] hi 4.0s | speed 0.52x | left ~52m 25s | प्रेक्षण तालिका की पंक्ति 12 में कॉलम 2 भरें।
+[728/1349] hi 3.8s | speed 0.52x | left ~52m 17s | प्रेक्षण तालिका की पंक्ति 13 में कॉलम 2 भरें।
+[729/1349] hi 4.1s | speed 0.52x | left ~52m 08s | प्रेक्षण तालिका की पंक्ति 14 में कॉलम 2 भरें।
+[730/1349] hi 3.6s | speed 0.52x | left ~51m 58s | प्रेक्षण तालिका की पंक्ति 16 में कॉलम 2 भरें।
+[731/1349] hi 3.8s | speed 0.52x | left ~51m 47s | प्रेक्षण तालिका की पंक्ति 15 में कॉलम 2 भरें।
+[732/1349] hi 4.2s | speed 0.52x | left ~51m 50s | प्रेक्षण तालिका की पंक्ति 10 में कॉलम 3 भरें।
+[733/1349] hi 3.4s | speed 0.52x | left ~51m 45s | उपकरण शेल्फ से ओवरफ्लो कैन लेकर मेज़ पर रखें।
+[734/1349] hi 4.2s | speed 0.52x | left ~51m 34s | प्रेक्षण तालिका की पंक्ति 11 में कॉलम 3 भरें।
+[735/1349] hi 3.4s | speed 0.52x | left ~51m 27s | पंप हवा निकालता है (तेज़ गति में दिखाया गया)।
+[736/1349] hi 4.6s | speed 0.52x | left ~51m 15s | …और उसकी + टाँग को अमीटर से: यह पश्च बायस है।
+[737/1349] hi 3.3s | speed 0.52x | left ~51m 05s | मीटर पैमाने को स्प्रिंग के पास सीधा खड़ा करें।
+[738/1349] hi 3.1s | speed 0.53x | left ~50m 55s | सिलिंडर में इकट्ठा हुए पानी का पाठ्यांक पढ़ें।
+[739/1349] hi 3.7s | speed 0.52x | left ~50m 50s | आपतित किरण पर सिल्ली के और पास दूसरी पिन लगाएँ।
+[740/1349] hi 3.0s | speed 0.52x | left ~50m 57s | हैंडल घुमाना शुरू करने के लिए उस पर क्लिक करें।
+[741/1349] hi 4.0s | speed 0.52x | left ~50m 48s | उपकरण शेल्फ से ब्लॉक और टैकल लेकर मेज़ पर रखें।
+[742/1349] hi 4.0s | speed 0.52x | left ~50m 40s | उपकरण शेल्फ से सिग्नल जनरेटर लेकर मेज़ पर रखें।
+[743/1349] hi 3.4s | speed 0.52x | left ~50m 31s | उपकरण शेल्फ से पिनें लें और उन्हें मेज़ पर रखें।
+[744/1349] hi 3.7s | speed 0.52x | left ~50m 20s | उपकरण शेल्फ से रिओस्टेट लें और उसे मेज़ पर रखें।
+[745/1349] hi 3.4s | speed 0.52x | left ~50m 10s | उपकरण शेल्फ से स्टॉपवॉच लें और उसे मेज़ पर रखें।
+[746/1349] hi 3.5s | speed 0.53x | left ~50m 01s | उपकरण शेल्फ से मोमबत्ती लें और उसे मेज़ पर रखें।
+[747/1349] hi 3.5s | speed 0.52x | left ~49m 56s | उपकरण शेल्फ से दिक्सूचक लें और उसे मेज़ पर रखें।
+[748/1349] hi 3.6s | speed 0.52x | left ~50m 01s | उपकरण शेल्फ से प्रतिरोधक लें और उसे मेज़ पर रखें।
+[749/1349] hi 3.6s | speed 0.52x | left ~49m 52s | उपकरण शेल्फ से वोल्टमीटर लें और उसे मेज़ पर रखें।
+[750/1349] hi 3.0s | speed 0.52x | left ~49m 44s | एक मिनट प्रतीक्षा करें (तेज़ गति में दिखाया गया)।
+[751/1349] hi 3.7s | speed 0.52x | left ~49m 38s | वोल्टमीटर का + पूरे संयोजन के एक सिरे पर जोड़ें….
+[752/1349] hi 3.7s | speed 0.52x | left ~49m 27s | उपकरण शेल्फ से छड़ चुंबक लें और उसे मेज़ पर रखें।
+[753/1349] hi 3.7s | speed 0.52x | left ~49m 17s | उपकरण शेल्फ से स्प्रिंग बैलेंस लेकर मेज़ पर रखें।
+[754/1349] hi 4.5s | speed 0.52x | left ~49m 10s | LED के − टर्मिनल को अमीटर के + टर्मिनल से जोड़ें।
+[755/1349] hi 3.9s | speed 0.52x | left ~48m 59s | उपकरण शेल्फ से बॉयल नियम उपकरण लेकर मेज़ पर रखें।
+[756/1349] hi 3.3s | speed 0.52x | left ~49m 03s | दोनों प्रतिरोधकों के दाएँ सिरों को आपस में जोड़ें।
+[757/1349] hi 3.8s | speed 0.52x | left ~48m 52s | पानी में इसका भार पढ़ें: बैलेंस कम भार दिखाता है।
+[758/1349] hi 3.8s | speed 0.52x | left ~48m 44s | घंटी का बटन क्लिक करें: जार के अंदर घंटी बजती है।
+[759/1349] hi 3.4s | speed 0.52x | left ~48m 36s | दोनों प्रतिरोधकों के बाएँ सिरों को आपस में जोड़ें।
+[760/1349] hi 3.6s | speed 0.52x | left ~48m 27s | उपकरण शेल्फ से मीटर स्केल लें और उसे मेज़ पर रखें।
+[761/1349] hi 4.1s | speed 0.52x | left ~48m 20s | उपकरण शेल्फ से उत्तल लेंस लें और उसे मेज़ पर रखें।
+[762/1349] hi 3.6s | speed 0.52x | left ~48m 13s | उपकरण शेल्फ से स्क्रू गेज लें और उसे मेज़ पर रखें।
+[763/1349] hi 4.2s | speed 0.52x | left ~48m 07s | स्टॉपवॉच चालू करें: शीतलन के लिए यही शून्य समय है।
+[764/1349] hi 3.8s | speed 0.52x | left ~48m 06s | 10 सेकंड प्रतीक्षा करें (तेज़ गति में दिखाया गया)।
+[765/1349] hi 3.9s | speed 0.52x | left ~47m 55s | उपकरण शेल्फ से अनुनाद नली लें और उसे मेज़ पर रखें।
+[766/1349] hi 3.9s | speed 0.52x | left ~47m 50s | चालू करें: पास में कोई स्रोत न हो, तब "Run" दबाएँ।
+[767/1349] hi 3.7s | speed 0.52x | left ~47m 39s | अमीटर के − टर्मिनल को बैटरी के − टर्मिनल से जोड़ें।
+[768/1349] hi 3.4s | speed 0.52x | left ~47m 32s | यह रहा परिणाम, जो आपके पाठ्यांकों से निकाला गया है।
+[769/1349] hi 4.9s | speed 0.52x | left ~47m 20s | धारा 0.5 A से अधिक हो गई है — फ्यूज़ पर नज़र रखें!
+[770/1349] hi 3.9s | speed 0.52x | left ~47m 14s | उद्देश्य: ब्लॉक और टैकल का यांत्रिक लाभ ज्ञात करना।
+[771/1349] hi 3.8s | speed 0.52x | left ~47m 07s | भार ऊपर उठते समय स्प्रिंग बैलेंस का पाठ्यांक पढ़ें।
+[772/1349] hi 3.8s | speed 0.52x | left ~47m 05s | उपकरण शेल्फ से ऑप्टिकल बेंच लें और उसे मेज़ पर रखें।
+[773/1349] hi 3.8s | speed 0.52x | left ~46m 55s | गोलक को जबड़ों के बीच रखें: जबड़ा उस पर रुक जाता है।
+[774/1349] hi 3.5s | speed 0.52x | left ~46m 48s | थिम्बल को तब तक घुमाएँ जब तक स्टड आपस में न छू जाएँ।
+[775/1349] hi 3.7s | speed 0.52x | left ~46m 39s | उपकरण शेल्फ से तिपाई स्टैंड लें और उसे मेज़ पर रखें।
+[776/1349] hi 3.7s | speed 0.52x | left ~46m 30s | उपकरण शेल्फ से पानी की बोतल लें और उसे मेज़ पर रखें।
+[777/1349] hi 4.1s | speed 0.52x | left ~46m 24s | बैटरी के + टर्मिनल को LDR के बाएँ टर्मिनल से जोड़ें।
+[778/1349] hi 4.0s | speed 0.52x | left ~46m 16s | LDR के दाएँ टर्मिनल को अमीटर के + टर्मिनल से जोड़ें।
+[779/1349] hi 4.9s | speed 0.52x | left ~46m 13s | उपकरण शेल्फ से स्विच / कुंजी लें और उसे मेज़ पर रखें।
+[780/1349] hi 3.6s | speed 0.52x | left ~46m 04s | तार को स्टडों के बीच रखें: स्पिंडल उस पर रुक जाता है।
+[781/1349] hi 4.0s | speed 0.52x | left ~45m 54s | गोलक — जिस वस्तु को मापना है — को जबड़ों के बीच रखें।
+[782/1349] hi 3.4s | speed 0.52x | left ~45m 44s | दिक्सूचक को चुंबक के बीच वाले भाग के बगल में ले जाएँ।
+[783/1349] hi 4.6s | speed 0.52x | left ~45m 43s | और देर तक गर्म करें: तापमान 100 °C पर ही बना रहता है।
+[784/1349] hi 3.9s | speed 0.52x | left ~45m 33s | बल्ब के दाएँ टर्मिनल को अमीटर के + टर्मिनल से जोड़ें।
+[785/1349] hi 5.8s | speed 0.52x | left ~45m 24s | 0 मिनट पर पहला पाठ्यांक लिखें: पानी लगभग 80 °C पर है।
+[786/1349] hi 4.6s | speed 0.52x | left ~45m 15s | DC मोटर के − टर्मिनल को अमीटर के + टर्मिनल से जोड़ें।
+[787/1349] hi 3.4s | speed 0.52x | left ~45m 10s | बाट को पानी के अंदर स्प्रिंग बैलेंस से लटका रहने दें।
+[788/1349] hi 4.2s | speed 0.52x | left ~45m 03s | "Run" दबाएँ: मोटर तेज़ घूमने लगती है और गुनगुनाती है।
+[789/1349] hi 3.9s | speed 0.52x | left ~44m 52s | धारा अमीटर में उसके + टर्मिनल से ही प्रवेश करनी चाहिए।
+[790/1349] hi 4.1s | speed 0.52x | left ~44m 43s | अमीटर के − टर्मिनल को बल्ब के बाएँ टर्मिनल से जोड़ें।
+[791/1349] hi 3.6s | speed 0.52x | left ~44m 40s | उपकरण शेल्फ से स्लॉटेड बाट लें और उन्हें मेज़ पर रखें।
+[792/1349] hi 4.0s | speed 0.52x | left ~44m 32s | उपकरण शेल्फ से काँच की सिल्ली लें और उसे मेज़ पर रखें।
+[793/1349] hi 4.1s | speed 0.52x | left ~44m 29s | जिस तार को मापना है, उसे एनविल और स्पिंडल के बीच रखें।
+[794/1349] hi 4.1s | speed 0.52x | left ~44m 21s | उपकरण शेल्फ से लोहे का बुरादा लें और उसे मेज़ पर रखें।
+[795/1349] hi 5.3s | speed 0.52x | left ~44m 11s | u (मोमबत्ती से लेंस तक) और v (लेंस से पर्दे तक) मापें।
+[796/1349] hi 3.8s | speed 0.52x | left ~44m 00s | रस्सी को इस तरह पिरोएँ कि 3 धागे निचले ब्लॉक को थामें।
+[797/1349] hi 4.5s | speed 0.52x | left ~43m 53s | रस्सी को इस तरह पिरोएँ कि 2 धागे निचले ब्लॉक को थामें।
+[798/1349] hi 4.3s | speed 0.52x | left ~43m 40s | रस्सी को इस तरह पिरोएँ कि 4 धागे निचले ब्लॉक को थामें।
+[799/1349] hi 4.8s | speed 0.52x | left ~43m 38s | कुंजी बंद करें: LED अग्र बायस में है (+ टाँग + की ओर)।
+[800/1349] hi 5.0s | speed 0.52x | left ~43m 29s | उपकरण शेल्फ से हैंड जनरेटर (डायनमो) लेकर मेज़ पर रखें।
+[801/1349] hi 4.0s | speed 0.52x | left ~43m 20s | उद्देश्य: यह दिखाना कि ध्वनि निर्वात में नहीं चल सकती।
+[802/1349] hi 4.3s | speed 0.52x | left ~43m 16s | बर्नर के आधार पर लगा गैस बटन दबाएँ: गैस निकलने लगती है।
+[803/1349] hi 4.9s | speed 0.52x | left ~43m 03s | आपतित किरण पर, रे बॉक्स और सिल्ली के बीच, एक पिन लगाएँ।
+[804/1349] hi 4.2s | speed 0.52x | left ~42m 54s | जैसे ही ब्लॉक 1 m ढलान के नीचे पहुँचे, स्टॉपवॉच रोक दें।
+[805/1349] hi 4.3s | speed 0.52x | left ~42m 43s | जबड़े को खिसकाकर गोलक पर बंद करें: छूते ही यह रुक जाएगा।
+[806/1349] hi 5.1s | speed 0.52x | left ~42m 30s | उपकरण शेल्फ से उत्तोलक (सी-सॉ) लें और उसे मेज़ पर रखें।
+[807/1349] hi 4.1s | speed 0.52x | left ~42m 27s | प्रतिरोधक के दाएँ टर्मिनल को LED के + टर्मिनल से जोड़ें।
+[808/1349] hi 4.6s | speed 0.52x | left ~42m 22s | दिक्सूचक को चुंबक की अक्ष पर, N ध्रुव से ठीक आगे ले जाएँ।
+[809/1349] hi 4.4s | speed 0.52x | left ~42m 11s | दिक्सूचक को चुंबक की अक्ष पर, S ध्रुव से ठीक आगे ले जाएँ।
+[810/1349] hi 3.8s | speed 0.52x | left ~42m 05s | सुइयाँ घूमकर परिनालिका के क्षेत्र की दिशा में आ जाती हैं।
+[811/1349] hi 4.1s | speed 0.52x | left ~41m 57s | प्रतिरोधक के दाएँ टर्मिनल को अमीटर के + टर्मिनल से जोड़ें।
+[812/1349] hi 3.8s | speed 0.52x | left ~41m 48s | स्प्रिंग बैलेंस को रस्सी के खुले सिरे पर फँसाएँ और खींचें।
+[813/1349] hi 4.1s | speed 0.52x | left ~41m 38s | उपकरण शेल्फ से क्लैंप वाला स्टैंड लें और उसे मेज़ पर रखें।
+[814/1349] hi 5.1s | speed 0.52x | left ~41m 33s | अमीटर के − टर्मिनल को परिनालिका के बाएँ टर्मिनल से जोड़ें।
+[815/1349] hi 4.2s | speed 0.52x | left ~41m 23s | परिनालिका के दाएँ टर्मिनल को बैटरी के − टर्मिनल से जोड़ें।
+[816/1349] hi 4.2s | speed 0.52x | left ~41m 19s | उपकरण शेल्फ से वर्नियर कैलिपर्स लें और उन्हें मेज़ पर रखें।
+[817/1349] hi 4.6s | speed 0.52x | left ~41m 10s | उपकरण शेल्फ से बेल जार सहित वैक्यूम पंप लेकर मेज़ पर रखें।
+[818/1349] hi 3.9s | speed 0.52x | left ~41m 02s | रिओस्टेट के दाएँ टर्मिनल को बल्ब के बाएँ टर्मिनल से जोड़ें।
+[819/1349] hi 5.1s | speed 0.52x | left ~40m 53s | LED के − टर्मिनल और अमीटर के + टर्मिनल के बीच का तार हटाएँ।
+[820/1349] hi 4.6s | speed 0.52x | left ~40m 42s | रिओस्टेट के दाएँ टर्मिनल को DC मोटर के + टर्मिनल से जोड़ें।
+[821/1349] hi 5.6s | speed 0.52x | left ~40m 34s | धागे की लंबाई 40 cm पर सेट करें (गोलक के केंद्र तक मापी गई)।
+[822/1349] hi 4.0s | speed 0.52x | left ~40m 23s | चाँदे को वहाँ ले जाएँ जहाँ किरण निचली सतह से बाहर निकलती है।
+[823/1349] hi 5.3s | speed 0.52x | left ~40m 17s | धागे की लंबाई 70 cm पर सेट करें (गोलक के केंद्र तक मापी गई)।
+[824/1349] hi 4.5s | speed 0.52x | left ~40m 09s | उद्देश्य: स्क्रू गेज की सहायता से दिए गए तार का व्यास मापना।
+[825/1349] hi 5.6s | speed 0.52x | left ~40m 04s | पानी की बोतल को बीकर के ऊपर उठाएँ और लगभग 250 mL पानी डालें।
+[826/1349] hi 4.6s | speed 0.52x | left ~39m 55s | उनकी सीध में चौथी पिन लगाएँ: ये दोनों निर्गत किरण दिखाती हैं
+[827/1349] hi 5.7s | speed 0.52x | left ~39m 42s | धागे की लंबाई 100 cm पर सेट करें (गोलक के केंद्र तक मापी गई)
+[828/1349] hi 4.0s | speed 0.52x | left ~39m 35s | फ्यूज़ के दाएँ टर्मिनल को रिओस्टेट के बाएँ टर्मिनल से जोड़ें
+[829/1349] hi 5.5s | speed 0.52x | left ~39m 24s | उद्देश्य: u–v विधि द्वारा उत्तल लेंस की फोकस दूरी ज्ञात करना
+[830/1349] hi 4.9s | speed 0.52x | left ~39m 18s | बैटरी के + टर्मिनल को स्विच / कुंजी के बाएँ टर्मिनल से जोड़े
+[831/1349] hi 4.3s | speed 0.52x | left ~39m 11s | वोल्टमीटर के + टर्मिनल को प्रतिरोधक के बाएँ टर्मिनल से जोड़े
+[832/1349] hi 4.8s | speed 0.52x | left ~39m 05s | वोल्टमीटर के − टर्मिनल को प्रतिरोधक के दाएँ टर्मिनल से जोड़े
+[833/1349] hi 4.6s | speed 0.52x | left ~39m 00s | रे बॉक्स को खिसकाएँ ताकि उसकी किरण सिल्ली की ऊपरी सतह पर पड़
+[834/1349] hi 4.8s | speed 0.52x | left ~38m 50s | स्विच / कुंजी के दाएँ टर्मिनल को अमीटर के + टर्मिनल से जोड़े
+[835/1349] hi 5.0s | speed 0.52x | left ~38m 39s | 20 पूरे दोलन गिनें, फिर घड़ी रोक दें (तेज़ गति में दिखाया गय
+[836/1349] hi 4.5s | speed 0.52x | left ~38m 29s | रिओस्टेट के दाएँ टर्मिनल को प्रतिरोधक के बाएँ टर्मिनल से जोड
+[837/1349] hi 4.6s | speed 0.52x | left ~38m 20s | Run दबाएँ: गोलक छूटता है और स्टॉपवॉच Run के साथ चालू हो जाती
+[838/1349] hi 5.8s | speed 0.52x | left ~38m 08s | उपकरण शेल्फ से प्रकाश स्रोत / रे बॉक्स लें और उसे मेज़ पर रख
+[839/1349] hi 4.8s | speed 0.52x | left ~38m 00s | बाट को कैन में डुबोएँ: पानी टोंटी से निकलकर सिलिंडर में जाता
+[840/1349] hi 5.2s | speed 0.52x | left ~37m 55s | Run दबाएँ: ब्लॉक छूटता है और स्टॉपवॉच Run के साथ चालू हो जात
+[841/1349] hi 5.0s | speed 0.52x | left ~37m 48s | पर्दे को तब तक खिसकाएँ जब तक लौ का प्रतिबिंब साफ़ और उल्टा न
+[842/1349] hi 5.3s | speed 0.52x | left ~37m 39s | प्रतिरोधक के दाएँ टर्मिनल और LED के + टर्मिनल के बीच का तार 
+[843/1349] hi 4.9s | speed 0.52x | left ~37m 26s | स्विच / कुंजी के दाएँ टर्मिनल को फ्यूज़ के बाएँ टर्मिनल से ज
+[844/1349] hi 5.1s | speed 0.52x | left ~37m 20s | रैखिक पैमाना पढ़ें, फिर संदर्भ रेखा पर वृत्तीय पैमाने का भाग
+[845/1349] hi 6.1s | speed 0.52x | left ~37m 06s | हैंड जनरेटर (डायनमो) के + टर्मिनल को अमीटर के + टर्मिनल से ज
+[846/1349] hi 5.3s | speed 0.52x | left ~36m 56s | स्विच / कुंजी के दाएँ टर्मिनल को रिओस्टेट के बाएँ टर्मिनल से
+[847/1349] hi 5.8s | speed 0.52x | left ~36m 43s | बैटरी, कुंजी, रिओस्टेट, प्रतिरोधक और अमीटर को श्रेणीक्रम में
+[848/1349] hi 6.2s | speed 0.51x | left ~36m 39s | रे बॉक्स को इस तरह घुमाएँ कि उसकी किरण ऊपरी सतह से लगभग 30° 
+[849/1349] hi 5.8s | speed 0.51x | left ~36m 29s | रे बॉक्स को इस तरह घुमाएँ कि उसकी किरण ऊपरी सतह से लगभग 45° 
+[850/1349] hi 5.3s | speed 0.52x | left ~36m 17s | रे बॉक्स को इस तरह घुमाएँ कि उसकी किरण ऊपरी सतह से लगभग 60° 
+[851/1349] hi 6.0s | speed 0.52x | left ~36m 05s | 100 g के प्रयास भार को 40 cm तक खिसकाएँ, जब तक बीम संतुलित न
+[852/1349] hi 4.7s | speed 0.52x | left ~35m 57s | स्विच / कुंजी के दाएँ टर्मिनल को प्रतिरोधक के बाएँ टर्मिनल स
+[853/1349] hi 5.7s | speed 0.52x | left ~35m 45s | उद्देश्य: प्रकाश उत्सर्जक डायोड के अग्र और पश्च बायस का अध्य
+[854/1349] hi 6.1s | speed 0.52x | left ~35m 30s | 100 g के प्रयास भार को 60 cm तक खिसकाएँ, जब तक बीम संतुलित न
+[855/1349] hi 5.3s | speed 0.52x | left ~35m 16s | बल्ब के दाएँ टर्मिनल को हैंड जनरेटर (डायनमो) के − टर्मिनल से
+[856/1349] hi 4.7s | speed 0.51x | left ~35m 18s | प्रतिरोधक के दाएँ टर्मिनल को दूसरे प्रतिरोधक के बाएँ टर्मिनल
+[857/1349] hi 5.5s | speed 0.51x | left ~35m 07s | उद्देश्य: यह दिखाना कि ध्वनि का तारत्व उसकी आवृत्ति पर निर्भ
+[858/1349] hi 6.6s | speed 0.51x | left ~34m 53s | उद्देश्य: यह दिखाना कि गामा स्रोत से गणना दर 1 / d² के अनुसा
+[859/1349] hi 5.7s | speed 0.51x | left ~34m 44s | उद्देश्य: हुक के नियम का सत्यापन करना और स्प्रिंग नियतांक k 
+[860/1349] hi 4.7s | speed 0.51x | left ~34m 35s | कुंजी खुली होने पर सुइयाँ उत्तर की ओर इशारा करती हैं (पृथ्वी
+[861/1349] hi 5.6s | speed 0.51x | left ~34m 23s | थिम्बल को (रैचेट की मदद से) तब तक घुमाएँ जब तक स्पिंडल तार प
+[862/1349] hi 5.1s | speed 0.52x | left ~34m 10s | डिब्बी के किनारे पर तीली रगड़ें और उसे बर्नर के ऊपरी सिरे के
+[863/1349] hi 5.4s | speed 0.52x | left ~33m 59s | थर्मामीटर लगभग 80 °C दिखाने तक पानी गर्म करें (तेज़ गति में 
+[864/1349] hi 5.0s | speed 0.51x | left ~33m 59s | पहले दोनों प्रतिरोधकों को सिरे से सिरा मिलाकर जोड़ें — यानी 
+[865/1349] hi 6.1s | speed 0.51x | left ~33m 52s | पीतल के कॉलर पर क्लिक करें: लौ Medium से Fast हो जाती है — ए
+[866/1349] hi 6.0s | speed 0.51x | left ~33m 40s | उद्देश्य: वर्नियर कैलिपर्स की सहायता से एक छोटे गोलाकार पिंड
+[867/1349] hi 5.4s | speed 0.51x | left ~33m 31s | अब प्रतिरोधकों को उन्हीं दो बिंदुओं के बीच अगल-बगल रखें — या
+[868/1349] hi 5.3s | speed 0.51x | left ~33m 19s | पानी को धीरे-धीरे नीचे करें जब तक ध्वनि सबसे तेज़ न हो जाए —
+[869/1349] hi 6.2s | speed 0.51x | left ~33m 05s | प्रतिरोधक को 220 Ω पर सेट करें — यह धारा को सीमित करता है ता
+[870/1349] hi 6.4s | speed 0.51x | left ~32m 53s | उद्देश्य: यह दिखाना कि धारावाही परिनालिका एक छड़ चुंबक की तर
+[871/1349] hi 9.8s | speed 0.51x | left ~32m 42s | उद्देश्य: आनत तल पर रखे ब्लॉक के त्वरण a = g(sin θ − μ cos θ
+[872/1349] hi 6.6s | speed 0.51x | left ~32m 29s | उद्देश्य: छड़ चुंबक की चुंबकीय क्षेत्र रेखाएँ खींचना और उदास
+[873/1349] hi 5.9s | speed 0.51x | left ~32m 20s | प्रतिरोधक के दाएँ टर्मिनल और दूसरे प्रतिरोधक के बाएँ टर्मिनल
+[874/1349] hi 6.5s | speed 0.51x | left ~32m 08s | उद्देश्य: अनुनाद नली की सहायता से कमरे के तापमान पर हवा में 
+[875/1349] hi 6.2s | speed 0.51x | left ~31m 56s | उद्देश्य: श्रेणीक्रम और समांतर क्रम में जुड़े प्रतिरोधकों का
+[876/1349] hi 5.6s | speed 0.51x | left ~31m 46s | सिल्ली में दूसरी ओर से देखें और पहली दोनों पिनों के प्रतिबिं
+[877/1349] hi 6.7s | speed 0.51x | left ~31m 31s | यदि वृत्तीय पैमाने का शून्य संदर्भ रेखा पर नहीं है, तो यही प
+[878/1349] hi 7.0s | speed 0.51x | left ~31m 17s | उद्देश्य: यह अध्ययन करना कि DC मोटर की चाल उसमें बहने वाली ध
+[879/1349] hi 6.5s | speed 0.51x | left ~31m 17s | यदि वर्नियर का शून्य मुख्य पैमाने के शून्य पर नहीं है, तो यह
+[880/1349] hi 7.0s | speed 0.51x | left ~31m 04s | उद्देश्य: यह अध्ययन करना कि LDR पर पड़ने वाले प्रकाश के साथ 
+[881/1349] hi 7.9s | speed 0.50x | left ~30m 54s | उद्देश्य: काँच की सिल्ली से गुजरने वाली किरण का पथ खींचना और
+[882/1349] hi 6.4s | speed 0.50x | left ~30m 41s | उद्देश्य: यह अध्ययन करना कि गर्म पानी का तापमान समय के साथ क
+[883/1349] hi 7.5s | speed 0.50x | left ~30m 26s | उद्देश्य: यह सत्यापित करना कि स्थिर ताप पर गैस के निश्चित द्
+[884/1349] hi 8.8s | speed 0.50x | left ~30m 08s | चाँदे को उस सतह पर रखें जहाँ से किरण अंदर जाती है, उसकी 90° 
+[885/1349] hi 8.0s | speed 0.50x | left ~29m 51s | उद्देश्य: यह अध्ययन करना कि गर्म करने पर पानी का तापमान कैसे
+[886/1349] hi 7.6s | speed 0.51x | left ~29m 33s | मोमबत्ती जलाएँ: एक तीली लें, उसे डिब्बी के किनारे पर रगड़ें 
+[887/1349] hi 8.1s | speed 0.50x | left ~29m 29s | उद्देश्य: यह दिखाना कि जब धारा फ्यूज़ की सीमा से अधिक हो जात
+[888/1349] hi 8.8s | speed 0.50x | left ~29m 11s | उद्देश्य: यह अध्ययन करना कि आवर्तकाल T लंबाई L पर कैसे निर्भ
+[889/1349] mr 0.6s | speed 0.50x | left ~29m 12s | थांबा.
+[890/1349] mr 1.4s | speed 0.50x | left ~29m 14s | वाचन 1.
+[891/1349] hi 8.2s | speed 0.50x | left ~28m 56s | उद्देश्य: यह दिखाना कि चुंबकीय क्षेत्र में घूमती कुंडली धारा
+[892/1349] hi 7.9s | speed 0.50x | left ~28m 36s | अब वोल्टमीटर को प्रतिरोधक के सिरों के बीच (समांतर क्रम में) 
+[893/1349] mr 1.4s | speed 0.50x | left ~28m 33s | वाचन 2.
+[894/1349] mr 1.0s | speed 0.50x | left ~28m 36s | साधा लोलक.
+[895/1349] mr 1.3s | speed 0.50x | left ~28m 34s | वाचन 3.
+[896/1349] mr 1.2s | speed 0.50x | left ~28m 32s | वाचन 4.
+[897/1349] mr 1.4s | speed 0.50x | left ~28m 29s | वाचन 5.
+[898/1349] hi 8.9s | speed 0.50x | left ~28m 08s | उद्देश्य: यह सत्यापित करना कि किसी प्रतिरोधक के लिए V ∝ I हो
+[899/1349] hi 8.7s | speed 0.50x | left ~27m 51s | उद्देश्य: यह सत्यापित करना कि जब दक्षिणावर्त आघूर्ण वामावर्त
+[900/1349] mr 1.0s | speed 0.50x | left ~27m 48s | प्रयत्न 1.
+[901/1349] hi 8.4s | speed 0.50x | left ~27m 29s | वर्नियर शून्य से ठीक पहले का मुख्य पैमाने का पाठ्यांक पढ़ें,
+[902/1349] mr 1.2s | speed 0.50x | left ~27m 27s | प्रयत्न 2.
+[903/1349] hi 8.7s | speed 0.50x | left ~27m 07s | उद्देश्य: यह सत्यापित करना कि किसी वस्तु पर लगने वाला उत्प्ल
+[904/1349] mr 1.6s | speed 0.50x | left ~27m 06s | प्रयत्न 3.
+[905/1349] mr 1.4s | speed 0.50x | left ~27m 02s | l₁ नोंदवा.
+[906/1349] mr 1.4s | speed 0.50x | left ~27m 00s | l₂ नोंदवा.
+[907/1349] mr 1.2s | speed 0.50x | left ~26m 58s | ओहमचा नियम.
+[908/1349] mr 1.0s | speed 0.50x | left ~26m 56s | स्क्रू गेज.
+[909/1349] mr 1.3s | speed 0.50x | left ~26m 54s | कळ बंद करा.
+[910/1349] mr 1.3s | speed 0.50x | left ~26m 53s | वजनातील घट.
+[911/1349] mr 1.6s | speed 0.50x | left ~26m 49s | तारत्व ऐका.
+[912/1349] mr 1.1s | speed 0.50x | left ~26m 47s | बर्नर विझवा.
+[913/1349] mr 1.1s | speed 0.50x | left ~26m 45s | बॉइलचा नियम.
+[914/1349] mr 1.1s | speed 0.50x | left ~26m 44s | पंप बंद करा.
+[915/1349] mr 1.1s | speed 0.50x | left ~26m 41s | "Reset" दाबा.
+[916/1349] mr 1.8s | speed 0.50x | left ~26m 38s | 0 s ला वाचन.
+[917/1349] mr 1.3s | speed 0.50x | left ~26m 35s | आवाज मंद आहे.
+[918/1349] mr 1.4s | speed 0.50x | left ~26m 34s | 10 s ला वाचन.
+[919/1349] mr 1.7s | speed 0.50x | left ~26m 31s | 30 s ला वाचन.
+[920/1349] mr 2.1s | speed 0.50x | left ~26m 28s | 20 s ला वाचन.
+[921/1349] mr 1.9s | speed 0.50x | left ~26m 24s | 40 s ला वाचन.
+[922/1349] mr 1.8s | speed 0.50x | left ~26m 21s | 50 s ला वाचन.
+[923/1349] mr 1.9s | speed 0.50x | left ~26m 18s | 60 s ला वाचन.
+[924/1349] mr 1.8s | speed 0.50x | left ~26m 15s | 80 s ला वाचन.
+[925/1349] mr 1.9s | speed 0.50x | left ~26m 11s | 70 s ला वाचन.
+[926/1349] mr 1.3s | speed 0.50x | left ~26m 09s | कळ उघडीच ठेवा.
+[927/1349] mr 1.3s | speed 0.50x | left ~26m 09s | आउटपुट बंद करा.
+[928/1349] mr 1.8s | speed 0.50x | left ~26m 05s | DC मोटरची गती.
+[929/1349] mr 1.3s | speed 0.50x | left ~26m 03s | स्टॉपवॉच थांबवा.
+[930/1349] mr 1.4s | speed 0.50x | left ~26m 00s | वेळेची नोंद करा.
+[931/1349] mr 1.3s | speed 0.50x | left ~25m 57s | स्पीकर चालू करा.
+[932/1349] mr 1.4s | speed 0.50x | left ~25m 55s | आणि दुसऱ्याचीही.
+[933/1349] mr 1.3s | speed 0.50x | left ~25m 54s | त्याची नोंद करा.
+[934/1349] mr 1.4s | speed 0.50x | left ~25m 52s | सर्वात मोठा आवाज!
+[935/1349] mr 1.8s | speed 0.50x | left ~25m 50s | बीकर जाळीवर ठेवा.
+[936/1349] mr 1.5s | speed 0.50x | left ~25m 46s | कळ पुन्हा बंद करा.
+[937/1349] mr 3.6s | speed 0.50x | left ~25m 38s | R = V / I काढा.
+[938/1349] mr 1.7s | speed 0.50x | left ~25m 36s | समतोलाची नोंद करा.
+[939/1349] mr 3.8s | speed 0.50x | left ~25m 28s | v = 2f(l₂ − l₁).
+[940/1349] mr 2.0s | speed 0.50x | left ~25m 23s | बीकर तिपाईवर ठेवा.
+[941/1349] mr 1.6s | speed 0.50x | left ~25m 22s | बल्बकडे लक्ष द्या.
+[942/1349] mr 2.2s | speed 0.50x | left ~25m 18s | 6 Ω चा बल्ब वापरा.
+[943/1349] mr 1.4s | speed 0.50x | left ~25m 15s | स्टॉपवॉच सुरू करा.
+[944/1349] mr 1.5s | speed 0.50x | left ~25m 12s | अॅमीटरचे वाचन घ्या.
+[945/1349] mr 1.4s | speed 0.50x | left ~25m 09s | व्हर्नियर कॅलिपर्स.
+[946/1349] mr 1.8s | speed 0.50x | left ~25m 06s | निर्गत कोन ∠e वाचा.
+[947/1349] mr 1.7s | speed 0.50x | left ~25m 03s | जबडे पूर्ण बंद करा.
+[948/1349] mr 1.9s | speed 0.50x | left ~24m 59s | ही लांबी l₁ नोंदवा.
+[949/1349] mr 1.7s | speed 0.50x | left ~24m 57s | उत्कलनबिंदू नोंदवा.
+[950/1349] mr 1.5s | speed 0.50x | left ~24m 54s | थोडा वेळ मोजणी करा.
+[951/1349] mr 1.8s | speed 0.50x | left ~24m 51s | बॅटरी 12 V वर ठेवा.
+[952/1349] mr 2.0s | speed 0.50x | left ~24m 47s | 220 Hz ची नोंद करा.
+[953/1349] mr 1.4s | speed 0.50x | left ~24m 45s | मीटर स्थिर होऊ द्या.
+[954/1349] mr 1.6s | speed 0.50x | left ~24m 44s | पट्टीवर प्रसरण वाचा.
+[955/1349] mr 2.9s | speed 0.50x | left ~24m 37s | 440 Hz ची नोंद करा.
+[956/1349] mr 1.8s | speed 0.50x | left ~24m 34s | काटा स्थिर होऊ द्या.
+[957/1349] mr 2.7s | speed 0.50x | left ~24m 28s | 60 rpm ची नोंद करा.
+[958/1349] mr 3.0s | speed 0.50x | left ~24m 21s | 880 Hz ची नोंद करा.
+[959/1349] mr 1.4s | speed 0.50x | left ~24m 18s | अॅमीटरकडे लक्ष द्या.
+[960/1349] mr 2.1s | speed 0.50x | left ~24m 14s | लाल LED ची नोंद करा.
+[961/1349] mr 2.6s | speed 0.49x | left ~24m 11s | 40 cm वरील नोंद करा.
+[962/1349] mr 1.5s | speed 0.49x | left ~24m 08s | स्पीकरचा आवाज वाढवा.
+[963/1349] mr 1.5s | speed 0.49x | left ~24m 05s | आर्किमिडीजचे तत्त्व.
+[964/1349] mr 1.8s | speed 0.49x | left ~24m 02s | मोजपात्र रिकामे करा.
+[965/1349] mr 2.5s | speed 0.49x | left ~23m 56s | 50 cm वरील नोंद करा.
+[966/1349] mr 1.8s | speed 0.49x | left ~23m 53s | हातजनित्रापासून वीज.
+[967/1349] mr 2.7s | speed 0.49x | left ~23m 48s | 80 cm वरील नोंद करा.
+[968/1349] mr 3.3s | speed 0.49x | left ~23m 41s | 60 cm वरील नोंद करा.
+[969/1349] mr 1.4s | speed 0.49x | left ~23m 38s | सुरुवातीची नोंद करा.
+[970/1349] mr 1.5s | speed 0.49x | left ~23m 37s | शून्य त्रुटी वजा करा.
+[971/1349] mr 2.3s | speed 0.49x | left ~23m 32s | 120 rpm ची नोंद करा.
+[972/1349] mr 2.5s | speed 0.49x | left ~23m 26s | 180 rpm ची नोंद करा.
+[973/1349] mr 1.4s | speed 0.49x | left ~23m 23s | तापमापी पाण्यात ठेवा.
+[974/1349] mr 2.3s | speed 0.49x | left ~23m 19s | रिओस्टॅट 5 Ω वर ठेवा.
+[975/1349] mr 2.4s | speed 0.49x | left ~23m 14s | रिओस्टॅट 2 Ω वर ठेवा.
+[976/1349] mr 1.8s | speed 0.49x | left ~23m 11s | पुन्हा मोठा आवाज: l₂.
+[977/1349] mr 2.0s | speed 0.49x | left ~23m 09s | रिओस्टॅट 20 Ω वर ठेवा.
+[978/1349] mr 2.5s | speed 0.49x | left ~23m 04s | रिओस्टॅट 0 Ω वर ठेवा.
+[979/1349] mr 2.7s | speed 0.49x | left ~22m 58s | 0.5 A चा फ्यूज वापरा.
+[980/1349] mr 2.8s | speed 0.49x | left ~22m 53s | हँडल 60 rpm ने फिरवा.
+[981/1349] mr 3.8s | speed 0.49x | left ~22m 44s | LED लाल (620 nm) करा.
+[982/1349] mr 2.6s | speed 0.49x | left ~22m 38s | रिओस्टॅट 15 Ω वर ठेवा.
+[983/1349] mr 2.2s | speed 0.49x | left ~22m 34s | एकसर आणि समांतर परिपथ.
+[984/1349] mr 3.0s | speed 0.49x | left ~22m 28s | रिओस्टॅट 10 Ω वर ठेवा.
+[985/1349] mr 1.6s | speed 0.49x | left ~22m 25s | ते पुन्हा एकदा नोंदवा.
+[986/1349] mr 2.2s | speed 0.49x | left ~22m 22s | प्रकाश स्रोत चालू करा.
+[987/1349] mr 1.9s | speed 0.49x | left ~22m 18s | आधी सुरक्षा गॉगल घाला.
+[988/1349] mr 2.4s | speed 0.49x | left ~22m 15s | हँडल 180 rpm ने फिरवा.
+[989/1349] mr 2.5s | speed 0.49x | left ~22m 09s | हँडल 120 rpm ने फिरवा.
+[990/1349] mr 2.0s | speed 0.49x | left ~22m 05s | गरम पाण्याचा शीतन वक्र.
+[991/1349] mr 1.8s | speed 0.49x | left ~22m 01s | बर्नरजवळ काडेपेटी ठेवा.
+[992/1349] mr 4.1s | speed 0.49x | left ~21m 54s | LED निळा (470 nm) करा.
+[993/1349] mr 2.0s | speed 0.49x | left ~21m 51s | आघूर्णाचे तत्त्व — तरफ.
+[994/1349] mr 3.8s | speed 0.49x | left ~21m 42s | μ = sin i / sin r काढा.
+[995/1349] mr 1.7s | speed 0.49x | left ~21m 39s | निळ्या LED ची नोंद करा.
+[996/1349] mr 1.9s | speed 0.49x | left ~21m 36s | पश्च अभिनतीची नोंद करा.
+[997/1349] mr 2.1s | speed 0.49x | left ~21m 32s | 0 % प्रकाशाची नोंद करा.
+[998/1349] mr 2.6s | speed 0.49x | left ~21m 27s | प्रकाशावलंबी रोध (LDR).
+[999/1349] mr 1.8s | speed 0.49x | left ~21m 23s | शेवटचे थेंब निथळू द्या.
+[1000/1349] mr 1.7s | speed 0.49x | left ~21m 20s | व्हॅक्यूम पंप चालू करा.
+[1001/1349] mr 1.8s | speed 0.49x | left ~21m 16s | व्होल्टमीटरचे वाचन घ्या.
+[1002/1349] mr 3.9s | speed 0.49x | left ~21m 07s | LED हिरवा (530 nm) करा.
+[1003/1349] mr 2.3s | speed 0.49x | left ~21m 04s | पहिला रोधक 10 Ω वर ठेवा.
+[1004/1349] mr 1.8s | speed 0.49x | left ~21m 00s | हूकच्या नियमाची पडताळणी.
+[1005/1349] mr 1.7s | speed 0.49x | left ~20m 57s | हिरव्या LED ची नोंद करा.
+[1006/1349] mr 2.8s | speed 0.49x | left ~20m 51s | दुसरा रोधक 20 Ω वर ठेवा.
+[1007/1349] mr 2.4s | speed 0.49x | left ~20m 47s | 25 % प्रकाशाची नोंद करा.
+[1008/1349] mr 2.2s | speed 0.49x | left ~20m 43s | 75 % प्रकाशाची नोंद करा.
+[1009/1349] mr 2.6s | speed 0.49x | left ~20m 37s | 50 % प्रकाशाची नोंद करा.
+[1010/1349] mr 1.4s | speed 0.49x | left ~20m 34s | स्प्रिंग क्लॅम्पला टांगा.
+[1011/1349] mr 2.5s | speed 0.49x | left ~20m 29s | 5000 cpm चा स्रोत वापरा.
+[1012/1349] mr 2.1s | speed 0.49x | left ~20m 25s | हवेतील वजनाचे वाचन घ्या.
+[1013/1349] mr 2.1s | speed 0.49x | left ~20m 21s | रे बॉक्सचा दिवा चालू करा.
+[1014/1349] mr 2.9s | speed 0.49x | left ~20m 17s | ध्वनीचा वेग — अनुनाद नळी.
+[1015/1349] mr 2.3s | speed 0.49x | left ~20m 13s | तिपाईवर तारेची जाळी ठेवा.
+[1016/1349] mr 2.0s | speed 0.49x | left ~20m 09s | हा पार्श्वभूमी काउंट आहे.
+[1017/1349] mr 2.6s | speed 0.49x | left ~20m 03s | कळ उघडा, मग LED उलटा करा.
+[1018/1349] mr 3.1s | speed 0.49x | left ~19m 57s | 512 Hz चा स्वरकाटा वापरा.
+[1019/1349] mr 2.8s | speed 0.49x | left ~19m 51s | 100 % प्रकाशाची नोंद करा.
+[1020/1349] mr 3.4s | speed 0.49x | left ~19m 43s | 480 Hz चा स्वरकाटा वापरा.
+[1021/1349] mr 2.3s | speed 0.49x | left ~19m 39s | दाब 100 kPa पर्यंत वाढवा.
+[1022/1349] mr 2.6s | speed 0.49x | left ~19m 36s | दाब 150 kPa पर्यंत वाढवा.
+[1023/1349] mr 2.3s | speed 0.49x | left ~19m 31s | जनरेटरचा आउटपुट चालू करा.
+[1024/1349] mr 2.1s | speed 0.49x | left ~19m 26s | कॅन पुन्हा नळीपर्यंत भरा.
+[1025/1349] mr 2.8s | speed 0.49x | left ~19m 20s | दाब 200 kPa पर्यंत वाढवा.
+[1026/1349] mr 2.1s | speed 0.49x | left ~19m 16s | एकसर जोडणीची वाचने नोंदवा.
+[1027/1349] mr 2.2s | speed 0.49x | left ~19m 12s | स्टॉपवॉचचे रीसेट बटण दाबा.
+[1028/1349] mr 2.3s | speed 0.49x | left ~19m 08s | मेणबत्तीजवळ काडेपेटी ठेवा.
+[1029/1349] mr 3.2s | speed 0.49x | left ~19m 01s | दाब 250 kPa पर्यंत वाढवा.
+[1030/1349] mr 2.3s | speed 0.49x | left ~18m 59s | उतरणीवरून खाली होणारी गती.
+[1031/1349] mr 2.2s | speed 0.49x | left ~18m 55s | हवेतून तो स्पष्ट ऐकू येतो.
+[1032/1349] mr 1.5s | speed 0.49x | left ~18m 51s | स्प्रिंगला 200 g वजन टांगा.
+[1033/1349] mr 2.1s | speed 0.49x | left ~18m 47s | काटे स्थिर होईपर्यंत थांबा.
+[1034/1349] mr 3.0s | speed 0.49x | left ~18m 42s | वारंवारता 220 Hz वर फिरवा.
+[1035/1349] mr 3.2s | speed 0.49x | left ~18m 35s | वारंवारता 440 Hz वर फिरवा.
+[1036/1349] mr 2.6s | speed 0.49x | left ~18m 29s | स्प्रिंगला 100 g वजन टांगा.
+[1037/1349] mr 3.2s | speed 0.49x | left ~18m 22s | वारंवारता 880 Hz वर फिरवा.
+[1038/1349] mr 2.3s | speed 0.49x | left ~18m 20s | काटा कुठे दाखवतो ते नोंदवा.
+[1039/1349] mr 2.2s | speed 0.49x | left ~18m 15s | बन्सन बर्नर तिपाईखाली ठेवा.
+[1040/1349] mr 2.8s | speed 0.49x | left ~18m 09s | स्प्रिंगला 300 g वजन टांगा.
+[1041/1349] mr 2.2s | speed 0.49x | left ~18m 05s | पाणी उकळेपर्यंत तापवत राहा.
+[1042/1349] mr 3.3s | speed 0.49x | left ~17m 59s | स्प्रिंगला 400 g वजन टांगा.
+[1043/1349] mr 3.0s | speed 0.49x | left ~17m 54s | 20 Ω वरील वाचनाची नोंद करा.
+[1044/1349] mr 3.0s | speed 0.49x | left ~17m 48s | 15 Ω वरील वाचनाची नोंद करा.
+[1045/1349] mr 3.4s | speed 0.49x | left ~17m 42s | 10 Ω वरील वाचनाची नोंद करा.
+[1046/1349] mr 2.2s | speed 0.49x | left ~17m 38s | मोटरवरील स्विचवर क्लिक करा.
+[1047/1349] mr 2.3s | speed 0.49x | left ~17m 33s | समांतर जोडणीची वाचने नोंदवा.
+[1048/1349] mr 2.6s | speed 0.49x | left ~17m 27s | LDR वर 0 % प्रकाश पडू द्या.
+[1049/1349] mr 2.7s | speed 0.49x | left ~17m 22s | मीटरपट्टी लोलकाजवळ उभी ठेवा.
+[1050/1349] mr 2.6s | speed 0.49x | left ~17m 17s | अग्र आणि पश्च अभिनतीतील LED.
+[1051/1349] mr 2.7s | speed 0.49x | left ~17m 12s | LED आणि अॅमीटरकडे लक्ष द्या.
+[1052/1349] mr 2.7s | speed 0.49x | left ~17m 06s | रोध LED च्या − पायाला जोडा….
+[1053/1349] mr 3.0s | speed 0.49x | left ~17m 01s | LDR वर 25 % प्रकाश पडू द्या.
+[1054/1349] mr 2.3s | speed 0.49x | left ~16m 56s | वस्तुमान कॅनमधून बाहेर काढा.
+[1055/1349] mr 3.0s | speed 0.49x | left ~16m 49s | LDR वर 50 % प्रकाश पडू द्या.
+[1056/1349] mr 3.0s | speed 0.49x | left ~16m 43s | LDR वर 75 % प्रकाश पडू द्या.
+[1057/1349] mr 2.4s | speed 0.49x | left ~16m 38s | लोलकाचा गोळा क्लॅम्पला टांगा.
+[1058/1349] mr 2.7s | speed 0.49x | left ~16m 33s | कोनमापकावर आपाती कोन ∠i वाचा.
+[1059/1349] mr 2.2s | speed 0.49x | left ~16m 29s | स्वरकाटा नळीच्या तोंडावर धरा.
+[1060/1349] mr 2.6s | speed 0.49x | left ~16m 23s | बहिर्वक्र भिंगाचे नाभीय अंतर.
+[1061/1349] mr 2.0s | speed 0.49x | left ~16m 19s | कप्पी प्रणालीचा यांत्रिक लाभ.
+[1062/1349] mr 3.1s | speed 0.49x | left ~16m 14s | रिओस्टॅट 15 Ω पर्यंत कमी करा.
+[1063/1349] mr 2.8s | speed 0.49x | left ~16m 08s | रिओस्टॅट 10 Ω पर्यंत कमी करा.
+[1064/1349] mr 2.1s | speed 0.49x | left ~16m 03s | पार्श्वभूमी काउंटची नोंद करा.
+[1065/1349] mr 2.7s | speed 0.49x | left ~15m 57s | LDR वर 100 % प्रकाश पडू द्या.
+[1066/1349] mr 3.8s | speed 0.49x | left ~15m 49s | रिओस्टॅट 20 Ω पर्यंत कमी करा.
+[1067/1349] mr 2.6s | speed 0.49x | left ~15m 44s | ध्वनीचे तारत्व आणि वारंवारता.
+[1068/1349] mr 2.6s | speed 0.49x | left ~15m 39s | दाबमापकाचे वाचन घ्या आणि ऐका.
+[1069/1349] mr 2.4s | speed 0.49x | left ~15m 33s | जोडणी करत असताना कळ उघडी ठेवा.
+[1070/1349] mr 2.3s | speed 0.49x | left ~15m 30s | इथे प्रतिमा सर्वात स्पष्ट आहे.
+[1071/1349] mr 2.3s | speed 0.49x | left ~15m 25s | स्वरकाट्याची वारंवारता नोंदवा.
+[1072/1349] mr 2.4s | speed 0.49x | left ~15m 20s | उजव्या बाजूला 200 g भार टांगा.
+[1073/1349] mr 2.6s | speed 0.49x | left ~15m 14s | पाणी उत्कलनबिंदूपर्यंत तापवणे.
+[1074/1349] mr 1.8s | speed 0.49x | left ~15m 11s | स्प्रिंग काटा क्लॅम्पला टांगा.
+[1075/1349] mr 2.6s | speed 0.49x | left ~15m 05s | तुळई समतोल स्थितीत स्थिर होते.
+[1076/1349] mr 3.0s | speed 0.49x | left ~15m 00s | उजव्या बाजूला 300 g भार टांगा.
+[1077/1349] mr 3.4s | speed 0.49x | left ~14m 53s | उजव्या बाजूला 400 g भार टांगा.
+[1078/1349] mr 2.4s | speed 0.49x | left ~14m 49s | कळ बंद करा: तिच्यावर क्लिक करा.
+[1079/1349] mr 2.9s | speed 0.49x | left ~14m 42s | 200 g चे पितळी वस्तुमान वापरा.
+[1080/1349] mr 2.6s | speed 0.49x | left ~14m 36s | परिपथ जोडत असताना कळ उघडी ठेवा.
+[1081/1349] mr 3.0s | speed 0.49x | left ~14m 30s | 100 g चे पितळी वस्तुमान वापरा.
+[1082/1349] mr 2.5s | speed 0.49x | left ~14m 25s | मीटरपट्टी स्प्रिंगजवळ उभी ठेवा.
+[1083/1349] mr 2.9s | speed 0.49x | left ~14m 19s | पट्टी चुंबकाचे चुंबकीय क्षेत्र.
+[1084/1349] mr 2.9s | speed 0.49x | left ~14m 14s | भार आणि प्रयत्न यांची नोंद करा.
+[1085/1349] mr 2.2s | speed 0.49x | left ~14m 09s | दुसऱ्या होकायंत्राची नोंद घ्या.
+[1086/1349] mr 2.2s | speed 0.48x | left ~14m 05s | मोटरला तिचा नवीन वेग गाठू द्या.
+[1087/1349] mr 2.2s | speed 0.48x | left ~14m 01s | ठोकळा पुन्हा वरच्या टोकाला ठेवा.
+[1088/1349] mr 2.3s | speed 0.48x | left ~13m 57s | काचेच्या लादीतून होणारे अपवर्तन.
+[1089/1349] mr 2.6s | speed 0.48x | left ~13m 52s | फ्यूज परिपथाचे संरक्षण कसे करतो.
+[1090/1349] mr 2.6s | speed 0.48x | left ~13m 47s | अडकलेल्या हवेचा स्तंभ लहान होतो.
+[1091/1349] mr 2.4s | speed 0.48x | left ~13m 43s | पुन्हा जोडणी करण्यापूर्वी कळ उघडा.
+[1092/1349] mr 2.4s | speed 0.48x | left ~13m 38s | स्प्रिंगचे हलणे थांबेपर्यंत थांबा.
+[1093/1349] mr 4.2s | speed 0.48x | left ~13m 30s | 400 g भार उचलण्यासाठी "Run" दाबा.
+[1094/1349] mr 2.8s | speed 0.48x | left ~13m 24s | सुरुवात लहान हवेच्या स्तंभाने करा.
+[1095/1349] mr 3.0s | speed 0.48x | left ~13m 17s | काचेच्या आतील अपवर्तन कोन ∠r वाचा.
+[1096/1349] mr 2.8s | speed 0.48x | left ~13m 11s | ओव्हरफ्लो कॅन नळीपर्यंत पूर्ण भरा.
+[1097/1349] mr 2.6s | speed 0.48x | left ~13m 06s | जबडा गोळ्यापेक्षा जास्त उघडा सरकवा.
+[1098/1349] mr 3.0s | speed 0.48x | left ~13m 00s | 20 आंदोलनांसाठी लागलेला वेळ नोंदवा.
+[1099/1349] mr 2.3s | speed 0.48x | left ~12m 57s | एक मिनिट थांबा (वेगाने पुढे केलेले).
+[1100/1349] mr 3.4s | speed 0.48x | left ~12m 49s | प्रारण आणि अंतर (व्यस्त वर्ग नियम).
+[1101/1349] mr 3.4s | speed 0.48x | left ~12m 41s | आवाज मोठा झाला — पण तारत्व तेच आहे.
+[1102/1349] mr 2.6s | speed 0.48x | left ~12m 36s | तुळई जास्त आघूर्णाच्या बाजूला झुकते.
+[1103/1349] mr 3.0s | speed 0.48x | left ~12m 30s | तापमापीचे वाचन घ्या आणि तापमान लिहा.
+[1104/1349] mr 3.3s | speed 0.48x | left ~12m 23s | 10 सेकंद थांबा (वेगाने पुढे केलेले).
+[1105/1349] mr 3.6s | speed 0.48x | left ~12m 16s | उतार 20° वर ठेवा (कोनमापकाने तपासा).
+[1106/1349] mr 3.4s | speed 0.48x | left ~12m 09s | उतार 30° वर ठेवा (कोनमापकाने तपासा).
+[1107/1349] mr 2.7s | speed 0.48x | left ~12m 04s | मोजपात्र नळीच्या अगदी खाली उभे ठेवा.
+[1108/1349] mr 2.6s | speed 0.48x | left ~11m 59s | स्पिंडल उघडण्यासाठी थिंबल मागे फिरवा.
+[1109/1349] mr 3.0s | speed 0.48x | left ~11m 52s | दोन्ही रोधकांची डावी टोके एकत्र जोडा.
+[1110/1349] mr 3.4s | speed 0.48x | left ~11m 45s | दोन्ही रोधकांची उजवी टोके एकत्र जोडा.
+[1111/1349] mr 4.2s | speed 0.48x | left ~11m 36s | उतार 45° वर ठेवा (कोनमापकाने तपासा).
+[1112/1349] mr 3.6s | speed 0.48x | left ~11m 28s | स्वरकाटा रबरी पॅडवर आपटा: "Run" दाबा.
+[1113/1349] mr 3.5s | speed 0.48x | left ~11m 22s | स्रोत काउंटरपासून 50 cm अंतरावर ठेवा.
+[1114/1349] mr 1.6s | speed 0.48x | left ~11m 19s | …आणि त्याचे − टोक दुसऱ्या टोकाला जोडा.
+[1115/1349] mr 4.3s | speed 0.48x | left ~11m 09s | स्रोत काउंटरपासून 40 cm अंतरावर ठेवा.
+[1116/1349] mr 2.9s | speed 0.48x | left ~11m 03s | ध्वनीला माध्यमाची गरज असते (बेल जार).
+[1117/1349] mr 3.0s | speed 0.48x | left ~10m 57s | सिम्युलेशन सुरू करण्यासाठी "Run" दाबा.
+[1118/1349] mr 4.2s | speed 0.48x | left ~10m 48s | स्रोत काउंटरपासून 60 cm अंतरावर ठेवा.
+[1119/1349] mr 4.2s | speed 0.48x | left ~10m 40s | स्रोत काउंटरपासून 80 cm अंतरावर ठेवा.
+[1120/1349] mr 3.4s | speed 0.48x | left ~10m 33s | स्टड एकमेकांना टेकेपर्यंत थिंबल फिरवा.
+[1121/1349] mr 2.6s | speed 0.48x | left ~10m 27s | वस्तुमान हवेत स्प्रिंग काट्याला टांगा.
+[1122/1349] mr 4.0s | speed 0.48x | left ~10m 19s | LED चे − टोक अॅमीटरच्या + टोकाला जोडा.
+[1123/1349] mr 4.2s | speed 0.48x | left ~10m 11s | मेणबत्ती भिंगापासून 47 cm अंतरावर ठेवा.
+[1124/1349] mr 4.5s | speed 0.48x | left ~10m 02s | मेणबत्ती भिंगापासून 78 cm अंतरावर ठेवा.
+[1125/1349] mr 3.5s | speed 0.48x | left ~9m 54s | गॅस बंद करण्यासाठी गॅस बटण पुन्हा दाबा.
+[1126/1349] mr 4.2s | speed 0.48x | left ~9m 45s | मेणबत्ती भिंगापासून 31 cm अंतरावर ठेवा.
+[1127/1349] mr 3.5s | speed 0.48x | left ~9m 37s | रोधाचे उजवे टोक LED च्या + टोकाला जोडा.
+[1128/1349] mr 3.0s | speed 0.48x | left ~9m 31s | अॅमीटर आता खूप जास्त विद्युतधारा दाखवतो.
+[1129/1349] mr 3.5s | speed 0.48x | left ~9m 24s | "Run" दाबा: मोटर वेग घेते आणि गुणगुणते.
+[1130/1349] mr 3.1s | speed 0.48x | left ~9m 18s | सीलबंद स्रोत जवळ आणा (चिमट्याने हाताळा).
+[1131/1349] mr 3.4s | speed 0.48x | left ~9m 12s | दाबमापक आणि हवेचा स्तंभ यांचे वाचन घ्या.
+[1132/1349] mr 3.4s | speed 0.48x | left ~9m 05s | गोळा — मोजायची वस्तू — जबड्यांमध्ये ठेवा.
+[1133/1349] mr 3.2s | speed 0.48x | left ~8m 57s | दुसऱ्या अनुनादापर्यंत पाणी आणखी खाली करा.
+[1134/1349] mr 3.0s | speed 0.48x | left ~8m 51s | तापवायला सुरुवात होताच स्टॉपवॉच सुरू करा.
+[1135/1349] mr 4.1s | speed 0.48x | left ~8m 43s | आधी दोन्ही रोधक एकापुढे एक — एकसर — जोडा.
+[1136/1349] mr 3.8s | speed 0.48x | left ~8m 35s | विद्युतधारा वाहत नाही आणि LED बंदच राहतो.
+[1137/1349] mr 3.7s | speed 0.48x | left ~8m 28s | बल्बचे उजवे टोक अॅमीटरच्या + टोकाला जोडा.
+[1138/1349] mr 4.6s | speed 0.48x | left ~8m 19s | DC मोटरचे − टोक अॅमीटरच्या + टोकाला जोडा.
+[1139/1349] mr 3.7s | speed 0.48x | left ~8m 11s | निरीक्षण तक्त्यातील ओळ 1 मधील स्तंभ 2 भरा.
+[1140/1349] mr 3.9s | speed 0.48x | left ~8m 03s | LDR चे उजवे टोक अॅमीटरच्या + टोकाला जोडा.
+[1141/1349] mr 4.2s | speed 0.48x | left ~7m 54s | निरीक्षण तक्त्यातील ओळ 1 मधील स्तंभ 3 भरा.
+[1142/1349] mr 4.3s | speed 0.48x | left ~7m 45s | निरीक्षण तक्त्यातील ओळ 1 मधील स्तंभ 4 भरा.
+[1143/1349] mr 3.9s | speed 0.48x | left ~7m 36s | निरीक्षण तक्त्यातील ओळ 2 मधील स्तंभ 2 भरा.
+[1144/1349] mr 3.6s | speed 0.48x | left ~7m 29s | निरीक्षण तक्त्यातील ओळ 2 मधील स्तंभ 4 भरा.
+[1145/1349] mr 4.3s | speed 0.48x | left ~7m 20s | निरीक्षण तक्त्यातील ओळ 2 मधील स्तंभ 3 भरा.
+[1146/1349] mr 3.9s | speed 0.48x | left ~7m 13s | निरीक्षण तक्त्यातील ओळ 1 मधील स्तंभ 5 भरा.
+[1147/1349] mr 3.8s | speed 0.48x | left ~7m 05s | निरीक्षण तक्त्यातील ओळ 3 मधील स्तंभ 2 भरा.
+[1148/1349] mr 4.1s | speed 0.48x | left ~6m 56s | निरीक्षण तक्त्यातील ओळ 2 मधील स्तंभ 5 भरा.
+[1149/1349] mr 4.4s | speed 0.48x | left ~6m 47s | निरीक्षण तक्त्यातील ओळ 3 मधील स्तंभ 3 भरा.
+[1150/1349] mr 4.2s | speed 0.48x | left ~6m 38s | निरीक्षण तक्त्यातील ओळ 3 मधील स्तंभ 5 भरा.
+[1151/1349] mr 3.9s | speed 0.48x | left ~6m 30s | निरीक्षण तक्त्यातील ओळ 4 मधील स्तंभ 2 भरा.
+[1152/1349] mr 4.5s | speed 0.48x | left ~6m 20s | निरीक्षण तक्त्यातील ओळ 3 मधील स्तंभ 4 भरा.
+[1153/1349] mr 4.4s | speed 0.48x | left ~6m 11s | निरीक्षण तक्त्यातील ओळ 4 मधील स्तंभ 3 भरा.
+[1154/1349] mr 4.0s | speed 0.48x | left ~6m 04s | निरीक्षण तक्त्यातील ओळ 5 मधील स्तंभ 2 भरा.
+[1155/1349] mr 4.7s | speed 0.48x | left ~5m 54s | निरीक्षण तक्त्यातील ओळ 4 मधील स्तंभ 5 भरा.
+[1156/1349] mr 5.5s | speed 0.48x | left ~5m 42s | निरीक्षण तक्त्यातील ओळ 4 मधील स्तंभ 4 भरा.
+[1157/1349] mr 4.2s | speed 0.48x | left ~5m 34s | निरीक्षण तक्त्यातील ओळ 7 मधील स्तंभ 2 भरा.
+[1158/1349] mr 4.5s | speed 0.48x | left ~5m 24s | निरीक्षण तक्त्यातील ओळ 6 मधील स्तंभ 2 भरा.
+[1159/1349] mr 4.3s | speed 0.48x | left ~5m 15s | निरीक्षण तक्त्यातील ओळ 8 मधील स्तंभ 2 भरा.
+[1160/1349] mr 4.4s | speed 0.48x | left ~5m 06s | निरीक्षण तक्त्यातील ओळ 9 मधील स्तंभ 2 भरा.
+[1161/1349] mr 4.3s | speed 0.48x | left ~4m 57s | निरीक्षण तक्त्यातील ओळ 5 मधील स्तंभ 3 भरा.
+[1162/1349] mr 4.2s | speed 0.48x | left ~4m 49s | निरीक्षण तक्त्यातील ओळ 6 मधील स्तंभ 3 भरा.
+[1163/1349] mr 3.9s | speed 0.48x | left ~4m 41s | निरीक्षण तक्त्यातील ओळ 8 मधील स्तंभ 3 भरा.
+[1164/1349] mr 4.0s | speed 0.48x | left ~4m 33s | निरीक्षण तक्त्यातील ओळ 9 मधील स्तंभ 3 भरा.
+[1165/1349] mr 4.6s | speed 0.48x | left ~4m 23s | निरीक्षण तक्त्यातील ओळ 7 मधील स्तंभ 3 भरा.
+[1166/1349] mr 4.2s | speed 0.48x | left ~4m 14s | निरीक्षण तक्त्यातील ओळ 1 मधील स्तंभ 6 भरा.
+[1167/1349] mr 4.2s | speed 0.48x | left ~4m 05s | निरीक्षण तक्त्यातील ओळ 2 मधील स्तंभ 6 भरा.
+[1168/1349] mr 4.4s | speed 0.48x | left ~3m 56s | निरीक्षण तक्त्यातील ओळ 3 मधील स्तंभ 6 भरा.
+[1169/1349] mr 4.4s | speed 0.48x | left ~3m 47s | बॅटरीचे + टोक LDR च्या डाव्या टोकाला जोडा.
+[1170/1349] mr 3.0s | speed 0.48x | left ~3m 40s | तुमच्या वाचनांवरून काढलेला निष्कर्ष हा आहे.
+[1171/1349] mr 3.8s | speed 0.48x | left ~3m 32s | निरीक्षण तक्त्यातील ओळ 5 मधील स्तंभ 4 भरा.
+[1172/1349] mr 4.2s | speed 0.48x | left ~3m 24s | निरीक्षण तक्त्यातील ओळ 10 मधील स्तंभ 2 भरा.
+[1173/1349] mr 4.3s | speed 0.48x | left ~3m 15s | निरीक्षण तक्त्यातील ओळ 11 मधील स्तंभ 2 भरा.
+[1174/1349] mr 4.0s | speed 0.48x | left ~3m 06s | निरीक्षण तक्त्यातील ओळ 13 मधील स्तंभ 2 भरा.
+[1175/1349] mr 4.0s | speed 0.48x | left ~2m 58s | निरीक्षण तक्त्यातील ओळ 14 मधील स्तंभ 2 भरा.
+[1176/1349] mr 4.6s | speed 0.48x | left ~2m 48s | निरीक्षण तक्त्यातील ओळ 12 मधील स्तंभ 2 भरा.
+[1177/1349] mr 4.6s | speed 0.48x | left ~2m 39s | निरीक्षण तक्त्यातील ओळ 15 मधील स्तंभ 2 भरा.
+[1178/1349] mr 4.2s | speed 0.48x | left ~2m 30s | निरीक्षण तक्त्यातील ओळ 16 मधील स्तंभ 2 भरा.
+[1179/1349] mr 5.3s | speed 0.48x | left ~2m 19s | निरीक्षण तक्त्यातील ओळ 10 मधील स्तंभ 3 भरा.
+[1180/1349] mr 3.8s | speed 0.48x | left ~2m 11s | दोरी अशी ओवा की 2 दोऱ्या खालचा ब्लॉक धरतील.
+[1181/1349] mr 3.7s | speed 0.48x | left ~2m 04s | दोरी अशी ओवा की 3 दोऱ्या खालचा ब्लॉक धरतील.
+Traceback (most recent call last):
+  File "/Users/macbook/Documents/VidyaNX/untitled folder/Vidya_Voice_TTS/tools/lab-audio/generate_clips.py", line 122, in <module>
+    main()
+  File "/Users/macbook/Documents/VidyaNX/untitled folder/Vidya_Voice_TTS/tools/lab-audio/generate_clips.py", line 94, in main
+    to_mp3(wav, path_of(k))
+  File "/Users/macbook/Documents/VidyaNX/untitled folder/Vidya_Voice_TTS/tools/lab-audio/generate_lab_audio.py", line 105, in to_mp3
+    subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
+  File "/opt/homebrew/Cellar/python@3.11/3.11.18/Frameworks/Python.framework/Versions/3.11/lib/python3.11/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['ffmpeg', '-hide_banner', '-loglevel', 'error', '-y', '-f', 'f32le', '-ar', '24000', '-ac', '1', '-i', '-', '-codec:a', 'libmp3lame', '-b:a', '64k', '-ac', '1', '-id3v2_version', '0', '-write_xing', '0', '-f', 'mp3', "/Users/macbook/Documents/VidyaNX/untitled folder/Vidya_Voice_TTS/backend/lab's_voice/tts/d9/d9a5d22df7fd3607dcb695717786f1df78aca6f1f2096ec97b7bb8608b87dac2.tmp.mp3"]' died with <Signals.SIGTRAP: 5>.
+Clips: 1367 total, 1199 done, 168 to record
+Loading weights:   0%|          | 0/350 [00:00<?, ?it/s]Loading weights: 100%|██████████| 350/350 [00:00<00:00, 9251.66it/s]
+[maya] loaded on mps in 28s, voice=Charvi
+Recording 168 clips (~11m 12s audio, est. 28m 01s)
+[1/168] mr 2.8s | speed 0.07x | left ~2h 48m | मोजपात्रात जमा झालेल्या पाण्याचे वाचन घ्या.
+[2/168] mr 3.2s | speed 0.12x | left ~1h 29m | तार स्टडमध्ये ठेवा: स्पिंडल तिच्यावर थांबतो.
+[3/168] mr 3.3s | speed 0.19x | left ~59m 08s | कोनमापक पृष्ठभागावरून काचेच्या बाजूला सरकवा.
+[4/168] mr 3.4s | speed 0.25x | left ~44m 34s | पहिले होकायंत्र आणि अॅमीटर यांची नोंद घ्या.
+[5/168] mr 3.6s | speed 0.30x | left ~36m 55s | अॅमीटरचे − टोक बल्बच्या डाव्या टोकाला जोडा.
+[6/168] mr 3.8s | speed 0.34x | left ~31m 44s | दोरी अशी ओवा की 4 दोऱ्या खालचा ब्लॉक धरतील.
+[7/168] mr 3.8s | speed 0.41x | left ~26m 39s | कळ बंद करा: परिनालिकेतून विद्युतधारा वाहते.
+[8/168] mr 4.6s | speed 0.40x | left ~26m 53s | निरीक्षण तक्त्यातील ओळ 11 मधील स्तंभ 3 भरा.
+[9/168] mr 2.9s | speed 0.36x | left ~29m 33s | होकायंत्र चुंबकाच्या मधल्या भागाशेजारी न्या.
+[10/168] mr 3.4s | speed 0.35x | left ~30m 34s | विद्युतधारावाही परिनालिकेचे चुंबकीय क्षेत्र.
+[11/168] mr 4.4s | speed 0.34x | left ~30m 50s | 5 Ω वरील विद्युतधारा आणि वेग यांची नोंद करा.
+[12/168] mr 4.6s | speed 0.37x | left ~28m 26s | 2 Ω वरील विद्युतधारा आणि वेग यांची नोंद करा.
+[13/168] mr 4.6s | speed 0.39x | left ~26m 51s | तो टेकूपासून 20 cm अंतरावर ठेवा: दांडी झुकते.
+[14/168] mr 4.7s | speed 0.41x | left ~24m 53s | तो टेकूपासून 15 cm अंतरावर ठेवा: दांडी झुकते.
+[15/168] mr 5.0s | speed 0.44x | left ~23m 04s | 0 Ω वरील विद्युतधारा आणि वेग यांची नोंद करा.
+[16/168] mr 3.3s | speed 0.45x | left ~22m 37s | पंप हवा काढून टाकतो (वेगाने पुढे दाखवले आहे).
+[17/168] mr 4.6s | speed 0.48x | left ~21m 15s | परिनालिकेचे उजवे टोक बॅटरीच्या − टोकाला जोडा.
+[18/168] mr 3.8s | speed 0.45x | left ~22m 23s | अॅमीटरचे − टर्मिनल बॅटरीच्या − टर्मिनलला जोडा.
+[19/168] mr 4.0s | speed 0.43x | left ~23m 03s | स्टॉपवॉच सुरू करा: शीतनासाठी हा शून्य वेळ आहे.
+[20/168] mr 3.4s | speed 0.45x | left ~22m 03s | भार वर जात असताना स्प्रिंग काट्याचे वाचन घ्या.
+[21/168] mr 3.8s | speed 0.45x | left ~21m 52s | चालू करा: जवळ कोणताही स्रोत नसताना "Run" दाबा.
+[22/168] mr 4.2s | speed 0.46x | left ~21m 08s | रिओस्टॅटचे उजवे टोक DC मोटरच्या + टोकाला जोडा.
+[23/168] mr 3.9s | speed 0.48x | left ~20m 26s | घंटीच्या बटणावर क्लिक करा: जारमधील घंटी वाजते.
+[24/168] mr 5.1s | speed 0.50x | left ~19m 20s | आणखी वेळ तापवा: तापमान 100 °C वरच स्थिर राहते.
+[25/168] mr 5.3s | speed 0.48x | left ~19m 53s | बॅटरी, कळ, रिओस्टॅट, रोधक आणि अॅमीटर एकसर जोडा.
+[26/168] mr 3.3s | speed 0.48x | left ~19m 49s | गोळा जबड्यांमध्ये ठेवा: जबडा त्याच्यावर थांबतो.
+[27/168] mr 5.0s | speed 0.49x | left ~19m 22s | u (मेणबत्ती ते भिंग) आणि v (भिंग ते पडदा) मोजा.
+[28/168] mr 3.8s | speed 0.50x | left ~18m 36s | उपकरणांच्या कपाटातून LED घ्या आणि टेबलावर ठेवा.
+[29/168] mr 3.4s | speed 0.50x | left ~18m 35s | उपकरणांच्या कपाटातून उतरण घ्या आणि टेबलावर ठेवा.
+[30/168] mr 3.8s | speed 0.51x | left ~17m 58s | उपकरणांच्या कपाटातून LDR घ्या आणि टेबलावर ठेवा.
+[31/168] mr 3.4s | speed 0.52x | left ~17m 35s | उपकरणांच्या कपाटातून बल्ब घ्या आणि टेबलावर ठेवा.
+[32/168] mr 4.8s | speed 0.51x | left ~17m 56s | …आणि त्याचा + पाय अॅमीटरला जोडा: ही पश्च अभिनती.
+[33/168] mr 3.6s | speed 0.51x | left ~17m 36s | रिओस्टॅटचे उजवे टोक बल्बच्या डाव्या टोकाला जोडा.
+[34/168] mr 3.7s | speed 0.50x | left ~18m 01s | अॅमीटरचे − टोक परिनालिकेच्या डाव्या टोकाला जोडा.
+[35/168] mr 3.5s | speed 0.50x | left ~17m 51s | उपकरणांच्या कपाटातून लेसर घ्या आणि टेबलावर ठेवा.
+[36/168] mr 4.5s | speed 0.51x | left ~17m 25s | पहिले होकायंत्र आणि विद्युतधारा यांची नोंद घ्या.
+[37/168] mr 3.5s | speed 0.52x | left ~16m 54s | साहित्याच्या कपाटातून रोधक घ्या आणि टेबलावर ठेवा.
+[38/168] mr 4.1s | speed 0.52x | left ~16m 35s | पाण्यातील वजनाचे वाचन घ्या: काटा कमी वजन दाखवतो.
+[39/168] mr 6.6s | speed 0.52x | left ~16m 35s | स्विच / कळीचे उजवे टोक अॅमीटरच्या + टोकाला जोडा.
+[40/168] mr 3.7s | speed 0.52x | left ~16m 17s | आपाती किरणावर लादीच्या आणखी जवळ दुसरी टाचणी लावा.
+[41/168] mr 4.1s | speed 0.53x | left ~15m 51s | रोधकाचे उजवे टर्मिनल अॅमीटरच्या + टर्मिनलला जोडा.
+[42/168] mr 3.8s | speed 0.52x | left ~16m 07s | साहित्याच्या कपाटातून पडदा घ्या आणि टेबलावर ठेवा.
+[43/168] mr 4.0s | speed 0.52x | left ~16m 03s | ठोकळा 1 m उताराच्या तळाशी पोहोचताच घड्याळ थांबवा.
+[44/168] mr 3.8s | speed 0.53x | left ~15m 39s | उपकरणांच्या कपाटातून फ्यूज घ्या आणि टेबलावर ठेवा.
+[45/168] mr 4.1s | speed 0.53x | left ~15m 32s | फ्यूजचे उजवे टोक रिओस्टॅटच्या डाव्या टोकाला जोडा.
+[46/168] mr 3.4s | speed 0.53x | left ~15m 30s | साहित्याच्या कपाटातून बॅटरी घ्या आणि टेबलावर ठेवा.
+[47/168] mr 5.4s | speed 0.53x | left ~15m 06s | LED चे − टोक आणि अॅमीटरचे + टोक यांमधील तार काढा.
+[48/168] mr 3.6s | speed 0.54x | left ~14m 44s | साहित्याच्या कपाटातून तिपाई घ्या आणि टेबलावर ठेवा.
+[49/168] mr 3.1s | speed 0.52x | left ~15m 14s | सुया फिरून परिनालिकेच्या क्षेत्राच्या दिशेत येतात.
+[50/168] mr 3.5s | speed 0.52x | left ~15m 08s | हँडल फिरवायला सुरुवात करण्यासाठी त्यावर क्लिक करा.
+[51/168] mr 6.0s | speed 0.53x | left ~14m 46s | कळ बंद करा: LED अग्र अभिनतीत आहे (+ पाय + बाजूला).
+[52/168] mr 5.0s | speed 0.53x | left ~14m 24s | रोधाचे उजवे टोक आणि LED चे + टोक यांमधील तार काढा.
+[53/168] mr 3.7s | speed 0.54x | left ~14m 08s | साहित्याच्या कपाटातून अॅमीटर घ्या आणि टेबलावर ठेवा.
+[54/168] mr 3.9s | speed 0.54x | left ~14m 09s | मोजायची तार अॅनव्हिल आणि स्पिंडल यांच्यामध्ये ठेवा.
+[55/168] mr 4.0s | speed 0.54x | left ~13m 57s | उपकरणांच्या कपाटातून DC मोटर घ्या आणि टेबलावर ठेवा.
+[56/168] mr 5.0s | speed 0.53x | left ~13m 54s | 0 min ला पहिले वाचन लिहा: पाणी साधारण 80 °C वर आहे.
+[57/168] mr 3.7s | speed 0.54x | left ~13m 39s | साहित्याच्या कपाटातून कोनमापक घ्या आणि टेबलावर ठेवा.
+[58/168] mr 3.5s | speed 0.54x | left ~13m 28s | साहित्याच्या कपाटातून टाचण्या घ्या आणि टेबलावर ठेवा.
+[59/168] mr 3.5s | speed 0.54x | left ~13m 24s | स्प्रिंग काटा दोरीच्या मोकळ्या टोकाला अडकवा आणि ओढा.
+[60/168] mr 4.0s | speed 0.54x | left ~13m 11s | बर्नरच्या तळाशी असलेले गॅस बटण दाबा: गॅस वाहू लागतो.
+[61/168] mr 3.7s | speed 0.54x | left ~13m 12s | साहित्याच्या कपाटातून रिओस्टॅट घ्या आणि टेबलावर ठेवा.
+[62/168] mr 4.9s | speed 0.54x | left ~12m 56s | स्विच / कळीचे उजवे टोक फ्यूजच्या डाव्या टोकाला जोडा.
+[63/168] mr 3.7s | speed 0.55x | left ~12m 40s | साहित्याच्या कपाटातून स्टॉपवॉच घ्या आणि टेबलावर ठेवा.
+[64/168] mr 3.4s | speed 0.54x | left ~12m 43s | साहित्याच्या कपाटातून मेणबत्ती घ्या आणि टेबलावर ठेवा.
+[65/168] mr 3.8s | speed 0.54x | left ~12m 39s | स्पिंडल तारेवर थांबेपर्यंत थिंबल फिरवा (रॅचेट वापरा).
+[66/168] mr 4.4s | speed 0.55x | left ~12m 21s | Run दाबा: गोळा सुटतो आणि स्टॉपवॉच Run सोबत सुरू होते.
+[67/168] mr 4.2s | speed 0.54x | left ~12m 26s | पेटीच्या बाजूवर काडी घासा आणि बर्नरच्या तोंडाजवळ धरा.
+[68/168] mr 4.6s | speed 0.55x | left ~12m 07s | पाण्याची बाटली बीकरवर धरा आणि साधारण 250 mL पाणी ओता.
+[69/168] mr 3.8s | speed 0.55x | left ~11m 58s | उपकरणांच्या कपाटातून परिनालिका घ्या आणि टेबलावर ठेवा.
+[70/168] mr 3.9s | speed 0.55x | left ~11m 49s | साहित्याच्या कपाटातून मीटरपट्टी घ्या आणि टेबलावर ठेवा.
+[71/168] mr 4.5s | speed 0.55x | left ~11m 39s | उपकरणांच्या कपाटातून GM काउंटर घ्या आणि टेबलावर ठेवा.
+[72/168] mr 4.0s | speed 0.55x | left ~11m 32s | साहित्याच्या कपाटातून होकायंत्र घ्या आणि टेबलावर ठेवा.
+[73/168] mr 4.2s | speed 0.55x | left ~11m 29s | Run दाबा: ठोकळा सुटतो आणि स्टॉपवॉच Run सोबत सुरू होते.
+[74/168] mr 4.6s | speed 0.55x | left ~11m 19s | विद्युतधारा 0.5 A च्या पुढे गेली — फ्यूजकडे लक्ष द्या!
+[75/168] mr 3.4s | speed 0.55x | left ~11m 16s | वस्तुमान स्प्रिंग काट्याला टांगलेलेच, पाण्याखाली ठेवा.
+[76/168] mr 4.0s | speed 0.55x | left ~11m 02s | उपकरणांच्या कपाटातून लाउडस्पीकर घ्या आणि टेबलावर ठेवा.
+[77/168] mr 4.4s | speed 0.55x | left ~10m 53s | वस्तुमान कॅनमध्ये उतरवा: पाणी नळीतून मोजपात्रात वाहते.
+[78/168] mr 4.6s | speed 0.54x | left ~10m 58s | साहित्याच्या कपाटातून स्विच / कळ घ्या आणि टेबलावर ठेवा.
+[79/168] mr 4.2s | speed 0.55x | left ~10m 44s | व्होल्टमीटरचे + टोक संपूर्ण जोडणीच्या एका टोकाला जोडा….
+[80/168] mr 5.8s | speed 0.55x | left ~10m 31s | हातजनित्राचे (डायनॅमो) + टोक अॅमीटरच्या + टोकाला जोडा.
+[81/168] mr 3.5s | speed 0.55x | left ~10m 29s | साहित्याच्या कपाटातून स्क्रू गेज घ्या आणि टेबलावर ठेवा.
+[82/168] mr 5.0s | speed 0.55x | left ~10m 16s | दोरीची लांबी 40 cm ठेवा (गोळ्याच्या मध्यापर्यंत मोजून).
+[83/168] mr 3.7s | speed 0.55x | left ~10m 07s | साहित्याच्या कपाटातून अनुनाद नळी घ्या आणि टेबलावर ठेवा.
+[84/168] mr 5.3s | speed 0.55x | left ~9m 53s | दोरीची लांबी 70 cm ठेवा (गोळ्याच्या मध्यापर्यंत मोजून).
+[85/168] mr 4.8s | speed 0.56x | left ~9m 40s | ज्योतीची प्रतिमा स्पष्ट आणि उलटी दिसेपर्यंत पडदा सरकवा.
+[86/168] mr 4.0s | speed 0.55x | left ~9m 43s | साहित्याच्या कपाटातून व्होल्टमीटर घ्या आणि टेबलावर ठेवा.
+[87/168] mr 5.2s | speed 0.55x | left ~9m 38s | बल्बचे उजवे टोक हातजनित्राच्या (डायनॅमो) − टोकाला जोडा.
+[88/168] mr 4.6s | speed 0.55x | left ~9m 25s | बॅटरीचे + टर्मिनल स्विच / कळीच्या डाव्या टर्मिनलला जोडा.
+[89/168] mr 4.1s | speed 0.55x | left ~9m 14s | रिओस्टॅटचे उजवे टर्मिनल रोधकाच्या डाव्या टर्मिनलला जोडा.
+[90/168] mr 4.4s | speed 0.55x | left ~9m 07s | व्होल्टमीटरचे + टर्मिनल रोधकाच्या डाव्या टर्मिनलला जोडा.
+[91/168] mr 4.5s | speed 0.55x | left ~8m 57s | व्होल्टमीटरचे − टर्मिनल रोधकाच्या उजव्या टर्मिनलला जोडा.
+[92/168] mr 4.3s | speed 0.56x | left ~8m 48s | साहित्याच्या कपाटातून खाचेची वजने घ्या आणि टेबलावर ठेवा.
+[93/168] mr 4.6s | speed 0.56x | left ~8m 35s | दोरीची लांबी 100 cm ठेवा (गोळ्याच्या मध्यापर्यंत मोजून).
+[94/168] mr 3.9s | speed 0.56x | left ~8m 32s | साहित्याच्या कपाटातून काचेची लादी घ्या आणि टेबलावर ठेवा.
+[95/168] mr 4.2s | speed 0.55x | left ~8m 31s | उद्दिष्ट: स्क्रू गेज वापरून दिलेल्या तारेचा व्यास मोजणे.
+[96/168] mr 4.1s | speed 0.55x | left ~8m 19s | साहित्याच्या कपाटातून पट्टी चुंबक घ्या आणि टेबलावर ठेवा.
+[97/168] mr 3.8s | speed 0.55x | left ~8m 13s | साहित्याच्या कपाटातून ऑप्टिकल बेंच घ्या आणि टेबलावर ठेवा.
+[98/168] mr 4.6s | speed 0.56x | left ~8m 01s | साहित्याच्या कपाटातून तरफ (सी-सॉ) घ्या आणि टेबलावर ठेवा.
+[99/168] mr 4.2s | speed 0.56x | left ~7m 54s | साहित्याच्या कपाटातून लोखंडाचा कीस घ्या आणि टेबलावर ठेवा.
+[100/168] mr 4.5s | speed 0.56x | left ~7m 47s | उपकरणांच्या कपाटातून स्प्रिंग काटा घ्या आणि टेबलावर ठेवा.
+[101/168] mr 4.4s | speed 0.56x | left ~7m 34s | उपकरणांच्या कपाटातून सिग्नल जनरेटर घ्या आणि टेबलावर ठेवा.
+[102/168] mr 4.2s | speed 0.56x | left ~7m 29s | उपकरणांच्या कपाटातून ओव्हरफ्लो कॅन घ्या आणि टेबलावर ठेवा.
+[103/168] mr 4.2s | speed 0.55x | left ~7m 27s | उपकरणांच्या कपाटातून ब्लॉक अँड टॅकल घ्या आणि टेबलावर ठेवा.
+[104/168] mr 4.4s | speed 0.55x | left ~7m 21s | उद्दिष्ट: ध्वनी निर्वातातून प्रवास करू शकत नाही हे दाखवणे.
+[105/168] mr 4.5s | speed 0.55x | left ~7m 10s | स्विच / कळीचे उजवे टर्मिनल रोधकाच्या डाव्या टर्मिनलला जोडा.
+[106/168] mr 5.3s | speed 0.56x | left ~6m 56s | उद्दिष्ट: u–v पद्धतीने बहिर्वक्र भिंगाचे नाभीय अंतर काढणे.
+[107/168] mr 4.2s | speed 0.56x | left ~6m 47s | साहित्याच्या कपाटातून बहिर्वक्र भिंग घ्या आणि टेबलावर ठेवा.
+[108/168] mr 4.2s | speed 0.56x | left ~6m 41s | साहित्याच्या कपाटातून पाण्याची बाटली घ्या आणि टेबलावर ठेवा.
+[109/168] mr 4.0s | speed 0.56x | left ~6m 35s | साहित्याच्या कपाटातून क्लॅम्पसह स्टँड घ्या आणि टेबलावर ठेवा.
+[110/168] mr 4.6s | speed 0.55x | left ~6m 33s | आपाती किरणावर, रे बॉक्स आणि लादी यांच्यामध्ये एक टाचणी लावा.
+[111/168] mr 7.5s | speed 0.55x | left ~6m 18s | उद्दिष्ट: कप्पी संचाचा (ब्लॉक अँड टॅकल) यांत्रिक लाभ काढणे.
+[112/168] mr 4.5s | speed 0.55x | left ~6m 07s | किरण जिथे खालच्या पृष्ठभागातून बाहेर पडतो तिथे कोनमापक न्या.
+[113/168] mr 4.6s | speed 0.56x | left ~5m 57s | होकायंत्र चुंबकाच्या अक्षावर, N ध्रुवाच्या थोडे पलीकडे न्या.
+[114/168] mr 4.6s | speed 0.56x | left ~5m 46s | होकायंत्र चुंबकाच्या अक्षावर, S ध्रुवाच्या थोडे पलीकडे न्या.
+[115/168] mr 5.0s | speed 0.56x | left ~5m 41s | 20 पूर्ण आंदोलने मोजा, मग घड्याळ थांबवा (वेगाने पुढे केलेले)
+[116/168] mr 6.3s | speed 0.56x | left ~5m 28s | आता त्याच दोन बिंदूंमध्ये रोधक शेजारी शेजारी — समांतर — जोडा
+[117/168] mr 5.0s | speed 0.56x | left ~5m 17s | विद्युतधारा अॅमीटरमध्ये त्याच्या + टर्मिनलमधून आत गेली पाहिज
+[118/168] mr 4.8s | speed 0.55x | left ~5m 13s | स्विच / कळीचे उजवे टर्मिनल रिओस्टॅटच्या डाव्या टर्मिनलला जोड
+[119/168] mr 4.5s | speed 0.55x | left ~5m 06s | साहित्याच्या कपाटातून व्हर्नियर कॅलिपर्स घ्या आणि टेबलावर ठे
+[120/168] mr 5.8s | speed 0.55x | left ~4m 56s | उद्दिष्ट: एकसर आणि समांतर जोडणीतील रोधकांचा परिणामी रोध काढण
+[121/168] mr 4.8s | speed 0.55x | left ~4m 48s | जबडा गोळ्यावर बंद होईपर्यंत सरकवा: तो गोळ्याला टेकला की थांब
+[122/168] mr 6.6s | speed 0.55x | left ~4m 35s | 100 g चे प्रयत्न-वजन 60 cm पर्यंत सरकवा, तुळई समतोल होईपर्यं
+[123/168] mr 5.0s | speed 0.55x | left ~4m 25s | आवाज सर्वात मोठा होईपर्यंत पाणी हळूहळू खाली करा — पहिला अनुन
+[124/168] mr 5.1s | speed 0.56x | left ~4m 15s | उपकरणांच्या कपाटातून हातजनित्र (डायनॅमो) घ्या आणि टेबलावर ठे
+[125/168] mr 8.0s | speed 0.56x | left ~3m 59s | 100 g चे प्रयत्न-वजन 40 cm पर्यंत सरकवा, तुळई समतोल होईपर्यं
+[126/168] mr 5.2s | speed 0.55x | left ~3m 51s | एका रोधकाचे उजवे टर्मिनल दुसऱ्या रोधकाच्या डाव्या टर्मिनलला 
+[127/168] mr 5.9s | speed 0.55x | left ~3m 43s | उद्दिष्ट: हूकचा नियम पडताळून पाहणे आणि स्प्रिंग स्थिरांक k क
+[128/168] mr 5.0s | speed 0.55x | left ~3m 34s | कळ उघडी असताना सुया उत्तरेकडे दाखवतात (पृथ्वीचे चुंबकीय क्षे
+[129/168] mr 6.2s | speed 0.55x | left ~3m 22s | तापमापी साधारण 80 °C दाखवेपर्यंत पाणी तापवा (वेगाने पुढे केल
+[130/168] mr 4.9s | speed 0.55x | left ~3m 13s | उपकरणांच्या कपाटातून बॉइलच्या नियमाचे उपकरण घ्या आणि टेबलावर
+[131/168] mr 5.0s | speed 0.55x | left ~3m 03s | उपकरणांच्या कपाटातून बेल जारसह व्हॅक्यूम पंप घ्या आणि टेबलाव
+[132/168] mr 5.9s | speed 0.56x | left ~2m 51s | पितळी कॉलरवर क्लिक करा: ज्योत मध्यमवरून जलद होते — गरम निळी 
+[133/168] mr 6.9s | speed 0.55x | left ~2m 41s | साहित्याच्या कपाटातून प्रकाश स्रोत / रे बॉक्स घ्या आणि टेबला
+[134/168] mr 5.6s | speed 0.55x | left ~2m 30s | रे बॉक्स सरकवा, म्हणजे त्याचा किरण लादीच्या वरच्या पृष्ठभागा
+[135/168] mr 5.7s | speed 0.55x | left ~2m 21s | त्यांच्या रेषेत चौथी टाचणी लावा: या दोन टाचण्या निर्गत किरण 
+[136/168] mr 5.7s | speed 0.55x | left ~2m 11s | उद्दिष्ट: व्हर्नियर कॅलिपर्स वापरून लहान गोलाकार वस्तूचा व्य
+[137/168] mr 5.6s | speed 0.55x | left ~2m 00s | उद्दिष्ट: ध्वनीचे तारत्व त्याच्या वारंवारतेवर अवलंबून असते ह
+[138/168] mr 5.7s | speed 0.55x | left ~1m 50s | रेषीय मापपट्टी वाचा, मग संदर्भ रेषेवरील वर्तुळाकार मापपट्टीच
+[139/168] mr 6.4s | speed 0.55x | left ~1m 38s | उद्दिष्ट: विद्युतधारावाही परिनालिका पट्टी चुंबकासारखी वागते 
+[140/168] mr 6.3s | speed 0.55x | left ~1m 26s | उद्दिष्ट: पट्टी चुंबकाच्या चुंबकीय बलरेषा काढणे आणि उदासीन ब
+[141/168] mr 6.0s | speed 0.55x | left ~1m 16s | उद्दिष्ट: प्रकाश उत्सर्जक डायोडच्या अग्र आणि पश्च अभिनतीचा अ
+[142/168] mr 7.0s | speed 0.55x | left ~1m 04s | उद्दिष्ट: अनुनाद नळी वापरून खोलीच्या तापमानाला हवेतील ध्वनीच
+[143/168] mr 6.4s | speed 0.55x | left ~0m 52s | रे बॉक्स असा फिरवा की त्याचा किरण वरच्या पृष्ठभागावर साधारण 
+[144/168] mr 6.4s | speed 0.54x | left ~0m 40s | रे बॉक्स असा फिरवा की त्याचा किरण वरच्या पृष्ठभागावर साधारण 
+[145/168] mr 5.8s | speed 0.55x | left ~0m 29s | वर्तुळाकार मापपट्टीचे शून्य संदर्भ रेषेवर नसेल, तर हेच वाचन 
+[146/168] mr 7.2s | speed 0.55x | left ~0m 16s | रे बॉक्स असा फिरवा की त्याचा किरण वरच्या पृष्ठभागावर साधारण 
+[147/168] mr 6.7s | speed 0.55x | left ~0m 04s | उद्दिष्ट: LDR वर पडणाऱ्या प्रकाशानुसार त्याचा रोध कसा बदलतो 
+[148/168] mr 8.2s | speed 0.53x | left ~0m 00s | उद्दिष्ट: गॅमा स्रोताकडून येणारा काउंट रेट 1 / d² प्रमाणे कम
+[149/168] mr 6.2s | speed 0.54x | left ~0m 00s | एका रोधकाचे उजवे टर्मिनल आणि दुसऱ्या रोधकाचे डावे टर्मिनल या
+[150/168] mr 7.5s | speed 0.54x | left ~0m 00s | रोध 220 Ω वर ठेवा — तो विद्युतधारा मर्यादित ठेवतो, त्यामुळे 
+[151/168] mr 6.0s | speed 0.54x | left ~0m 00s | व्हर्नियरचे शून्य मुख्य मोजपट्टीच्या शून्यावर नसेल, तर हेच व
+[152/168] mr 12.2s | speed 0.55x | left ~0m 00s | उद्दिष्ट: उतरणीवरील ठोकळ्याच्या त्वरणाचा अभ्यास करणे, a = g(
+[153/168] mr 7.1s | speed 0.55x | left ~0m 00s | उद्दिष्ट: स्थिर तापमानाला ठरावीक वस्तुमानाच्या वायूसाठी PV स
+[154/168] mr 7.8s | speed 0.54x | left ~0m 00s | उद्दिष्ट: रोधकासाठी V ∝ I आहे हे पडताळून पाहणे आणि V–I आलेखा
+[155/168] mr 8.2s | speed 0.54x | left ~0m 00s | आता व्होल्टमीटर रोधकाच्या दोन्ही टोकांना (समांतर) जोडा, + टो
+[156/168] mr 5.6s | speed 0.54x | left ~0m 00s | लादीतून दुसऱ्या बाजूने पाहा आणि पहिल्या दोन टाचण्यांच्या प्र
+[157/168] mr 7.0s | speed 0.54x | left ~0m 00s | मेणबत्ती पेटवा: काडी घ्या, पेटीच्या बाजूवर घासा आणि पेटलेली 
+[158/168] mr 7.7s | speed 0.54x | left ~0m 00s | उद्दिष्ट: काचेच्या लादीतून जाणाऱ्या किरणाचा मार्ग काढणे आणि 
+[159/168] mr 7.7s | speed 0.54x | left ~0m 00s | उद्दिष्ट: DC मोटरची गती तिच्यातून जाणाऱ्या विद्युतधारेवर कशी
+[160/168] mr 7.6s | speed 0.54x | left ~0m 00s | उद्दिष्ट: वस्तूवरील उत्प्लावक बल तिने विस्थापित केलेल्या द्र
+[161/168] mr 8.4s | speed 0.54x | left ~0m 00s | उद्दिष्ट: आवर्तकाल T लांबी L वर कसा अवलंबून असतो याचा अभ्यास
+[162/168] mr 7.8s | speed 0.54x | left ~0m 00s | उद्दिष्ट: तापवल्यावर पाण्याचे तापमान कसे बदलते याचा अभ्यास क
+[163/168] mr 7.1s | speed 0.54x | left ~0m 00s | व्हर्नियरच्या शून्याच्या अगदी आधीचे मुख्य मापपट्टीचे वाचन घ्
+[164/168] mr 8.4s | speed 0.53x | left ~0m 00s | उद्दिष्ट: गरम पाण्याचे तापमान वेळेनुसार कसे कमी होते याचा अभ
+[165/168] mr 8.2s | speed 0.54x | left ~0m 00s | उद्दिष्ट: विद्युतधारा फ्यूजच्या क्षमतेपेक्षा जास्त झाल्यावर 
+[166/168] mr 8.9s | speed 0.54x | left ~0m 00s | किरण जिथे आत जातो त्या पृष्ठभागावर कोनमापक ठेवा, त्याची 90° 
+[167/168] mr 8.6s | speed 0.54x | left ~0m 00s | उद्दिष्ट: चुंबकीय क्षेत्रात फिरणारी कुंडली विद्युतधारा निर्म
+[168/168] mr 10.3s | speed 0.54x | left ~0m 00s | उद्दिष्ट: घड्याळाच्या काट्यांच्या दिशेचे आघूर्ण घड्याळाच्या 
+
+Done: 168 clips, 13m 56s audio in 25m 53s. Hit length cap: 0. Output: /Users/macbook/Documents/VidyaNX/untitled folder/Vidya_Voice_TTS/backend/lab's_voice/tts

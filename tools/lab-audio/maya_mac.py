@@ -22,7 +22,6 @@ from __future__ import annotations
 
 import collections
 import gc
-import gc
 import os
 import sys
 import time
